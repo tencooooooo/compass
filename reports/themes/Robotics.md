@@ -1,43 +1,41 @@
 # Robotics
 
-- Target companies: 9
-- Average Score: 59.89
-- Average Discovery: 67.00
-- Momentum: -15.42
+- Target companies: 8
+- Average Score: 62.71
+- Average Discovery: 68.00
+- Momentum: -15.38
 - Confidence: Medium
 
 ## Companies
 
-- AMAT - Applied Materials, Inc. (High): Keyword: robot; Keyword: autonomous; Keyword: automation; Sector alignment: Technology
+- AMAT - Applied Materials, Inc. (Medium): Keyword: automation; Sector alignment: Technology
 - AVGO - Broadcom Inc. (Medium): Keyword: automation; Sector alignment: Technology
-- CRM - Salesforce, Inc. (Medium): Keyword: autonomous; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: autonomous; Keyword: automation; Sector alignment: Technology
+- INTC - Intel Corporation (Medium): Keyword: robotics; Sector alignment: Technology
 - NOW - ServiceNow, Inc. (Medium): Keyword: autonomous; Keyword: automation; Sector alignment: Technology
 - NVDA - NVIDIA Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - ORCL - Oracle Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - QCOM - QUALCOMM Incorporated (Medium): Keyword: robotics; Sector alignment: Technology
-- TSLA - Tesla, Inc. (Medium): Keyword: autonomous; Sector alignment: Consumer Cyclical
-- TXN - Texas Instruments Incorporated (Medium): Keyword: automation; Sector alignment: Technology
 
 ## Market
 
-- Consumer Cyclical: score 59.17, momentum -0.59, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 61.25, momentum -18.35, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-- TSLA: Has AI's honeymoon ended on Wall Street?
-- TSLA: Zero To Sixty: Tesla Expands Cybercab To Dallas As Waymo Pauses Freeway Operations This Week
-- QCOM: George Soros and 20 Other Big Funds Bought Qualcomm Last Quarter. David Tepper and 14 Others Sold. Who’s Right?
-- AVGO: Data Center AI Chips Could Change the Winners: Broadcom and Marvell
+- AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+- AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
+- ORCL: Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”
+- QCOM: How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?
+- ORCL: 3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value
 
 ## Similar Themes
 
-- Semiconductor: 1.0 (Shared companies: AMAT, AVGO, NOW, NVDA, QCOM; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.999 (Shared companies: AMAT, AVGO, CRM, NOW, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Cloud: 0.998 (Shared companies: AVGO, CRM, NOW, NVDA, ORCL; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Cybersecurity: 0.998 (Shared companies: AVGO, NOW, NVDA; Shared sectors: Technology; Similar average Discovery score)
-- Energy: 0.998 (Shared companies: AVGO, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology)
+- Cybersecurity: 1.0 (Shared companies: AVGO, CRM, NOW, ORCL; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.998 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.996 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Healthcare: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.987 (Shared companies: AMAT, AVGO, INTC, NOW, NVDA; Shared sectors: Technology; Similar average Discovery score)
 
 ## Review Note
 

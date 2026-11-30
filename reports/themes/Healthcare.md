@@ -1,35 +1,36 @@
 # Healthcare
 
-- Target companies: 2
-- Average Score: 58.00
-- Average Discovery: 62.00
-- Momentum: -27.84
+- Target companies: 3
+- Average Score: 61.00
+- Average Discovery: 69.00
+- Momentum: -18.13
 - Confidence: Medium
 
 ## Companies
 
 - CRM - Salesforce, Inc. (Low): Keyword: healthcare
+- INTC - Intel Corporation (Low): Keyword: healthcare
 - NOW - ServiceNow, Inc. (Low): Keyword: healthcare
 
 ## Market
 
-- Technology: score 61.25, momentum -18.35, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- CRM: Salesforce vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?
-- NOW: Salesforce vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?
-- CRM: Coatue Management Just Bought 8 Million Shares of Salesforce Stock. Why Investors Should Care.
-- NOW: Sozzi: Anthropic’s IPO Surges; Is AMD’s Pullback a Buy?
-- CRM: Salesforce Set to Exceed Earnings Estimates Amid Low Bar, Agentforce Demand, Oppenheimer Says
+- NOW: Palantir Stock (PLTR) Has No Room for Error at This Valuation
+- CRM: Dow Jones Futures: Stock Market Makes Bullish Move, Tesla Leads 7 New Buys; Nvidia's Jensen Huang Heads To Capitol Hill
+- NOW: Baron Fund Reestablishes Position in ServiceNow (NOW) Following Attractive Valuation Pullback
+- CRM: Amazon Stock Gets Black Friday Boost As Analysts Size Up Holiday Spending
+- NOW: ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?
 
 ## Similar Themes
 
-- Energy: 0.996 (Shared sectors: Technology)
-- Space: 0.995 (Shared sectors: Technology; Similar average Discovery score)
-- Semiconductor: 0.991 (Shared companies: NOW; Shared sectors: Technology)
-- Robotics: 0.99 (Shared companies: CRM, NOW; Shared sectors: Technology; Similar average Discovery score)
-- AI: 0.985 (Shared companies: CRM, NOW; Shared sectors: Technology)
+- Cybersecurity: 0.997 (Shared companies: CRM, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Robotics: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.988 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
+- AI: 0.986 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Semiconductor: 0.972 (Shared companies: INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
 
 ## Review Note
 

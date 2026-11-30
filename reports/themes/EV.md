@@ -1,38 +1,38 @@
 # EV
 
 - Target companies: 4
-- Average Score: 59.67
-- Average Discovery: 75.00
-- Momentum: -5.17
+- Average Score: 65.00
+- Average Discovery: 70.33
+- Momentum: -13.25
 - Confidence: Medium
 
 ## Companies
 
 - NVDA - NVIDIA Corporation (Low): Keyword: electric vehicle
 - ORLY - O'Reilly Automotive, Inc. (Medium): Keyword: battery; Sector alignment: Consumer Cyclical
-- TSLA - Tesla, Inc. (High): Keyword: ev; Keyword: electric vehicle; Keyword: electric vehicles; Keyword: battery; Sector alignment: Consumer Cyclical
+- TSLA - Tesla, Inc. (High): Keyword: ev; Keyword: electric vehicles; Keyword: battery; Sector alignment: Consumer Cyclical
 - TXN - Texas Instruments Incorporated (Low): Keyword: battery
 
 ## Market
 
-- Consumer Cyclical: score 59.17, momentum -0.59, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 61.25, momentum -18.35, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 60.17, momentum 7.55, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-- TSLA: Has AI's honeymoon ended on Wall Street?
-- TSLA: Zero To Sixty: Tesla Expands Cybercab To Dallas As Waymo Pauses Freeway Operations This Week
-- TXN: Texas Instruments (TXN) Could Be 50% Overvalued As AI Tools And Earnings Impress
-- NVDA: Trump critiques Jensen Huang's replacement as he wades deeper into Nvidia turmoil
+- TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
+- TSLA: Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It
+- TXN: Is ADI Stock Still Worth Owning After Its Quarter?
+- TXN: Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally
+- NVDA: Why this portfolio manager says investors should 'avoid the neoclouds'
 
 ## Similar Themes
 
-- Cybersecurity: 0.986 (Shared companies: NVDA; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.985 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology)
-- AI: 0.98 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
-- Robotics: 0.974 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology)
-- Semiconductor: 0.971 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score)
+- Energy: 0.999 (Shared companies: ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Space: 0.995 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Semiconductor: 0.988 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.974 (Shared companies: NVDA, TSLA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Cloud: 0.969 (Shared companies: NVDA, TSLA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

@@ -16,3 +16,10 @@ Pattern candidates require human review before Knowledge updates.
 - Companies: AAPL, ADBE, AMAT, AMD, AMZN, AVGO, CMCSA, CRM, DIS, GOOGL, HD, LOW, MCD, META, MSFT, NFLX, NKE, NOW, NVDA, QCOM, TMUS, TSLA, TXN
 - Knowledge update: candidate only
 
+## Sector tailwind
+
+- Confidence: Low
+- Evidence: Companies in sectors with positive average 1M momentum.
+- Companies: AMZN, BKNG, CHTR, CMCSA, DIS, EA, GOOGL, HD, LOW, MCD, META, NFLX, NKE, ORLY, SBUX, T, TJX, TMUS, TSLA, VZ
+- Knowledge update: candidate only
+

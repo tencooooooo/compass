@@ -1,44 +1,45 @@
 # Cybersecurity
 
 - Target companies: 10
-- Average Score: 59.43
-- Average Discovery: 70.00
-- Momentum: -4.19
+- Average Score: 61.57
+- Average Discovery: 68.00
+- Momentum: -12.93
 - Confidence: Medium
 
 ## Companies
 
-- AAPL - Apple Inc. (Medium): Keyword: cybersecurity; Sector alignment: Technology
 - ACN - Accenture plc (Medium): Keyword: cybersecurity; Sector alignment: Technology
-- ADBE - Adobe Inc. (Medium): Keyword: security; Sector alignment: Technology
 - AVGO - Broadcom Inc. (High): Keyword: cybersecurity; Keyword: security; Keyword: identity; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: security; Sector alignment: Technology
 - CSCO - Cisco Systems, Inc. (Medium): Keyword: security; Keyword: identity; Sector alignment: Technology
 - GOOGL - Alphabet Inc. (Low): Keyword: cybersecurity
-- MSFT - Microsoft Corporation (Medium): Keyword: cybersecurity; Keyword: security; Sector alignment: Technology
-- NOW - ServiceNow, Inc. (Medium): Keyword: security; Sector alignment: Technology
-- NVDA - NVIDIA Corporation (Medium): Keyword: cybersecurity; Sector alignment: Technology
+- MCD - McDonald's Corporation (Low): Keyword: threat
+- MSFT - Microsoft Corporation (Medium): Keyword: security; Sector alignment: Technology
+- NOW - ServiceNow, Inc. (Medium): Keyword: cybersecurity; Keyword: security; Sector alignment: Technology
+- ORCL - Oracle Corporation (Medium): Keyword: security; Sector alignment: Technology
 - VZ - Verizon Communications Inc. (Low): Keyword: security
 
 ## Market
 
-- Communication Services: score 60.67, momentum -4.92, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
-- Technology: score 61.25, momentum -18.35, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 64.83, momentum 6.49, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 60.17, momentum 7.55, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AAPL: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-- GOOGL: Top 5 Stocks to Buy According to Billionaire George Soros
-- GOOGL: Morgan Stanley sends a strong signal to Google stock investors
-- GOOGL: Review & Preview: Hype Halted
-- AVGO: Data Center AI Chips Could Change the Winners: Broadcom and Marvell
+- MSFT: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
+- MCD: US shoppers confront uphill battle in Black Friday discount quest
+- AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
+- GOOGL: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
+- GOOGL: Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”
 
 ## Similar Themes
 
-- Cloud: 1.0 (Shared companies: AAPL, ACN, AVGO, CSCO, GOOGL; Shared sectors: Communication Services, Technology; Similar average Discovery score)
-- AI: 0.999 (Shared companies: AAPL, ACN, ADBE, AVGO, CSCO; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
-- Robotics: 0.998 (Shared companies: AVGO, NOW, NVDA; Shared sectors: Technology; Similar average Discovery score)
-- Semiconductor: 0.997 (Shared companies: AVGO, GOOGL, NOW, NVDA; Shared sectors: Communication Services, Technology; Similar average Discovery score)
-- Space: 0.994 (Shared companies: ADBE; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- Robotics: 1.0 (Shared companies: AVGO, CRM, NOW, ORCL; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Healthcare: 0.997 (Shared companies: CRM, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Cloud: 0.996 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.995 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Semiconductor: 0.984 (Shared companies: AVGO, GOOGL, MCD, MSFT, NOW; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

@@ -4,16 +4,16 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## AI
 
-- Target companies: 24
-- Average Score: 61.60
-- Average Discovery: 68.30
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, MSFT, AMD
+- Target companies: 21
+- Average Score: 63.71
+- Average Discovery: 69.00
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: META, MSFT, AMZN
 - Confidence: High
 - Major news:
-  - AAPL: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Amazon's re:Invent Conference Starts Nov. 30. Here's What the Stock Did in the Month After the Last 10.
+  - AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+  - AMZN: Amazon takes its car store abroad for the first time in 2027
+  - ADBE: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
 
 ## Biotechnology
 
@@ -26,130 +26,126 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## Cloud
 
-- Target companies: 16
-- Average Score: 62.75
-- Average Discovery: 69.00
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, MSFT, AMD
+- Target companies: 17
+- Average Score: 64.08
+- Average Discovery: 69.60
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: MSFT, AMZN, QCOM
 - Confidence: High
 - Major news:
-  - AAPL: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Amazon's re:Invent Conference Starts Nov. 30. Here's What the Stock Did in the Month After the Last 10.
+  - AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+  - AMZN: Amazon takes its car store abroad for the first time in 2027
+  - AMZN: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
 
 ## Cybersecurity
 
 - Target companies: 10
-- Average Score: 59.43
-- Average Discovery: 70.00
-- Market status: Communication Services Weak, Technology Risk-Off
-- Representative companies: MSFT, AAPL, AVGO
+- Average Score: 61.57
+- Average Discovery: 68.00
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: MSFT, CRM, GOOGL
 - Confidence: Medium
 - Major news:
-  - AAPL: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - GOOGL: Top 5 Stocks to Buy According to Billionaire George Soros
-  - GOOGL: Morgan Stanley sends a strong signal to Google stock investors
+  - MSFT: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
+  - MCD: US shoppers confront uphill battle in Black Friday discount quest
+  - AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
 
 ## EV
 
 - Target companies: 4
-- Average Score: 59.67
-- Average Discovery: 75.00
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
+- Average Score: 65.00
+- Average Discovery: 70.33
+- Market status: Consumer Cyclical Positive, Technology Risk-Off
 - Representative companies: TXN, NVDA, TSLA
 - Confidence: Medium
 - Major news:
-  - TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-  - TSLA: Has AI's honeymoon ended on Wall Street?
-  - TSLA: Zero To Sixty: Tesla Expands Cybercab To Dallas As Waymo Pauses Freeway Operations This Week
+  - TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
+  - TSLA: Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It
+  - TXN: Is ADI Stock Still Worth Owning After Its Quarter?
 
 ## Energy
 
-- Target companies: 7
-- Average Score: 62.00
-- Average Discovery: 72.50
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, AMZN, AVGO
+- Target companies: 9
+- Average Score: 64.57
+- Average Discovery: 72.60
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: META, TXN, MSFT
 - Confidence: Medium
 - Major news:
-  - AMZN: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Amazon's re:Invent Conference Starts Nov. 30. Here's What the Stock Did in the Month After the Last 10.
-  - TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
+  - AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+  - MSFT: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
+  - TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
 
 ## Fintech
 
-- Target companies: 4
-- Average Score: 57.00
-- Average Discovery: 62.00
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: HD, TMUS, NKE
+- Target companies: 2
+- Average Score: 58.00
+- Average Discovery: N/A
+- Market status: Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: LOW, ACN
 - Confidence: Medium
 - Major news:
-  - TMUS: Starlink Spectrum Approval Could Be A Game Changer For T Mobile Stock
-  - HD: Shopping Till We Drop
-  - HD: Peter Lynch Made Millions for Investors by Following One Simple Rule
+  - LOW: 3 Retail Dividend Stocks to Watch This Black Friday
+  - LOW: Apple, Exxon and Lowe’s Are Rewarding Shareholders Beyond Their Regular Dividends
+  - LOW: 11 Big Funds Bought Home Depot Last Quarter, While 13 Sold. Who’s Right?
 
 ## Healthcare
 
-- Target companies: 2
-- Average Score: 58.00
-- Average Discovery: 62.00
+- Target companies: 3
+- Average Score: 61.00
+- Average Discovery: 69.00
 - Market status: Technology Risk-Off
-- Representative companies: CRM, NOW
+- Representative companies: CRM, NOW, INTC
 - Confidence: Medium
 - Major news:
-  - CRM: Salesforce vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?
-  - NOW: Salesforce vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?
-  - CRM: Coatue Management Just Bought 8 Million Shares of Salesforce Stock. Why Investors Should Care.
+  - NOW: Palantir Stock (PLTR) Has No Room for Error at This Valuation
+  - CRM: Dow Jones Futures: Stock Market Makes Bullish Move, Tesla Leads 7 New Buys; Nvidia's Jensen Huang Heads To Capitol Hill
+  - NOW: Baron Fund Reestablishes Position in ServiceNow (NOW) Following Attractive Valuation Pullback
 
 ## Quantum Computing
 
-- Target companies: 2
-- Average Score: 67.00
-- Average Discovery: 70.00
-- Market status: Communication Services Weak, Consumer Cyclical Weak
-- Representative companies: AMZN, GOOGL
-- Confidence: Medium
-- Major news:
-  - AMZN: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-  - AMZN: Amazon's re:Invent Conference Starts Nov. 30. Here's What the Stock Did in the Month After the Last 10.
-  - AMZN: Billionaire Bill Ackman’s Top 5 Stocks After Selling Stakes to Open a Brand-New Position
+- Target companies: 0
+- Average Score: N/A
+- Average Discovery: N/A
+- Market status: Unknown
+- Representative companies: None
+- Confidence: Low
 
 ## Robotics
 
-- Target companies: 9
-- Average Score: 59.89
-- Average Discovery: 67.00
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, QCOM, CRM
+- Target companies: 8
+- Average Score: 62.71
+- Average Discovery: 68.00
+- Market status: Technology Risk-Off
+- Representative companies: QCOM, CRM, NVDA
 - Confidence: Medium
 - Major news:
-  - TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-  - TSLA: Has AI's honeymoon ended on Wall Street?
-  - TSLA: Zero To Sixty: Tesla Expands Cybercab To Dallas As Waymo Pauses Freeway Operations This Week
+  - AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+  - AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
+  - ORCL: Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”
 
 ## Semiconductor
 
-- Target companies: 13
-- Average Score: 60.73
-- Average Discovery: 70.00
-- Market status: Communication Services Weak, Technology Risk-Off
-- Representative companies: TXN, AMD, META
+- Target companies: 16
+- Average Score: 63.64
+- Average Discovery: 72.40
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: META, TXN, MSFT
 - Confidence: High
 - Major news:
-  - TMUS: Starlink Spectrum Approval Could Be A Game Changer For T Mobile Stock
-  - META: Billionaire Bill Ackman’s Top 5 Stocks After Selling Stakes to Open a Brand-New Position
-  - META: Bill Ackman’s Top 10 Stocks After Selling Stakes to Open a Brand-New Position
+  - AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+  - AMZN: Amazon takes its car store abroad for the first time in 2027
+  - AMZN: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
 
 ## Space
 
-- Target companies: 9
-- Average Score: 59.11
-- Average Discovery: 66.67
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: META, DIS, HD
+- Target companies: 6
+- Average Score: 67.33
+- Average Discovery: 73.60
+- Market status: Communication Services Positive, Consumer Cyclical Positive, Technology Risk-Off
+- Representative companies: DIS, TXN, AMZN
 - Confidence: Medium
 - Major news:
-  - TMUS: Starlink Spectrum Approval Could Be A Game Changer For T Mobile Stock
-  - TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-  - META: Billionaire Bill Ackman’s Top 5 Stocks After Selling Stakes to Open a Brand-New Position
+  - AMZN: Amazon takes its car store abroad for the first time in 2027
+  - AMZN: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
+  - TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins

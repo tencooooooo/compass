@@ -1,12 +1,12 @@
 # Pattern Summary
 
 - Companies analyzed: 36
-- Success patterns: 2
+- Success patterns: 3
 - Failure patterns: 3
 - Sector patterns: 3
-- Market patterns: 2
+- Market patterns: 1
 - Event patterns: 1
-- Discovery history snapshots: 100
+- Discovery history snapshots: 104
 - Time Machine reports: 0
 - Learning history entries: 1
 
@@ -19,6 +19,7 @@ Validation history is still limited. Patterns are candidates for human review, n
 ### Success Patterns
 - High R&D intensity: Medium confidence
 - Positive EPS and FCF: Medium confidence
+- Sector tailwind: Low confidence
 
 ### Failure Patterns
 - News-heavy but weak momentum: Low confidence
@@ -32,7 +33,6 @@ Validation history is still limited. Patterns are candidates for human review, n
 
 ### Market Patterns
 - Risk-Off sector pressure: Medium confidence
-- Weak sector momentum: Medium confidence
 
 ### Event Patterns
 - High event density: Low confidence

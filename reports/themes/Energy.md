@@ -1,41 +1,44 @@
 # Energy
 
-- Target companies: 7
-- Average Score: 62.00
-- Average Discovery: 72.50
-- Momentum: -3.30
+- Target companies: 9
+- Average Score: 64.57
+- Average Discovery: 72.60
+- Momentum: -5.03
 - Confidence: Medium
 
 ## Companies
 
 - ACN - Accenture plc (Low): Keyword: energy
-- AMZN - Amazon.com, Inc. (Low): Keyword: energy
+- AMAT - Applied Materials, Inc. (Medium): Keyword: energy; Keyword: oil
 - AVGO - Broadcom Inc. (Low): Keyword: energy
-- NKE - NIKE, Inc. (Low): Keyword: energy
+- META - Meta Platforms, Inc. (Low): Keyword: energy
+- MSFT - Microsoft Corporation (Low): Keyword: energy
+- ORCL - Oracle Corporation (Medium): Keyword: energy; Keyword: oil
 - ORLY - O'Reilly Automotive, Inc. (Medium): Keyword: battery; Keyword: oil
-- TSLA - Tesla, Inc. (Medium): Keyword: energy; Keyword: battery; Keyword: solar
+- TSLA - Tesla, Inc. (High): Keyword: energy; Keyword: battery; Keyword: solar; Keyword: grid; Keyword: gas
 - TXN - Texas Instruments Incorporated (Low): Keyword: battery
 
 ## Market
 
-- Consumer Cyclical: score 59.17, momentum -0.59, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 61.25, momentum -18.35, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 64.83, momentum 6.49, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 60.17, momentum 7.55, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AMZN: Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?
-- AMZN: Amazon's re:Invent Conference Starts Nov. 30. Here's What the Stock Did in the Month After the Last 10.
-- TSLA: In 2000, Elon Musk Crashed His Uninsured $1 Million McLaren Trying to Show Peter Thiel What It Could Do. In 2025, Thiel’s Fund Quietly Sold Every Tesla Share It Owned
-- AMZN: Billionaire Bill Ackman’s Top 5 Stocks After Selling Stakes to Open a Brand-New Position
-- TSLA: Has AI's honeymoon ended on Wall Street?
+- AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
+- MSFT: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
+- TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
+- AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
+- META: Meta’s (META) Muse Could Unlock a New Revenue Stream
 
 ## Similar Themes
 
-- Space: 1.0 (Shared companies: TSLA; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
-- Robotics: 0.998 (Shared companies: AVGO, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology)
-- Semiconductor: 0.998 (Shared companies: AVGO, TXN; Shared sectors: Technology; Similar average Discovery score)
-- AI: 0.996 (Shared companies: ACN, AMZN, AVGO, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Healthcare: 0.996 (Shared sectors: Technology)
+- EV: 0.999 (Shared companies: ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Space: 0.998 (Shared companies: TSLA, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.994 (Shared companies: AMAT, AVGO, META, MSFT, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.983 (Shared companies: ACN, AMAT, AVGO, META, MSFT; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.979 (Shared companies: ACN, AMAT, AVGO, MSFT, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
 
 ## Review Note
 

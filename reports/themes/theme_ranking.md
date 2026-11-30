@@ -2,84 +2,84 @@
 
 Ranking combines Score, Discovery, momentum, validation, and theme breadth.
 
-## 1. AI
+## 1. Semiconductor
 
-- Momentum: -7.37
-- Discovery companies: 24
-- Validation: Excellent 622, Good 181, Neutral 2686, Poor 736
-- Ranking score: 2555.53
-
-## 2. Cloud
-
-- Momentum: -10.36
+- Momentum: -9.41
 - Discovery companies: 16
-- Validation: Excellent 503, Good 158, Neutral 2174, Poor 575
-- Ranking score: 2120.39
+- Validation: Excellent 608, Good 184, Neutral 2415, Poor 698
+- Ranking score: 2518.63
 
-## 3. Semiconductor
+## 2. AI
 
-- Momentum: -12.11
-- Discovery companies: 13
-- Validation: Excellent 412, Good 100, Neutral 1660, Poor 513
-- Ranking score: 1667.62
+- Momentum: -7.43
+- Discovery companies: 21
+- Validation: Excellent 579, Good 180, Neutral 2534, Poor 777
+- Ranking score: 2423.28
 
-## 4. Cybersecurity
+## 3. Cloud
 
-- Momentum: -4.19
-- Discovery companies: 10
-- Validation: Excellent 286, Good 111, Neutral 1217, Poor 341
-- Ranking score: 1326.24
+- Momentum: -10.74
+- Discovery companies: 17
+- Validation: Excellent 485, Good 163, Neutral 2206, Poor 691
+- Ranking score: 2083.94
+
+## 4. Energy
+
+- Momentum: -5.03
+- Discovery companies: 9
+- Validation: Excellent 293, Good 58, Neutral 1047, Poor 247
+- Ranking score: 1194.14
 
 ## 5. Robotics
 
-- Momentum: -15.42
-- Discovery companies: 9
-- Validation: Excellent 255, Good 58, Neutral 1141, Poor 306
-- Ranking score: 1059.47
+- Momentum: -15.38
+- Discovery companies: 8
+- Validation: Excellent 198, Good 49, Neutral 921, Poor 302
+- Ranking score: 864.33
 
-## 6. EV
+## 6. Space
 
-- Momentum: -5.17
+- Momentum: -4.65
+- Discovery companies: 6
+- Validation: Excellent 163, Good 64, Neutral 734, Poor 179
+- Ranking score: 823.28
+
+## 7. Cybersecurity
+
+- Momentum: -12.93
+- Discovery companies: 10
+- Validation: Excellent 173, Good 58, Neutral 908, Poor 291
+- Ranking score: 819.64
+
+## 8. EV
+
+- Momentum: -13.25
 - Discovery companies: 4
-- Validation: Excellent 136, Good 40, Neutral 472, Poor 107
-- Ranking score: 661.5
+- Validation: Excellent 143, Good 42, Neutral 491, Poor 119
+- Ranking score: 681.08
 
-## 7. Energy
+## 9. Healthcare
 
-- Momentum: -3.30
-- Discovery companies: 7
-- Validation: Excellent 85, Good 29, Neutral 495, Poor 121
-- Ranking score: 480.2
+- Momentum: -18.13
+- Discovery companies: 3
+- Validation: Excellent 49, Good 9, Neutral 257, Poor 80
+- Ranking score: 288.87
 
-## 8. Space
+## 10. Fintech
 
-- Momentum: -1.94
-- Discovery companies: 9
-- Validation: Excellent 96, Good 19, Neutral 424, Poor 121
-- Ranking score: 477.84
-
-## 9. Quantum Computing
-
-- Momentum: -1.42
+- Momentum: N/A
 - Discovery companies: 2
-- Validation: Excellent 26, Good 39, Neutral 378, Poor 172
-- Ranking score: 332.58
+- Validation: Excellent 1, Good 0, Neutral 4, Poor 0
+- Ranking score: 63.0
 
-## 10. Healthcare
+## 11. Biotechnology
 
-- Momentum: -27.84
-- Discovery companies: 2
-- Validation: Excellent 46, Good 8, Neutral 255, Poor 66
-- Ranking score: 256.16
+- Momentum: N/A
+- Discovery companies: 0
+- Validation: Excellent 0, Good 0, Neutral 0, Poor 0
+- Ranking score: 0.0
 
-## 11. Fintech
-
-- Momentum: 3.45
-- Discovery companies: 4
-- Validation: Excellent 0, Good 0, Neutral 13, Poor 2
-- Ranking score: 126.45
-
-## 12. Biotechnology
+## 12. Quantum Computing
 
 - Momentum: N/A
 - Discovery companies: 0
