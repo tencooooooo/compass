@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Tesla, Inc.
-- Total Score: 61 / 100
+- Total Score: 57 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 439.5604
-- forward_pe: 184.8617
-- peg_ratio: 38.0000
-- price_to_book: 17.7085
+- trailing_pe: 454.6483
+- forward_pe: 191.6109
+- peg_ratio: 37.4700
+- price_to_book: 18.3164
 - sector_peer_count: 10
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 10
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-9点
+13点
 
 理由
 
-- 1M の対SPY超過リターンは +4.65pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +19.79pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは -4.98pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -13.69pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +7.32pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +16.65pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +2.37pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -12.01pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.24 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -141,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: -1.0440
-- 3M: 14.6953
-- 6M: -8.2127
-- 1Y: -4.6257
+- 1M: 2.5862
+- 3M: 12.4419
+- 6M: -0.5170
+- 1Y: -3.0123
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.7, '3M': -5.1, '6M': -3.23, '1Y': 9.06}
-- excess_returns: {'1M': 4.65, '3M': 19.79, '6M': -4.98, '1Y': -13.69}
-- latest_volume: 26,634,600.0000
-- average_volume_30d: 38,010,600.0000
+- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
+- excess_returns: {'1M': 7.32, '3M': 16.65, '6M': 2.37, '1Y': -12.01}
+- latest_volume: 46,424,800.0000
+- average_volume_30d: 37,489,183.3333
 
 ## News
 
-17点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 5.22% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が 3.43% とプラスです。
 
 Evidence
 
@@ -170,11 +170,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 0
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
-- events_with_price_reaction: 7
+- events_with_price_reaction: 1
 
 ## Note
 

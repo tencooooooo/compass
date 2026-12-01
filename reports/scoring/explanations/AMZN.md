@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Amazon.com, Inc.
-- Total Score: 77 / 100
+- Total Score: 74 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 77 点を獲得し、シグナル充足率は 77.0% です。
+- データが確認できた 100 点満点のうち 74 点を獲得し、シグナル充足率は 74.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 20.5433
-- forward_pe: 23.2581
-- peg_ratio: 0.5600
-- price_to_book: 4.4773
+- trailing_pe: 20.9167
+- forward_pe: 23.6810
+- peg_ratio: 0.5300
+- price_to_book: 4.5587
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-10点
+15点
 
 理由
 
-- 1M の対SPY超過リターンは +5.51pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +0.48pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -2.87pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは +1.59pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.56 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +10.87pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは +3.82pt で、市場並み以上です。
+- 6M の対SPY超過リターンは +1.92pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは +3.91pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.93 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -0.1885
-- 3M: -4.6203
-- 6M: -6.1041
-- 1Y: 10.6457
+- 1M: 6.1323
+- 3M: -0.3965
+- 6M: -0.9646
+- 1Y: 12.9080
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.7, '3M': -5.1, '6M': -3.23, '1Y': 9.06}
-- excess_returns: {'1M': 5.51, '3M': 0.48, '6M': -2.87, '1Y': 1.59}
-- latest_volume: 27,263,100.0000
-- average_volume_30d: 49,120,903.3333
+- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
+- excess_returns: {'1M': 10.87, '3M': 3.82, '6M': 1.92, '1Y': 3.91}
+- latest_volume: 45,621,600.0000
+- average_volume_30d: 49,294,046.6667
 
 ## News
 
-17点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 3.96% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が 1.82% とプラスです。
 
 Evidence
 
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 0
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 2
 
 ## Note
 

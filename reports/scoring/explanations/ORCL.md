@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 63 / 100
+- Total Score: 60 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.7915
-- forward_pe: 9.6873
-- peg_ratio: 2.8300
-- price_to_book: 5.2402
+- trailing_pe: 17.3103
+- forward_pe: 9.9866
+- peg_ratio: 2.5800
+- price_to_book: 5.4021
 - sector_peer_count: 16
 - trailing_pe_percentile: 28.5700
 - trailing_pe_peer_count: 15
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-1点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -20.19pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -23.62pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -48.98pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -53.96pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.41 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -16.13pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -21.45pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -52.29pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -54.39pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.94 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: -25.8821
-- 3M: -28.7198
-- 6M: -52.2100
-- 1Y: -44.9001
+- 1M: -20.8656
+- 3M: -25.6649
+- 6M: -55.1746
+- 1Y: -45.3954
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.7, '3M': -5.1, '6M': -3.23, '1Y': 9.06}
-- excess_returns: {'1M': -20.19, '3M': -23.62, '6M': -48.98, '1Y': -53.96}
-- latest_volume: 15,508,600.0000
-- average_volume_30d: 37,575,676.6667
+- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
+- excess_returns: {'1M': -16.13, '3M': -21.45, '6M': -52.29, '1Y': -54.39}
+- latest_volume: 35,476,600.0000
+- average_volume_30d: 37,554,593.3333
 
 ## News
 
-14点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
-- イベント後の平均株価反応が 3.13% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が 3.09% とプラスです。
 
 Evidence
 
@@ -170,11 +170,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 2
-- sentiment_net_ratio: 0.2000
+- positive_count: 0
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 7
 
 ## Note
 

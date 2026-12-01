@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -4.49%
+- 市場全体の1Mモメンタム平均: -3.40%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-11-28T03:33:00+00:00 / AMAT / TheStreet: Jim Cramer's says another chip stock down 56% is "comically cheap"
-- 2026-11-28T03:03:00+00:00 / AMZN / TheStreet: Amazon takes its car store abroad for the first time in 2027
-- 2026-11-28T01:26:46+00:00 / ADBE / Investing.com: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
-- 2026-11-28T01:26:46+00:00 / AMZN / Investing.com: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
-- 2026-11-28T01:19:10+00:00 / AAPL / Motley Fool: Apple Is Beating the Rest of the "Magnificent Seven" in 2026. Can It Do It Again in 2027?
+- 2026-12-01T10:03:53+00:00 / NVDA / Reuters: Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO
+- 2026-12-01T10:03:42+00:00 / AAPL / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
+- 2026-12-01T10:03:42+00:00 / MSFT / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
+- 2026-12-01T10:03:42+00:00 / NVDA / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
+- 2026-12-01T10:03:42+00:00 / AVGO / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
 
 ### 注目イベント
 
-- 2026-11-27T18:19:11+00:00 / QCOM: Qualcomm Stocks Climb 4.18% After Tying CEO Award to $500 Share Price (株価反応: 6.29%, 出来高: 9.77M)
-- 2026-11-27T18:06:02+00:00 / QCOM: Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO (株価反応: 6.29%, 出来高: 9.77M)
-- 2026-11-27T17:15:18+00:00 / QCOM: Qualcomm (QCOM) Stock Is Up 6.9% Today: Chip Stocks Rally With Market (株価反応: 6.29%, 出来高: 9.77M)
-- 2026-11-27T16:33:19+00:00 / QCOM: Qualcomm Is Betting Big on a $5 Billion Opportunity. Here’s What It Could Mean for the Stock (株価反応: 6.29%, 出来高: 9.77M)
-- 2026-11-27T13:40:36+00:00 / QCOM: Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple (株価反応: 6.29%, 出来高: 9.77M)
+- 2026-11-30T20:09:59+00:00 / QCOM: 3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge (株価反応: -4.76%, 出来高: 22.49M)
+- 2026-11-30T19:17:19+00:00 / QCOM: As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth (株価反応: -4.76%, 出来高: 22.49M)
+- 2026-11-30T19:10:18+00:00 / QCOM: Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding (株価反応: -4.76%, 出来高: 22.49M)
+- 2026-11-30T17:16:23+00:00 / QCOM: Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year (株価反応: -4.76%, 出来高: 22.49M)
+- 2026-11-30T15:58:06+00:00 / QCOM: What Triggered The Rise In Qualcomm Stock? (株価反応: -4.76%, 出来高: 22.49M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 64.83 | 16.78 | 11.85 | 6.49% | 60 |
-| Consumer Cyclical | 6 | 60.17 | 90.90 | 9.05 | 7.55% | 60 |
-| Technology | 12 | 63.58 | 33.62 | 9.97 | -15.99% | 120 |
+| Communication Services | 6 | 64.33 | 16.85 | 12.03 | 8.53% | 60 |
+| Consumer Cyclical | 6 | 57.00 | 93.25 | 9.06 | 5.58% | 60 |
+| Technology | 12 | 62.17 | 33.65 | 9.95 | -13.86% | 120 |
 
 ## 市場トレンド
 
