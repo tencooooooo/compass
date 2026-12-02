@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: ServiceNow, Inc.
-- Total Score: 50 / 100
+- Total Score: 55 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
+- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 13,278,000,000.0000
-- eps: 1.6900
+- eps: 1.3900
 - net_income: 1,748,000,000.0000
 - operating_income: 1,824,000,000.0000
 - research_and_development: 2,960,000,000.0000
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 65.2374
-- forward_pe: 18.8713
-- peg_ratio: 1.4700
-- price_to_book: 7.1866
+- trailing_pe: 64.6043
+- forward_pe: 18.6881
+- peg_ratio: 1.4500
+- price_to_book: 7.1168
 - sector_peer_count: 16
 - trailing_pe_percentile: 92.8600
 - trailing_pe_peer_count: 15
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-3点
+1点
 
 理由
 
-- 1M の対SPY超過リターンは -12.58pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -34.51pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -30.37pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -52.51pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.09 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -13.59pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -31.18pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -22.35pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -55.23pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.23 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -17.3156
-- 3M: -38.7256
-- 6M: -33.2548
-- 1Y: -43.5170
+- 1M: -15.3099
+- 3M: -34.3329
+- 6M: -23.8507
+- 1Y: -45.3939
 - benchmark: SPY
-- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
-- excess_returns: {'1M': -12.58, '3M': -34.51, '6M': -30.37, '1Y': -52.51}
-- latest_volume: 20,575,400.0000
-- average_volume_30d: 18,831,336.6667
+- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
+- excess_returns: {'1M': -13.59, '3M': -31.18, '6M': -22.35, '1Y': -55.23}
+- latest_volume: 4,297,695.0000
+- average_volume_30d: 18,854,873.1667
 
 ## News
 
-8点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -1.54% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.42% と中立圏です。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 2
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 8
+- events_with_price_reaction: 10
 
 ## Note
 

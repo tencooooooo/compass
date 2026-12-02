@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 70 / 100
+- Total Score: 71 / 100
 - Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 70 点を獲得し、シグナル充足率は 70.0% です。
+- データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 43,120,000,000.0000
-- eps: 12.8100
+- eps: 12.7000
 - net_income: 13,628,000,000.0000
 - operating_income: 8,658,000,000.0000
 - research_and_development: 10,207,000,000.0000
@@ -97,7 +97,7 @@ Evidence
 - PER はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.4433
-- forward_pe: 14.0153
-- peg_ratio: 1.3200
-- price_to_book: 6.0203
+- trailing_pe: 13.2268
+- forward_pe: 13.7895
+- peg_ratio: 1.3400
+- price_to_book: 5.9233
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
@@ -118,20 +118,20 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 28.5700
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 33.3300
+- price_to_book_percentile: 26.6700
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-9点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは -3.18pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは +4.90pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -21.87pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -3.46pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 1.60 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは +5.35pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +2.52pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -30.70pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -7.79pt と、市場を小幅に下回っています。
+- 直近出来高が30日平均の 0.18 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -7.9176
-- 3M: 0.6917
-- 6M: -24.7595
-- 1Y: 5.5380
+- 1M: 3.6371
+- 3M: -0.6300
+- 6M: -32.1975
+- 1Y: 2.0430
 - benchmark: SPY
-- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
-- excess_returns: {'1M': -3.18, '3M': 4.9, '6M': -21.87, '1Y': -3.46}
-- latest_volume: 22,493,200.0000
-- average_volume_30d: 14,100,386.6667
+- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
+- excess_returns: {'1M': 5.35, '3M': 2.52, '6M': -30.7, '1Y': -7.79}
+- latest_volume: 2,536,233.0000
+- average_volume_30d: 13,945,854.4333
 
 ## News
 
-12点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -4.76% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.65% と中立圏です。
 
 Evidence
 
@@ -169,7 +169,7 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
+- positive_count: 2
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10

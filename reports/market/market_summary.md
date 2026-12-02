@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -3.40%
+- 市場全体の1Mモメンタム平均: -1.18%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-01T10:03:53+00:00 / NVDA / Reuters: Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO
-- 2026-12-01T10:03:42+00:00 / AAPL / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
-- 2026-12-01T10:03:42+00:00 / MSFT / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
-- 2026-12-01T10:03:42+00:00 / NVDA / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
-- 2026-12-01T10:03:42+00:00 / AVGO / Reuters: Analysis-US investors seek protection from market falls as tech risks multiply​
+- 2026-12-02T17:00:00+00:00 / AAPL / Yahoo Finance Video: Warren Buffett's greatest lesson for bitcoin holders
+- 2026-12-02T16:57:42+00:00 / MSFT / GuruFocus.com: IREN stock gets a tough reality check from Wall Street
+- 2026-12-02T16:55:34+00:00 / AMZN / GuruFocus.com: Amazon Revives Bold Financing Strategy Not Used Since 2000
+- 2026-12-02T16:52:21+00:00 / AMD / 24/7 Wall St.: Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+- 2026-12-02T16:52:15+00:00 / AMZN / Yahoo Finance: Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply
 
 ### 注目イベント
 
-- 2026-11-30T20:09:59+00:00 / QCOM: 3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge (株価反応: -4.76%, 出来高: 22.49M)
-- 2026-11-30T19:17:19+00:00 / QCOM: As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth (株価反応: -4.76%, 出来高: 22.49M)
-- 2026-11-30T19:10:18+00:00 / QCOM: Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding (株価反応: -4.76%, 出来高: 22.49M)
-- 2026-11-30T17:16:23+00:00 / QCOM: Your Phone, Car and Thermostat All Run on These Chips: $90,000 Across These 3 Chipmakers Pays $1,580 a Year (株価反応: -4.76%, 出来高: 22.49M)
-- 2026-11-30T15:58:06+00:00 / QCOM: What Triggered The Rise In Qualcomm Stock? (株価反応: -4.76%, 出来高: 22.49M)
+- 2026-12-01T20:49:18+00:00 / AMAT: Bernstein Names Its Top Chip Stocks After 37% Semiconductor 投資判断表現-Off (株価反応: 4.20%, 出来高: 8.18M)
+- 2026-12-01T19:01:00+00:00 / AMAT: Nvidia Stock Faces Volatile Week With Huang Testimony, But New Export Rules Are the Real Risk, Chip Expert Says (株価反応: 4.20%, 出来高: 8.18M)
+- 2026-12-01T15:56:49+00:00 / AMAT: Bill Gates and 7 Other Big Funds Sold Waste Management Last Quarter, While 7 Bought. Who’s Right? (株価反応: 4.20%, 出来高: 8.18M)
+- 2026-12-01T17:50:34+00:00 / TXN: Is Analog Devices Still Worth Owning After Its Drop? (株価反応: 3.71%, 出来高: 7.78M)
+- 2026-12-01T17:44:12+00:00 / TXN: Should Analog Devices Stock's Drop After Earnings Worry You? (株価反応: 3.71%, 出来高: 7.78M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 64.33 | 16.85 | 12.03 | 8.53% | 60 |
-| Consumer Cyclical | 6 | 57.00 | 93.25 | 9.06 | 5.58% | 60 |
-| Technology | 12 | 62.17 | 33.65 | 9.95 | -13.86% | 120 |
+| Communication Services | 6 | 60.17 | 16.98 | 11.92 | 6.36% | 60 |
+| Consumer Cyclical | 6 | 56.33 | 95.03 | 9.00 | 3.65% | 60 |
+| Technology | 12 | 61.08 | 33.96 | 10.03 | -7.36% | 120 |
 
 ## 市場トレンド
 
@@ -49,7 +49,7 @@
 | --- | --- | --- | --- |
 | Communication Services | Positive | High | Good |
 | Consumer Cyclical | Positive | High | Neutral |
-| Technology | Risk-Off | High | Good |
+| Technology | Weak | High | Good |
 
 ## 市場心理
 

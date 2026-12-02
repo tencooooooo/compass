@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-60 / 100
+62 / 100
 
 ## Discovery Reasons
 
@@ -20,10 +20,10 @@
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +19.74pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +15.59pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +19.13pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで -2.98pt と、市場を小幅に下回っています。
+- 1Mモメンタムは対SPYで +6.40pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +16.11pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +17.32pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで -7.06pt と、市場を小幅に下回っています。
 
 ## Strengths
 
@@ -45,7 +45,7 @@ Medium
 
 ## Signal Strength
 
-Moderate(シグナル充足率: 61.91%)
+Moderate(シグナル充足率: 63.56%)
 
 ## Evidence
 
@@ -64,8 +64,8 @@ Moderate(シグナル充足率: 61.91%)
 
 ## Metrics
 
-- scoring_total: 60.0
-- signal_earned_points: 60.05
+- scoring_total: 59.0
+- signal_earned_points: 61.65
 - signal_max_points: 97.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
@@ -73,11 +73,11 @@ Moderate(シグナル充足率: 61.91%)
 - financial_health_score: 13.0
 - valuation_score: 6.0
 - news_score: 15.0
-- momentum: {'1m': 14.0414399422784, '3m': 10.487531511521421, '6m': 15.896803487608727, '1y': 6.077307717783556}
+- momentum: {'1m': 4.6870939580919355, '3m': 12.954653337176103, '6m': 15.816328600797123, '1y': 2.7772008293654165}
 - benchmark: SPY
-- excess_momentum: {'1m': 19.74, '3m': 15.59, '6m': 19.13, '1y': -2.98}
+- excess_momentum: {'1m': 6.4, '3m': 16.11, '6m': 17.32, '1y': -7.06}
 - positive_news: 1
 - watch_news: 0
 - event_count: 10
 - events_with_reaction: 10
-- sector_average_score: 60.166666666666664
+- sector_average_score: 56.333333333333336

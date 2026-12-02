@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 62 / 100
+- Total Score: 63 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -53,7 +53,7 @@ Evidence
 使用データ
 
 - total_revenue: 34,639,000,000.0000
-- eps: 2.6700
+- eps: 4.6800
 - net_income: 4,335,000,000.0000
 - operating_income: 3,694,000,000.0000
 - research_and_development: 8,091,000,000.0000
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 91.4060
-- forward_pe: 24.2530
-- peg_ratio: 11.4700
-- price_to_book: 10.2583
+- trailing_pe: 98.1944
+- forward_pe: 26.1005
+- peg_ratio: 12.0800
+- price_to_book: 11.0201
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-6点
+10点
 
 理由
 
-- 1M の対SPY超過リターンは -19.74pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -4.91pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -13.25pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンが +90.68pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +0.16pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +3.70pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -13.79pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンが +99.28pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.29 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: -24.4765
-- 3M: -9.1222
-- 6M: -16.1429
-- 1Y: 99.6733
+- 1M: -1.5612
+- 3M: 0.5452
+- 6M: -15.2931
+- 1Y: 109.1153
 - benchmark: SPY
-- benchmark_returns: {'1M': -4.74, '3M': -4.21, '6M': -2.89, '1Y': 9.0}
-- excess_returns: {'1M': -19.74, '3M': -4.91, '6M': -13.25, '1Y': 90.68}
-- latest_volume: 28,543,500.0000
-- average_volume_30d: 38,199,100.0000
+- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
+- excess_returns: {'1M': 0.16, '3M': 3.7, '6M': -13.79, '1Y': 99.28}
+- latest_volume: 11,156,702.0000
+- average_volume_30d: 38,383,660.0667
 
 ## News
 
-13点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
-- イベント後の平均株価反応が 0.76% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- イベント後の平均株価反応が -0.89% と中立圏です。
 
 Evidence
 
@@ -170,11 +170,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 1
-- sentiment_net_ratio: 0.5000
+- positive_count: 1
+- negative_count: 2
+- sentiment_net_ratio: -0.3300
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 10
 
 ## Note
 

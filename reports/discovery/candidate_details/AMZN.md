@@ -16,14 +16,14 @@
 
 - Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +10.87pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +3.82pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +1.92pt と、市場並み以上です。
-- 1Yモメンタムは対SPYで +3.91pt と、市場並み以上です。
+- 1Mモメンタムは対SPYで +8.57pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +6.09pt と、市場並み以上です。
+- 6Mモメンタムは対SPYで +6.48pt と、市場並み以上です。
+- 1Yモメンタムは対SPYで +2.39pt と、市場並み以上です。
 
 ## Strengths
 
@@ -32,7 +32,7 @@
 
 ## Watch Points
 
-- 注意材料になり得るニュース表現が 1 件あります。
+- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。
@@ -45,7 +45,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 74.43%)
+Strong(シグナル充足率: 74.69%)
 
 ## Evidence
 
@@ -64,20 +64,20 @@ Strong(シグナル充足率: 74.43%)
 
 ## Metrics
 
-- scoring_total: 74.0
-- signal_earned_points: 72.2
+- scoring_total: 76.0
+- signal_earned_points: 72.45
 - signal_max_points: 97.0
 - weak_signals: []
 - scoring_signal_strength: Strong
 - growth_score: 16.0
 - financial_health_score: 18.0
 - valuation_score: 16.0
-- news_score: 9.0
-- momentum: {'1m': 6.132325919831989, '3m': -0.39650414707553666, '6m': -0.9645638203530255, '1y': 12.908005803613356}
+- news_score: 15.0
+- momentum: {'1m': 6.857876027295484, '3m': 2.9394503496601536, '6m': 4.9816021191175555, '1y': 12.226355662610358}
 - benchmark: SPY
-- excess_momentum: {'1m': 10.87, '3m': 3.82, '6m': 1.92, '1y': 3.91}
-- positive_news: 0
-- watch_news: 1
+- excess_momentum: {'1m': 8.57, '3m': 6.09, '6m': 6.48, '1y': 2.39}
+- positive_news: 1
+- watch_news: 0
 - event_count: 10
-- events_with_reaction: 2
-- sector_average_score: 57.0
+- events_with_reaction: 10
+- sector_average_score: 56.333333333333336
