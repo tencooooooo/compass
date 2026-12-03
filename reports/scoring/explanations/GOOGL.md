@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 58 / 100
+- Total Score: 64 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 402,836,000,000.0000
-- eps: 19.2800
+- eps: 10.9100
 - net_income: 132,170,000,000.0000
 - operating_income: 129,039,000,000.0000
 - research_and_development: 61,087,000,000.0000
@@ -100,7 +100,7 @@ Evidence
 
 - PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
 - Forward PER はセクター内 88.89 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
-- PEG はセクター内 5.56 パーセンタイル / 母数 10 で、相対的に割安寄りです。
+- PEG はセクター内 0.00 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PBR はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -111,31 +111,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 15.1815
-- forward_pe: 18.9976
-- peg_ratio: 0.5200
-- price_to_book: 5.4561
+- trailing_pe: 15.2329
+- forward_pe: 19.0693
+- peg_ratio: 0.5100
+- price_to_book: 5.4377
 - sector_peer_count: 10
 - trailing_pe_percentile: 44.4400
 - trailing_pe_peer_count: 10
 - forward_pe_percentile: 88.8900
 - forward_pe_peer_count: 10
-- peg_ratio_percentile: 5.5600
+- peg_ratio_percentile: 0
 - peg_ratio_peer_count: 10
 - price_to_book_percentile: 66.6700
 - price_to_book_peer_count: 10
 
 ## Momentum
 
-5点
+4点
 
 理由
 
-- 1M の対SPY超過リターンは +6.65pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -9.95pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -16.85pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -16.62pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.27 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +6.17pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -10.62pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -19.67pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -17.03pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 4.9321
-- 3M: -13.1057
-- 6M: -18.3506
-- 1Y: -6.7892
+- 1M: 4.1710
+- 3M: -14.7695
+- 6M: -21.5261
+- 1Y: -7.3910
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
-- excess_returns: {'1M': 6.65, '3M': -9.95, '6M': -16.85, '1Y': -16.62}
-- latest_volume: 11,160,865.0000
-- average_volume_30d: 41,525,468.8333
+- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
+- excess_returns: {'1M': 6.17, '3M': -10.62, '6M': -19.67, '1Y': -17.03}
+- latest_volume: 27,411,213.0000
+- average_volume_30d: 42,292,597.1000
 
 ## News
 
-8点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
-- イベント後の平均株価反応が -2.41% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 0.03% と中立圏です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
+- positive_count: 1
 - negative_count: 0
-- sentiment_net_ratio: N/A
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

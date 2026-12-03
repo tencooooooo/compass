@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Home Depot, Inc.
-- Total Score: 59 / 100
+- Total Score: 54 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
+- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -51,7 +51,7 @@ Evidence
 使用データ
 
 - total_revenue: 164,683,000,000.0000
-- eps: 14.4000
+- eps: 14.2600
 - net_income: 14,156,000,000.0000
 - operating_income: 20,890,000,000.0000
 - research_and_development: N/A
@@ -97,7 +97,7 @@ Evidence
 
 理由
 
-- PER はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
+- PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。
 - Forward PER はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。
 - PEG はセクター内 100.00 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
 - PBR はセクター内 100.00 パーセンタイル / 母数 5 で、相対的な加点は抑えています。
@@ -110,12 +110,12 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.8014
-- forward_pe: 22.7802
-- peg_ratio: 251.0000
-- price_to_book: 19.6555
+- trailing_pe: 24.5755
+- forward_pe: 22.6354
+- peg_ratio: 251.7300
+- price_to_book: 19.5305
 - sector_peer_count: 10
-- trailing_pe_percentile: 66.6700
+- trailing_pe_percentile: 55.5600
 - trailing_pe_peer_count: 10
 - forward_pe_percentile: 33.3300
 - forward_pe_peer_count: 10
@@ -130,11 +130,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +6.40pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +16.11pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +17.32pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -7.06pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.15 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +8.36pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +15.72pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +17.20pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -6.57pt と、市場を小幅に下回っています。
+- 直近出来高が30日平均の 0.57 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -143,25 +143,25 @@ Evidence
 
 使用データ
 
-- 1M: 4.6871
-- 3M: 12.9547
-- 6M: 15.8163
-- 1Y: 2.7772
+- 1M: 6.3568
+- 3M: 11.5698
+- 6M: 15.3364
+- 1Y: 3.0759
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
-- excess_returns: {'1M': 6.4, '3M': 16.11, '6M': 17.32, '1Y': -7.06}
-- latest_volume: 734,155.0000
-- average_volume_30d: 4,873,821.8333
+- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
+- excess_returns: {'1M': 8.36, '3M': 15.72, '6M': 17.2, '1Y': -6.57}
+- latest_volume: 2,812,482.0000
+- average_volume_30d: 4,967,462.7333
 
 ## News
 
-15点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 0.16% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
+- イベント後の平均株価反応が -0.27% と中立圏です。
 
 Evidence
 
@@ -172,9 +172,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 2
+- negative_count: 3
+- sentiment_net_ratio: -0.2000
 - event_count: 10
 - events_with_price_reaction: 10
 

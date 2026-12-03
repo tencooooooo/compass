@@ -2,7 +2,7 @@
   "project": "Compass",
   "engine": "Explainable Scoring Engine",
   "version": "v1.0-alpha",
-  "generated_at": "2026-12-02T12:09:01.911205-05:00",
+  "generated_at": "2026-12-03T16:17:03.439395-05:00",
   "max_score": 100,
   "category_max_score": 20,
   "failed_tickers": [],
@@ -10,7 +10,7 @@
     {
       "ticker": "AAPL",
       "company_name": "Apple Inc.",
-      "total_score": 58,
+      "total_score": 52,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -24,10 +24,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 58.0,
+        "signal_rate": 52.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。",
+          "データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -51,7 +51,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 478834000000.0,
-            "eps": 8.91,
+            "eps": 9.01,
             "net_income": 132175000000.0,
             "operating_income": 158063000000.0,
             "research_and_development": 45765000000.0,
@@ -112,10 +112,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 39.390583,
-            "forward_pe": 33.195786,
-            "peg_ratio": 4.0,
-            "price_to_book": 45.503708,
+            "trailing_pe": 38.624725,
+            "forward_pe": 32.806095,
+            "peg_ratio": 3.96,
+            "price_to_book": 44.969532,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 78.57,
             "trailing_pe_peer_count": 15,
@@ -128,14 +128,14 @@
           }
         },
         "Momentum": {
-          "score": 16,
+          "score": 14,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +5.54pt で、市場並み以上です。",
-            "3M の対SPY超過リターンが +11.25pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンが +14.81pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンが +14.58pt と、市場を大きく上回っています。",
-            "直近出来高が30日平均の 0.19 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +6.58pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは +9.91pt で、市場並み以上です。",
+            "6M の対SPY超過リターンが +13.48pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンが +11.98pt と、市場を大きく上回っています。",
+            "直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -143,34 +143,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 3.8228314246709116,
-            "3M": 8.091282836306522,
-            "6M": 13.310237399000032,
-            "1Y": 24.4116907343515,
+            "1M": 4.583774176112465,
+            "3M": 5.759597506899612,
+            "6M": 11.625772538045846,
+            "1Y": 21.61794207921915,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 5.54,
-              "3M": 11.25,
-              "6M": 14.81,
-              "1Y": 14.58
+              "1M": 6.58,
+              "3M": 9.91,
+              "6M": 13.48,
+              "1Y": 11.98
             },
-            "latest_volume": 8810180.0,
-            "average_volume_30d": 46782686.0
+            "latest_volume": 32887463.0,
+            "average_volume_30d": 47427518.766666666
           }
         },
         "News": {
-          "score": 11,
+          "score": 7,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が -0.06% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
+            "イベント後の平均株価反応が -1.17% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -181,8 +181,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 1,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "negative_count": 2,
+            "sentiment_net_ratio": -0.33,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -200,7 +200,7 @@
     {
       "ticker": "MSFT",
       "company_name": "Microsoft Corporation",
-      "total_score": 65,
+      "total_score": 67,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -214,10 +214,10 @@
       },
       "signal_strength": {
         "level": "Strong",
-        "signal_rate": 65.0,
+        "signal_rate": 67.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
+          "データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。",
           "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -241,7 +241,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 331839000000.0,
-            "eps": 19.16,
+            "eps": 18.0,
             "net_income": 133749000000.0,
             "operating_income": 155237000000.0,
             "research_and_development": 35562000000.0,
@@ -292,7 +292,7 @@
           "reasons": [
             "PER はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。",
             "Forward PER はセクター内 73.33 パーセンタイル / 母数 16 で、中位レンジです。",
-            "PEG はセクター内 46.43 パーセンタイル / 母数 15 で、中位レンジです。",
+            "PEG はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。",
             "PBR はセクター内 53.33 パーセンタイル / 母数 16 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
@@ -302,16 +302,16 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 24.637787,
-            "forward_pe": 19.50358,
+            "trailing_pe": 24.379436,
+            "forward_pe": 19.27991,
             "peg_ratio": 1.54,
-            "price_to_book": 7.4515,
+            "price_to_book": 7.373364,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 50.0,
             "trailing_pe_peer_count": 15,
             "forward_pe_percentile": 73.33,
             "forward_pe_peer_count": 16,
-            "peg_ratio_percentile": 46.43,
+            "peg_ratio_percentile": 50.0,
             "peg_ratio_peer_count": 15,
             "price_to_book_percentile": 53.33,
             "price_to_book_peer_count": 16
@@ -321,11 +321,11 @@
           "score": 7,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -5.03pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンは -1.66pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンが +12.37pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンは -12.06pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.26 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -8.17pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンは -4.11pt と、市場を小幅に下回っています。",
+            "6M の対SPY超過リターンが +11.40pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンは -13.52pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.71 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -333,34 +333,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -6.747560139060753,
-            "3M": -4.814267980682428,
-            "6M": 10.870034290053088,
-            "1Y": -2.2266614996848717,
+            "1M": -10.168657739713735,
+            "3M": -8.25446444198611,
+            "6M": 9.541726737896921,
+            "1Y": -3.881329808665178,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -5.03,
-              "3M": -1.66,
-              "6M": 12.37,
-              "1Y": -12.06
+              "1M": -8.17,
+              "3M": -4.11,
+              "6M": 11.4,
+              "1Y": -13.52
             },
-            "latest_volume": 7133280.0,
-            "average_volume_30d": 27446369.333333332
+            "latest_volume": 19986013.0,
+            "average_volume_30d": 28177870.433333334
           }
         },
         "News": {
-          "score": 8,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 5 件(純比率 -0.67)で、センチメントは 1.3 点です。",
-            "イベント後の平均株価反応が -0.73% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベント後の平均株価反応が -1.98% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -370,9 +370,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 5,
-            "sentiment_net_ratio": -0.67,
+            "positive_count": 3,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -390,24 +390,24 @@
     {
       "ticker": "NVDA",
       "company_name": "NVIDIA Corporation",
-      "total_score": 60,
+      "total_score": 63,
       "max_score": 100,
       "confidence": {
-        "level": "High",
-        "completeness_score": 100,
+        "level": "Medium",
+        "completeness_score": 95.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 0 件です。",
-          "主要データが比較的そろっており、説明可能性は高めです。",
+          "欠損または計算不可の項目数は 1 件です。",
+          "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 60.0,
+        "signal_rate": 63.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
+          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -432,7 +432,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 215938000000.0,
-            "eps": 9.56,
+            "eps": 4.93,
             "net_income": 120067000000.0,
             "operating_income": 130387000000.0,
             "research_and_development": 18497000000.0,
@@ -455,23 +455,25 @@
           }
         },
         "Financial Health": {
-          "score": 20,
+          "score": 14,
           "max_score": 20,
           "reasons": [
             "現金 がプラスで確認できるため加点しています。",
             "自己資本がプラスで、財務基盤を確認できます。",
-            "総負債/自己資本が 0.31 倍で、負債負担は相対的に抑えられています。",
-            "長期債務が総負債に対して過度に大きくないため加点しています。",
+            "総負債が取得できないため、負債項目は加点していません。",
+            "長期債務が確認できるため、返済負担の継続確認が必要です。",
             "Current Ratio が 3.91 で、短期支払余力が確認できます。"
           ],
           "evidence": [
             "Financials",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "total_liabilities"
+          ],
           "metrics": {
             "cash": 10605000000.0,
-            "total_liabilities": 49510000000.0,
+            "total_liabilities": null,
             "shareholders_equity": 157293000000.0,
             "long_term_debt": 7469000000.0,
             "current_ratio": 3.905263812455306
@@ -484,7 +486,7 @@
             "PER はセクター内 21.43 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
             "Forward PER はセクター内 13.33 パーセンタイル / 母数 16 で、相対的に割安寄りです。",
             "PEG はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
-            "PBR はセクター内 86.67 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
+            "PBR はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -493,10 +495,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 15.878661,
-            "forward_pe": 9.141671,
+            "trailing_pe": 16.172932,
+            "forward_pe": 9.067598,
             "peg_ratio": 0.17,
-            "price_to_book": 13.722654,
+            "price_to_book": 13.611463,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 21.43,
             "trailing_pe_peer_count": 15,
@@ -504,19 +506,19 @@
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 7.14,
             "peg_ratio_peer_count": 15,
-            "price_to_book_percentile": 86.67,
+            "price_to_book_percentile": 80.0,
             "price_to_book_peer_count": 16
           }
         },
         "Momentum": {
-          "score": 1,
+          "score": 3,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -23.15pt と、市場を大きく下回っています。",
-            "3M の対SPY超過リターンは -29.12pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -27.64pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -25.25pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.39 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -25.04pt と、市場を大きく下回っています。",
+            "3M の対SPY超過リターンは -29.76pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -29.09pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -26.33pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.90 倍で、通常水準の流動性があります。"
           ],
           "evidence": [
             "Prices",
@@ -524,34 +526,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -24.86389727873093,
-            "3M": -32.27134060007232,
-            "6M": -29.142244277070677,
-            "1Y": -15.415891924683518,
+            "1M": -27.03533956358098,
+            "3M": -33.9113974247445,
+            "6M": -30.95243493148672,
+            "1Y": -16.691296304676275,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -23.15,
-              "3M": -29.12,
-              "6M": -27.64,
-              "1Y": -25.25
+              "1M": -25.04,
+              "3M": -29.76,
+              "6M": -29.09,
+              "1Y": -26.33
             },
-            "latest_volume": 107822847.0,
-            "average_volume_30d": 279632458.23333335
+            "latest_volume": 260536421.0,
+            "average_volume_30d": 288748907.3666667
           }
         },
         "News": {
-          "score": 4,
+          "score": 11,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。",
-            "イベント後の平均株価反応が -3.10% と弱く、注意が必要です。"
+            "見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。",
+            "イベント後の平均株価反応が -0.76% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -562,8 +564,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 0,
-            "negative_count": 1,
-            "sentiment_net_ratio": -1.0,
+            "negative_count": 0,
+            "sentiment_net_ratio": null,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -581,7 +583,7 @@
     {
       "ticker": "AMD",
       "company_name": "Advanced Micro Devices, Inc.",
-      "total_score": 63,
+      "total_score": 65,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -594,12 +596,12 @@
         ]
       },
       "signal_strength": {
-        "level": "Moderate",
-        "signal_rate": 63.0,
+        "level": "Strong",
+        "signal_rate": 65.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
-          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
+          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -623,7 +625,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 34639000000.0,
-            "eps": 4.68,
+            "eps": 2.67,
             "net_income": 4335000000.0,
             "operating_income": 3694000000.0,
             "research_and_development": 8091000000.0,
@@ -684,10 +686,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 98.19444,
-            "forward_pe": 26.100473,
-            "peg_ratio": 12.08,
-            "price_to_book": 11.020119,
+            "trailing_pe": 104.79274,
+            "forward_pe": 27.804913,
+            "peg_ratio": 12.93,
+            "price_to_book": 11.760629,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 100,
             "trailing_pe_peer_count": 15,
@@ -700,14 +702,14 @@
           }
         },
         "Momentum": {
-          "score": 10,
+          "score": 13,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +0.16pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは +3.70pt で、市場並み以上です。",
-            "6M の対SPY超過リターンは -13.79pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンが +99.28pt と、市場を大きく上回っています。",
-            "直近出来高が30日平均の 0.29 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +3.35pt で、市場並み以上です。",
+            "3M の対SPY超過リターンが +11.66pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンは -4.40pt と、市場を小幅に下回っています。",
+            "1Y の対SPY超過リターンが +118.21pt と、市場を大きく上回っています。",
+            "直近出来高が30日平均の 0.71 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -715,34 +717,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -1.561179004580709,
-            "3M": 0.5451780476949166,
-            "6M": -15.293118818519982,
-            "1Y": 109.11530752508418,
+            "1M": 1.3494521309487402,
+            "3M": 7.512712368148937,
+            "6M": -6.263382791796033,
+            "1Y": 127.85262040487966,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 0.16,
-              "3M": 3.7,
-              "6M": -13.79,
-              "1Y": 99.28
+              "1M": 3.35,
+              "3M": 11.66,
+              "6M": -4.4,
+              "1Y": 118.21
             },
-            "latest_volume": 11156702.0,
-            "average_volume_30d": 38383660.06666667
+            "latest_volume": 27890671.0,
+            "average_volume_30d": 39119285.7
           }
         },
         "News": {
-          "score": 10,
+          "score": 9,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
-            "イベント後の平均株価反応が -0.89% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。",
+            "イベント後の平均株価反応が 7.14% とプラスです。"
           ],
           "evidence": [
             "News",
@@ -752,11 +754,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 2,
-            "sentiment_net_ratio": -0.33,
+            "positive_count": 0,
+            "negative_count": 1,
+            "sentiment_net_ratio": -1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -772,7 +774,7 @@
     {
       "ticker": "AVGO",
       "company_name": "Broadcom Inc.",
-      "total_score": 60,
+      "total_score": 65,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -785,12 +787,12 @@
         ]
       },
       "signal_strength": {
-        "level": "Moderate",
-        "signal_rate": 60.0,
+        "level": "Strong",
+        "signal_rate": 65.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
-          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
+          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -814,7 +816,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 63887000000.0,
-            "eps": 7.83,
+            "eps": 4.91,
             "net_income": 23126000000.0,
             "operating_income": 26075000000.0,
             "research_and_development": 10977000000.0,
@@ -864,7 +866,7 @@
           "max_score": 20,
           "reasons": [
             "PER はセクター内 85.71 パーセンタイル / 母数 15 で、相対的な加点は抑えています。",
-            "Forward PER はセクター内 60.00 パーセンタイル / 母数 16 で、中位レンジです。",
+            "Forward PER はセクター内 53.33 パーセンタイル / 母数 16 で、中位レンジです。",
             "PEG はセクター内 21.43 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
             "PBR はセクター内 93.33 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
@@ -875,14 +877,14 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 43.348022,
-            "forward_pe": 17.556688,
-            "peg_ratio": 0.98,
-            "price_to_book": 16.253952,
+            "trailing_pe": 41.706665,
+            "forward_pe": 17.822327,
+            "peg_ratio": 1.03,
+            "price_to_book": 16.477348,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 85.71,
             "trailing_pe_peer_count": 15,
-            "forward_pe_percentile": 60.0,
+            "forward_pe_percentile": 53.33,
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 21.43,
             "peg_ratio_peer_count": 15,
@@ -891,14 +893,14 @@
           }
         },
         "Momentum": {
-          "score": 5,
+          "score": 6,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +7.03pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは -4.27pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンは -27.45pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -21.28pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.24 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +5.60pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは +0.66pt で、市場並み以上です。",
+            "6M の対SPY超過リターンは -15.72pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -18.80pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.53 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -906,34 +908,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 5.314526709533146,
-            "3M": -7.424853147063895,
-            "6M": -28.946223144815015,
-            "1Y": -11.44885790373363,
+            "1M": 3.597983173387033,
+            "3M": -3.4867994288035775,
+            "6M": -17.58322824868363,
+            "1Y": -9.1547139010902,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 7.03,
-              "3M": -4.27,
-              "6M": -27.45,
-              "1Y": -21.28
+              "1M": 5.6,
+              "3M": 0.66,
+              "6M": -15.72,
+              "1Y": -18.8
             },
-            "latest_volume": 6850468.0,
-            "average_volume_30d": 28727228.933333334
+            "latest_volume": 15484647.0,
+            "average_volume_30d": 29035758.233333334
           }
         },
         "News": {
-          "score": 10,
+          "score": 14,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 4 件(純比率 -0.33)で、センチメントは 2.7 点です。",
-            "イベント後の平均株価反応が -0.73% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "イベント後の平均株価反応が 1.09% とプラスです。"
           ],
           "evidence": [
             "News",
@@ -944,8 +946,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 2,
-            "negative_count": 4,
-            "sentiment_net_ratio": -0.33,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.33,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -963,7 +965,7 @@
     {
       "ticker": "ORCL",
       "company_name": "Oracle Corporation",
-      "total_score": 57,
+      "total_score": 62,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -977,10 +979,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 57.0,
+        "signal_rate": 62.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。",
+          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -1005,7 +1007,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 67357000000.0,
-            "eps": 6.31,
+            "eps": 5.94,
             "net_income": 17087000000.0,
             "operating_income": 22444000000.0,
             "research_and_development": 10272000000.0,
@@ -1054,7 +1056,7 @@
           "score": 16,
           "max_score": 20,
           "reasons": [
-            "PER はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。",
+            "PER はセクター内 35.71 パーセンタイル / 母数 15 で、中位レンジです。",
             "Forward PER はセクター内 20.00 パーセンタイル / 母数 16 で、相対的に割安寄りです。",
             "PEG はセクター内 71.43 パーセンタイル / 母数 15 で、中位レンジです。",
             "PBR はセクター内 20.00 パーセンタイル / 母数 16 で、相対的に割安寄りです。",
@@ -1066,12 +1068,12 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 16.939777,
-            "forward_pe": 9.665597,
+            "trailing_pe": 16.876175,
+            "forward_pe": 9.736129,
             "peg_ratio": 2.75,
-            "price_to_book": 5.228429,
+            "price_to_book": 5.2665815,
             "sector_peer_count": 16,
-            "trailing_pe_percentile": 28.57,
+            "trailing_pe_percentile": 35.71,
             "trailing_pe_peer_count": 15,
             "forward_pe_percentile": 20.0,
             "forward_pe_peer_count": 16,
@@ -1082,14 +1084,14 @@
           }
         },
         "Momentum": {
-          "score": 2,
+          "score": 1,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -8.61pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンは -23.23pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -51.75pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -55.92pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.30 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -12.68pt と、市場を大きく下回っています。",
+            "3M の対SPY超過リターンは -25.70pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -52.26pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -55.39pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -1097,34 +1099,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -10.329644619453074,
-            "3M": -26.380526812148155,
-            "6M": -53.25242754723648,
-            "1Y": -46.08571724291041,
+            "1M": -14.676284899083267,
+            "3M": -29.844055945307424,
+            "6M": -54.11518146072193,
+            "1Y": -45.74311839273316,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -8.61,
-              "3M": -23.23,
-              "6M": -51.75,
-              "1Y": -55.92
+              "1M": -12.68,
+              "3M": -25.7,
+              "6M": -52.26,
+              "1Y": -55.39
             },
-            "latest_volume": 11223653.0,
-            "average_volume_30d": 37142911.766666666
+            "latest_volume": 26104338.0,
+            "average_volume_30d": 37575741.266666666
           }
         },
         "News": {
-          "score": 7,
+          "score": 13,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
-            "イベント後の平均株価反応が -2.13% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベント後の平均株価反応が 0.45% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -1134,9 +1136,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 2,
-            "sentiment_net_ratio": -0.33,
+            "positive_count": 3,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -1154,7 +1156,7 @@
     {
       "ticker": "CRM",
       "company_name": "Salesforce, Inc.",
-      "total_score": 65,
+      "total_score": 64,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -1167,12 +1169,12 @@
         ]
       },
       "signal_strength": {
-        "level": "Strong",
-        "signal_rate": 65.0,
+        "level": "Moderate",
+        "signal_rate": 64.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
-          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。",
+          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -1180,9 +1182,9 @@
           "score": 17,
           "max_score": 20,
           "reasons": [
-            "revenue_growth(直近4四半期平均) は 10.62% で、プラス成長を維持しています。",
-            "eps_growth(直近4四半期平均) は 60.75% で、+30%以上の高成長です。",
-            "eps_growth は直近四半期が前四半期より +66.68pt 高く、成長の加速がみられます。",
+            "revenue_growth(直近4四半期平均) は 11.52% で、プラス成長を維持しています。",
+            "eps_growth(直近4四半期平均) は 55.62% で、+30%以上の高成長です。",
+            "eps_growth は直近四半期が前四半期より -106.09pt 低く、成長の減速に注意が必要です。",
             "純利益 がプラスで確認できるため加点しています。",
             "営業利益 がプラスで確認できるため加点しています。",
             "研究開発費が確認でき、将来成長への投資が続いています。",
@@ -1195,25 +1197,25 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 41525000000.0,
-            "eps": 10.99,
+            "eps": 7.85,
             "net_income": 7457000000.0,
             "operating_income": 8917000000.0,
             "research_and_development": 5993000000.0,
-            "revenue_yoy_growth": 10.83,
-            "eps_yoy_growth": 118.88,
-            "revenue_yoy_growth_avg": 10.62,
-            "eps_yoy_growth_avg": 60.75,
+            "revenue_yoy_growth": 13.36,
+            "eps_yoy_growth": 12.79,
+            "revenue_yoy_growth_avg": 11.52,
+            "eps_yoy_growth_avg": 55.62,
             "revenue_growth_quarters": [
+              "2026-Q4",
               "2026-Q3",
               "2026-Q2",
-              "2025-Q4",
-              "2025-Q3"
+              "2025-Q4"
             ],
             "eps_growth_quarters": [
+              "2026-Q4",
               "2026-Q3",
               "2026-Q2",
-              "2025-Q4",
-              "2025-Q3"
+              "2025-Q4"
             ]
           }
         },
@@ -1244,7 +1246,7 @@
           "score": 16,
           "max_score": 20,
           "reasons": [
-            "PER はセクター内 35.71 パーセンタイル / 母数 15 で、中位レンジです。",
+            "PER はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。",
             "Forward PER はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。",
             "PEG はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
             "PBR はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。",
@@ -1256,12 +1258,12 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 17.568243,
-            "forward_pe": 12.041765,
-            "peg_ratio": 0.51,
-            "price_to_book": 4.140397,
+            "trailing_pe": 16.73193,
+            "forward_pe": 11.406822,
+            "peg_ratio": 0.39,
+            "price_to_book": 3.9217706,
             "sector_peer_count": 16,
-            "trailing_pe_percentile": 35.71,
+            "trailing_pe_percentile": 28.57,
             "trailing_pe_peer_count": 15,
             "forward_pe_percentile": 26.67,
             "forward_pe_peer_count": 16,
@@ -1272,14 +1274,14 @@
           }
         },
         "Momentum": {
-          "score": 4,
+          "score": 5,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -12.94pt と、市場を大きく下回っています。",
-            "3M の対SPY超過リターンは -21.58pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは +3.21pt で、市場並み以上です。",
-            "1Y の対SPY超過リターンは -26.22pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.39 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -15.70pt と、市場を大きく下回っています。",
+            "3M の対SPY超過リターンは -26.57pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -0.83pt と、市場を小幅に下回っています。",
+            "1Y の対SPY超過リターンは -31.06pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 3.06 倍で、市場関心の高まりが確認できます。"
           ],
           "evidence": [
             "Prices",
@@ -1287,34 +1289,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -14.656466075672478,
-            "3M": -24.738407595353614,
-            "6M": 1.7096061458570782,
-            "1Y": -16.39082711153839,
+            "1M": -17.695766249082638,
+            "3M": -30.718245010621846,
+            "6M": -2.6889658088624544,
+            "1Y": -21.421686881272922,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -12.94,
-              "3M": -21.58,
-              "6M": 3.21,
-              "1Y": -26.22
+              "1M": -15.7,
+              "3M": -26.57,
+              "6M": -0.83,
+              "1Y": -31.06
             },
-            "latest_volume": 2741946.0,
-            "average_volume_30d": 7046514.866666666
+            "latest_volume": 24867192.0,
+            "average_volume_30d": 8119546.4
           }
         },
         "News": {
-          "score": 12,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
-            "イベント後の平均株価反応が -0.75% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベント後の平均株価反応が -4.93% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -1324,9 +1326,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
+            "positive_count": 3,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.33,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -1344,7 +1346,7 @@
     {
       "ticker": "ADBE",
       "company_name": "Adobe Inc.",
-      "total_score": 54,
+      "total_score": 57,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -1358,10 +1360,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 54.0,
+        "signal_rate": 57.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。",
+          "データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -1384,7 +1386,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 23769000000.0,
-            "eps": 17.65,
+            "eps": 16.73,
             "net_income": 7130000000.0,
             "operating_income": 8706000000.0,
             "research_and_development": 4294000000.0,
@@ -1435,7 +1437,7 @@
           "reasons": [
             "PER はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
             "Forward PER はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。",
-            "PEG はセクター内 46.43 パーセンタイル / 母数 15 で、中位レンジです。",
+            "PEG はセクター内 42.86 パーセンタイル / 母数 15 で、中位レンジです。",
             "PBR はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
@@ -1445,30 +1447,30 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 12.568233,
-            "forward_pe": 8.093839,
-            "peg_ratio": 1.54,
-            "price_to_book": 7.3729286,
+            "trailing_pe": 12.161363,
+            "forward_pe": 7.9471874,
+            "peg_ratio": 1.52,
+            "price_to_book": 7.2393394,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 7.14,
             "trailing_pe_peer_count": 15,
             "forward_pe_percentile": 6.67,
             "forward_pe_peer_count": 16,
-            "peg_ratio_percentile": 46.43,
+            "peg_ratio_percentile": 42.86,
             "peg_ratio_peer_count": 15,
             "price_to_book_percentile": 46.67,
             "price_to_book_peer_count": 16
           }
         },
         "Momentum": {
-          "score": 1,
+          "score": 4,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -10.07pt と、市場を大きく下回っています。",
-            "3M の対SPY超過リターンは -17.56pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -11.93pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -41.12pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.24 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -9.51pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンは -19.63pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -13.86pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -42.17pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 1.01 倍で、通常水準の流動性があります。"
           ],
           "evidence": [
             "Prices",
@@ -1476,25 +1478,25 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -11.786973058440912,
-            "3M": -20.71578928768578,
-            "6M": -13.429086644962313,
-            "1Y": -31.290290929828096,
+            "1M": -11.509710693631435,
+            "3M": -23.776028850885837,
+            "6M": -15.714733286513432,
+            "1Y": -32.52687363901772,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -10.07,
-              "3M": -17.56,
-              "6M": -11.93,
-              "1Y": -41.12
+              "1M": -9.51,
+              "3M": -19.63,
+              "6M": -13.86,
+              "1Y": -42.17
             },
-            "latest_volume": 948841.0,
-            "average_volume_30d": 3882164.7
+            "latest_volume": 4015194.0,
+            "average_volume_30d": 3976873.1333333333
           }
         },
         "News": {
@@ -1502,8 +1504,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
-            "イベント後の平均株価反応が -1.02% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "イベント後の平均株価反応が -1.82% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -1513,9 +1515,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
-            "negative_count": 2,
-            "sentiment_net_ratio": 0.2,
+            "positive_count": 2,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.33,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -1574,7 +1576,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 43120000000.0,
-            "eps": 12.7,
+            "eps": 12.81,
             "net_income": 13628000000.0,
             "operating_income": 8658000000.0,
             "research_and_development": 10207000000.0,
@@ -1624,7 +1626,7 @@
           "max_score": 20,
           "reasons": [
             "PER はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。",
-            "Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。",
+            "Forward PER はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。",
             "PEG はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。",
             "PBR はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
@@ -1635,14 +1637,14 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 13.226771,
-            "forward_pe": 13.789536,
+            "trailing_pe": 13.642453,
+            "forward_pe": 13.875731,
             "peg_ratio": 1.34,
-            "price_to_book": 5.92334,
+            "price_to_book": 5.9603653,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 14.29,
             "trailing_pe_peer_count": 15,
-            "forward_pe_percentile": 40.0,
+            "forward_pe_percentile": 33.33,
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 28.57,
             "peg_ratio_peer_count": 15,
@@ -1654,11 +1656,11 @@
           "score": 7,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +5.35pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは +2.52pt で、市場並み以上です。",
-            "6M の対SPY超過リターンは -30.70pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -7.79pt と、市場を小幅に下回っています。",
-            "直近出来高が30日平均の 0.18 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +4.80pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは +4.42pt で、市場並み以上です。",
+            "6M の対SPY超過リターンは -28.08pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -8.56pt と、市場を小幅に下回っています。",
+            "直近出来高が30日平均の 0.60 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -1666,25 +1668,25 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 3.6370953886128654,
-            "3M": -0.6300298080754231,
-            "6M": -32.19751149251876,
-            "1Y": 2.0430088589091038,
+            "1M": 2.7975468639628276,
+            "3M": 0.2728785875849204,
+            "6M": -29.93777249988236,
+            "1Y": 1.083788523905033,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 5.35,
-              "3M": 2.52,
-              "6M": -30.7,
-              "1Y": -7.79
+              "1M": 4.8,
+              "3M": 4.42,
+              "6M": -28.08,
+              "1Y": -8.56
             },
-            "latest_volume": 2536233.0,
-            "average_volume_30d": 13945854.433333334
+            "latest_volume": 8580414.0,
+            "average_volume_30d": 14215963.8
           }
         },
         "News": {
@@ -1692,8 +1694,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -0.65% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -0.46% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -1703,7 +1705,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
+            "positive_count": 1,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -1723,7 +1725,7 @@
     {
       "ticker": "TXN",
       "company_name": "Texas Instruments Incorporated",
-      "total_score": 62,
+      "total_score": 63,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -1737,10 +1739,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 62.0,
+        "signal_rate": 63.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
+          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -1764,7 +1766,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 17682000000.0,
-            "eps": 8.0,
+            "eps": 5.50165,
             "net_income": 5001000000.0,
             "operating_income": 6140000000.0,
             "research_and_development": 2083000000.0,
@@ -1816,7 +1818,7 @@
             "PER はセクター内 71.43 パーセンタイル / 母数 15 で、中位レンジです。",
             "Forward PER はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
             "PEG はセクター内 100.00 パーセンタイル / 母数 15 で、相対的な加点は抑えています。",
-            "PBR はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
+            "PBR はセクター内 86.67 パーセンタイル / 母数 16 で、相対的な加点は抑えています。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -1825,10 +1827,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 35.77625,
-            "forward_pe": 24.335701,
-            "peg_ratio": 49.52,
-            "price_to_book": 13.63554,
+            "trailing_pe": 38.21401,
+            "forward_pe": 25.051634,
+            "peg_ratio": 49.59,
+            "price_to_book": 14.036685,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 71.43,
             "trailing_pe_peer_count": 15,
@@ -1836,7 +1838,7 @@
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 100,
             "peg_ratio_peer_count": 15,
-            "price_to_book_percentile": 80.0,
+            "price_to_book_percentile": 86.67,
             "price_to_book_peer_count": 16
           }
         },
@@ -1844,11 +1846,11 @@
           "score": 11,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -3.49pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンが +16.06pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンは -4.80pt と、市場を小幅に下回っています。",
-            "1Y の対SPY超過リターンが +64.12pt と、市場を大きく上回っています。",
-            "直近出来高が30日平均の 0.17 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -3.72pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンが +20.79pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンは -0.69pt と、市場を小幅に下回っています。",
+            "1Y の対SPY超過リターンが +62.13pt と、市場を大きく上回っています。",
+            "直近出来高が30日平均の 0.59 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -1856,34 +1858,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -5.2082580759374615,
-            "3M": 12.907125124078794,
-            "6M": -6.296268032508991,
-            "1Y": 73.95728370657861,
+            "1M": -5.715378383213837,
+            "3M": 16.640292701479346,
+            "6M": -2.549703059522545,
+            "1Y": 71.77238535769708,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -3.49,
-              "3M": 16.06,
-              "6M": -4.8,
-              "1Y": 64.12
+              "1M": -3.72,
+              "3M": 20.79,
+              "6M": -0.69,
+              "1Y": 62.13
             },
-            "latest_volume": 1571890.0,
-            "average_volume_30d": 9096796.333333334
+            "latest_volume": 5397470.0,
+            "average_volume_30d": 9085059.0
           }
         },
         "News": {
-          "score": 12,
+          "score": 13,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
-            "イベント後の平均株価反応が 0.38% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベント後の平均株価反応が -0.69% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -1893,9 +1895,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
+            "positive_count": 3,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.33,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -1913,7 +1915,7 @@
     {
       "ticker": "NOW",
       "company_name": "ServiceNow, Inc.",
-      "total_score": 55,
+      "total_score": 53,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -1927,10 +1929,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 55.0,
+        "signal_rate": 53.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。",
+          "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -1954,7 +1956,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 13278000000.0,
-            "eps": 1.39,
+            "eps": 1.69,
             "net_income": 1748000000.0,
             "operating_income": 1824000000.0,
             "research_and_development": 2960000000.0,
@@ -2015,10 +2017,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 64.60432,
-            "forward_pe": 18.688128,
-            "peg_ratio": 1.45,
-            "price_to_book": 7.1168175,
+            "trailing_pe": 63.129498,
+            "forward_pe": 18.261505,
+            "peg_ratio": 1.44,
+            "price_to_book": 6.954351,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 92.86,
             "trailing_pe_peer_count": 15,
@@ -2031,14 +2033,14 @@
           }
         },
         "Momentum": {
-          "score": 1,
+          "score": 4,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -13.59pt と、市場を大きく下回っています。",
-            "3M の対SPY超過リターンは -31.18pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -22.35pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -55.23pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.23 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -17.61pt と、市場を大きく下回っています。",
+            "3M の対SPY超過リターンは -35.58pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -24.62pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -56.42pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 1.37 倍で、市場関心の高まりが確認できます。"
           ],
           "evidence": [
             "Prices",
@@ -2046,34 +2048,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -15.30987928485926,
-            "3M": -34.3329447208184,
-            "6M": -23.85072297086419,
-            "1Y": -45.39394578356861,
+            "1M": -19.613414202862494,
+            "3M": -39.72800178087334,
+            "6M": -26.48290922311722,
+            "1Y": -46.77818710312352,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -13.59,
-              "3M": -31.18,
-              "6M": -22.35,
-              "1Y": -55.23
+              "1M": -17.61,
+              "3M": -35.58,
+              "6M": -24.62,
+              "1Y": -56.42
             },
-            "latest_volume": 4297695.0,
-            "average_volume_30d": 18854873.166666668
+            "latest_volume": 26958031.0,
+            "average_volume_30d": 19712934.366666667
           }
         },
         "News": {
-          "score": 15,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -0.42% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。",
+            "イベント後の平均株価反応が -1.13% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -2084,8 +2086,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 4,
-            "negative_count": 0,
-            "sentiment_net_ratio": 1.0,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.6,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -2103,52 +2105,57 @@
     {
       "ticker": "AMAT",
       "company_name": "Applied Materials, Inc.",
-      "total_score": 63,
+      "total_score": 60,
       "max_score": 100,
       "confidence": {
-        "level": "High",
-        "completeness_score": 100,
+        "level": "Medium",
+        "completeness_score": 80.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 0 件です。",
-          "主要データが比較的そろっており、説明可能性は高めです。",
+          "欠損または計算不可の項目数は 4 件です。",
+          "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 63.0,
+        "signal_rate": 60.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
+          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
         "Growth": {
-          "score": 17,
+          "score": 7,
           "max_score": 20,
           "reasons": [
             "revenue_growth(直近4四半期平均) は 10.45% で、プラス成長を維持しています。",
             "eps_growth(直近4四半期平均) は 39.93% で、+30%以上の高成長です。",
             "revenue_growth は直近四半期が前四半期より +13.42pt 高く、成長の加速がみられます。",
             "eps_growth は直近四半期が前四半期より +9.33pt 高く、成長の加速がみられます。",
-            "純利益 がプラスで確認できるため加点しています。",
-            "営業利益 がプラスで確認できるため加点しています。",
-            "研究開発費が確認でき、将来成長への投資が続いています。",
-            "売上がプラスで確認できます。"
+            "純利益 が取得できないため、この項目は加点していません。",
+            "営業利益 が取得できないため、この項目は加点していません。",
+            "研究開発費が取得できないため、R&D項目は加点していません。",
+            "売上規模データが取得できないため、規模項目は加点していません。"
           ],
           "evidence": [
             "Financials",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "純利益",
+            "営業利益",
+            "research_and_development",
+            "total_revenue"
+          ],
           "metrics": {
-            "total_revenue": 28368000000.0,
-            "eps": 13.15,
-            "net_income": 6998000000.0,
-            "operating_income": 8470000000.0,
-            "research_and_development": 3570000000.0,
+            "total_revenue": null,
+            "eps": 12.71,
+            "net_income": null,
+            "operating_income": null,
+            "research_and_development": null,
             "revenue_yoy_growth": 24.83,
             "eps_yoy_growth": 42.79,
             "revenue_yoy_growth_avg": 10.45,
@@ -2195,7 +2202,7 @@
           "max_score": 20,
           "reasons": [
             "PER はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。",
-            "Forward PER はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。",
+            "Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。",
             "PEG はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。",
             "PBR はセクター内 66.67 パーセンタイル / 母数 16 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
@@ -2206,14 +2213,14 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 25.41445,
-            "forward_pe": 13.489786,
-            "peg_ratio": 1.81,
-            "price_to_book": 10.151575,
+            "trailing_pe": 27.264658,
+            "forward_pe": 13.893992,
+            "peg_ratio": 1.8,
+            "price_to_book": 10.451687,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 57.14,
             "trailing_pe_peer_count": 15,
-            "forward_pe_percentile": 33.33,
+            "forward_pe_percentile": 40.0,
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 57.14,
             "peg_ratio_peer_count": 15,
@@ -2225,11 +2232,11 @@
           "score": 6,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -8.91pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンは -20.51pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -31.59pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンが +22.03pt と、市場を大きく上回っています。",
-            "直近出来高が30日平均の 0.28 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -7.77pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンは -16.80pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -29.38pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンが +20.70pt と、市場を大きく上回っています。",
+            "直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -2237,34 +2244,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -10.629709022325198,
-            "3M": -23.660409754965944,
-            "6M": -33.087748348922894,
-            "1Y": 31.85925213322754,
+            "1M": -9.77210336039068,
+            "3M": -20.947350412728294,
+            "6M": -31.240407039147573,
+            "1Y": 30.338270124100276,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -8.91,
-              "3M": -20.51,
-              "6M": -31.59,
-              "1Y": 22.03
+              "1M": -7.77,
+              "3M": -16.8,
+              "6M": -29.38,
+              "1Y": 20.7
             },
-            "latest_volume": 2337601.0,
-            "average_volume_30d": 8497756.7
+            "latest_volume": 5635156.0,
+            "average_volume_30d": 8636865.2
           }
         },
         "News": {
-          "score": 8,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が -1.04% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。",
+            "イベント後の平均株価反応が 3.88% とプラスです。"
           ],
           "evidence": [
             "News",
@@ -2274,9 +2281,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
-            "negative_count": 3,
-            "sentiment_net_ratio": 0.0,
+            "positive_count": 4,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.6,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -2294,7 +2301,7 @@
     {
       "ticker": "GOOGL",
       "company_name": "Alphabet Inc.",
-      "total_score": 58,
+      "total_score": 64,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -2308,10 +2315,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 58.0,
+        "signal_rate": 64.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。",
+          "データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2335,7 +2342,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 402836000000.0,
-            "eps": 19.28,
+            "eps": 10.91,
             "net_income": 132170000000.0,
             "operating_income": 129039000000.0,
             "research_and_development": 61087000000.0,
@@ -2388,7 +2395,7 @@
           "reasons": [
             "PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
             "Forward PER はセクター内 88.89 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
-            "PEG はセクター内 5.56 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
+            "PEG はセクター内 0.00 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PBR はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
@@ -2398,30 +2405,30 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 15.181536,
-            "forward_pe": 18.997623,
-            "peg_ratio": 0.52,
-            "price_to_book": 5.4561386,
+            "trailing_pe": 15.232898,
+            "forward_pe": 19.069277,
+            "peg_ratio": 0.51,
+            "price_to_book": 5.437684,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 44.44,
             "trailing_pe_peer_count": 10,
             "forward_pe_percentile": 88.89,
             "forward_pe_peer_count": 10,
-            "peg_ratio_percentile": 5.56,
+            "peg_ratio_percentile": 0,
             "peg_ratio_peer_count": 10,
             "price_to_book_percentile": 66.67,
             "price_to_book_peer_count": 10
           }
         },
         "Momentum": {
-          "score": 5,
+          "score": 4,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +6.65pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは -9.95pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンは -16.85pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -16.62pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.27 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +6.17pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは -10.62pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -19.67pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -17.03pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -2429,34 +2436,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 4.932080091499139,
-            "3M": -13.105666736596408,
-            "6M": -18.350607423219884,
-            "1Y": -6.789248773095522,
+            "1M": 4.170979083204129,
+            "3M": -14.769478428158417,
+            "6M": -21.52614936293661,
+            "1Y": -7.390952911553894,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 6.65,
-              "3M": -9.95,
-              "6M": -16.85,
-              "1Y": -16.62
+              "1M": 6.17,
+              "3M": -10.62,
+              "6M": -19.67,
+              "1Y": -17.03
             },
-            "latest_volume": 11160865.0,
-            "average_volume_30d": 41525468.833333336
+            "latest_volume": 27411213.0,
+            "average_volume_30d": 42292597.1
           }
         },
         "News": {
-          "score": 8,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。",
-            "イベント後の平均株価反応が -2.41% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が 0.03% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -2466,11 +2473,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 0,
+            "positive_count": 1,
             "negative_count": 0,
-            "sentiment_net_ratio": null,
+            "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -2486,7 +2493,7 @@
     {
       "ticker": "META",
       "company_name": "Meta Platforms, Inc.",
-      "total_score": 65,
+      "total_score": 58,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -2499,12 +2506,12 @@
         ]
       },
       "signal_strength": {
-        "level": "Strong",
-        "signal_rate": 65.0,
+        "level": "Moderate",
+        "signal_rate": 58.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
-          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。",
+          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -2527,7 +2534,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 200966000000.0,
-            "eps": 29.31,
+            "eps": 23.98,
             "net_income": 60458000000.0,
             "operating_income": 83276000000.0,
             "research_and_development": 57372000000.0,
@@ -2588,10 +2595,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 21.996248,
-            "forward_pe": 18.071678,
-            "peg_ratio": 1.35,
-            "price_to_book": 6.049809,
+            "trailing_pe": 20.70307,
+            "forward_pe": 17.647516,
+            "peg_ratio": 1.38,
+            "price_to_book": 5.888408,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 77.78,
             "trailing_pe_peer_count": 10,
@@ -2604,14 +2611,14 @@
           }
         },
         "Momentum": {
-          "score": 11,
+          "score": 9,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +7.99pt で、市場並み以上です。",
-            "3M の対SPY超過リターンが +12.00pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンは +5.18pt で、市場並み以上です。",
-            "1Y の対SPY超過リターンは -8.88pt と、市場を小幅に下回っています。",
-            "直近出来高が30日平均の 0.22 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +3.04pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは +6.98pt で、市場並み以上です。",
+            "6M の対SPY超過リターンは +2.02pt で、市場並み以上です。",
+            "1Y の対SPY超過リターンは -12.34pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.49 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -2619,34 +2626,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 6.271331573021681,
-            "3M": 8.845228844313908,
-            "6M": 3.676993333864604,
-            "1Y": 0.9514056837411305,
+            "1M": 1.0434246595267833,
+            "3M": 2.83704181379108,
+            "6M": 0.162102628626765,
+            "1Y": -2.6984044661471,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 7.99,
-              "3M": 12.0,
-              "6M": 5.18,
-              "1Y": -8.88
+              "1M": 3.04,
+              "3M": 6.98,
+              "6M": 2.02,
+              "1Y": -12.34
             },
-            "latest_volume": 4468168.0,
-            "average_volume_30d": 20592778.933333334
+            "latest_volume": 9968489.0,
+            "average_volume_30d": 20205779.633333333
           }
         },
         "News": {
-          "score": 14,
+          "score": 9,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。",
-            "イベント後の平均株価反応が -0.49% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "イベント後の平均株価反応が -2.91% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -2656,9 +2663,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 5,
+            "positive_count": 2,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.67,
+            "sentiment_net_ratio": 0.33,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -2676,7 +2683,7 @@
     {
       "ticker": "NFLX",
       "company_name": "Netflix, Inc.",
-      "total_score": 56,
+      "total_score": 58,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -2690,10 +2697,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 56.0,
+        "signal_rate": 58.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。",
+          "データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2717,7 +2724,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 45183036000.0,
-            "eps": 3.43,
+            "eps": 2.58,
             "net_income": 10981201000.0,
             "operating_income": 13326603000.0,
             "research_and_development": 3391390000.0,
@@ -2778,10 +2785,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 17.600582,
-            "forward_pe": 16.018232,
-            "peg_ratio": 0.7,
-            "price_to_book": 8.464666,
+            "trailing_pe": 17.277456,
+            "forward_pe": 15.861686,
+            "peg_ratio": 0.68,
+            "price_to_book": 8.381941,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 66.67,
             "trailing_pe_peer_count": 10,
@@ -2794,14 +2801,14 @@
           }
         },
         "Momentum": {
-          "score": 2,
+          "score": 4,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -1.47pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンは -23.89pt と、市場を大きく下回っています。",
-            "6M の対SPY超過リターンは -24.46pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -54.53pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.31 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -3.74pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンは -23.54pt と、市場を大きく下回っています。",
+            "6M の対SPY超過リターンは -24.85pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -54.97pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.81 倍で、通常水準の流動性があります。"
           ],
           "evidence": [
             "Prices",
@@ -2809,25 +2816,25 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -3.1841523989299514,
-            "3M": -27.045815190121132,
-            "6M": -25.962951389093615,
-            "1Y": -44.694400200449,
+            "1M": -5.739513552100382,
+            "3M": -27.68839953627455,
+            "6M": -26.704266100118307,
+            "1Y": -45.331504697327915,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -1.47,
-              "3M": -23.89,
-              "6M": -24.46,
-              "1Y": -54.53
+              "1M": -3.74,
+              "3M": -23.54,
+              "6M": -24.85,
+              "1Y": -54.97
             },
-            "latest_volume": 13028540.0,
-            "average_volume_30d": 42218018.0
+            "latest_volume": 32766943.0,
+            "average_volume_30d": 40608044.766666666
           }
         },
         "News": {
@@ -2835,8 +2842,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -1.00% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -0.96% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -2846,7 +2853,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
+            "positive_count": 3,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -2866,7 +2873,7 @@
     {
       "ticker": "DIS",
       "company_name": "The Walt Disney Company",
-      "total_score": 69,
+      "total_score": 71,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -2880,10 +2887,10 @@
       },
       "signal_strength": {
         "level": "Strong",
-        "signal_rate": 69.0,
+        "signal_rate": 71.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 69 点を獲得し、シグナル充足率は 69.0% です。",
+          "データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。",
           "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2909,7 +2916,7 @@
           ],
           "metrics": {
             "total_revenue": 102344000000.0,
-            "eps": 5.73,
+            "eps": 5.64,
             "net_income": 9899000000.0,
             "operating_income": 16497000000.0,
             "research_and_development": null,
@@ -2960,7 +2967,7 @@
           "reasons": [
             "PER はセクター内 88.89 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
             "Forward PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。",
-            "PEG はセクター内 27.78 パーセンタイル / 母数 10 で、中位レンジです。",
+            "PEG はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。",
             "PBR はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
@@ -2970,30 +2977,30 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 22.730366,
-            "forward_pe": 15.211467,
-            "peg_ratio": 0.6,
-            "price_to_book": 2.024859,
+            "trailing_pe": 23.0746,
+            "forward_pe": 15.172343,
+            "peg_ratio": 0.61,
+            "price_to_book": 2.019651,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 88.89,
             "trailing_pe_peer_count": 10,
             "forward_pe_percentile": 55.56,
             "forward_pe_peer_count": 10,
-            "peg_ratio_percentile": 27.78,
+            "peg_ratio_percentile": 33.33,
             "peg_ratio_peer_count": 10,
             "price_to_book_percentile": 44.44,
             "price_to_book_peer_count": 10
           }
         },
         "Momentum": {
-          "score": 17,
+          "score": 19,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンが +16.84pt と、市場を大きく上回っています。",
-            "3M の対SPY超過リターンが +23.75pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンが +33.52pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンが +13.90pt と、市場を大きく上回っています。",
-            "直近出来高が30日平均の 0.30 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンが +15.78pt と、市場を大きく上回っています。",
+            "3M の対SPY超過リターンが +25.38pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンが +33.63pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンが +16.08pt と、市場を大きく上回っています。",
+            "直近出来高が30日平均の 1.10 倍で、通常水準の流動性があります。"
           ],
           "evidence": [
             "Prices",
@@ -3001,25 +3008,25 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 15.128540896346943,
-            "3M": 20.598156382799456,
-            "6M": 32.02507018773865,
-            "1Y": 23.7309462706471,
+            "1M": 13.776496159477198,
+            "3M": 21.229935817969885,
+            "6M": 31.775156171643314,
+            "1Y": 25.718891179421504,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 16.84,
-              "3M": 23.75,
-              "6M": 33.52,
-              "1Y": 13.9
+              "1M": 15.78,
+              "3M": 25.38,
+              "6M": 33.63,
+              "1Y": 16.08
             },
-            "latest_volume": 3115496.0,
-            "average_volume_30d": 10214839.866666667
+            "latest_volume": 11782242.0,
+            "average_volume_30d": 10682804.733333332
           }
         },
         "News": {
@@ -3027,8 +3034,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が 0.64% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -0.96% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3038,7 +3045,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 5,
+            "positive_count": 4,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -3101,7 +3108,7 @@
           ],
           "metrics": {
             "total_revenue": 123707000000.0,
-            "eps": 3.13,
+            "eps": 5.548507,
             "net_income": 19998000000.0,
             "operating_income": 20670000000.0,
             "research_and_development": null,
@@ -3162,10 +3169,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 8.151756,
-            "forward_pe": 7.2486415,
-            "peg_ratio": 25.36,
-            "price_to_book": 0.97867364,
+            "trailing_pe": 7.882911,
+            "forward_pe": 7.076765,
+            "peg_ratio": 25.05,
+            "price_to_book": 0.95546776,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 0,
             "trailing_pe_peer_count": 10,
@@ -3181,11 +3188,11 @@
           "score": 10,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +8.57pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは -0.23pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンが +13.12pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンは -1.97pt と、市場を小幅に下回っています。",
-            "直近出来高が30日平均の 0.22 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +7.24pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは -0.93pt と、市場を小幅に下回っています。",
+            "6M の対SPY超過リターンが +11.77pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンは -6.01pt と、市場を小幅に下回っています。",
+            "直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -3193,25 +3200,25 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 6.849594738370827,
-            "3M": -3.388848044103121,
-            "6M": 11.625679683380243,
-            "1Y": 7.868160755924496,
+            "1M": 5.238697790964744,
+            "3M": -5.076166482561144,
+            "6M": 9.909463649124934,
+            "1Y": 3.6361653961595306,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 8.57,
-              "3M": -0.23,
-              "6M": 13.12,
-              "1Y": -1.97
+              "1M": 7.24,
+              "3M": -0.93,
+              "6M": 11.77,
+              "1Y": -6.01
             },
-            "latest_volume": 6564200.0,
-            "average_volume_30d": 29442083.333333332
+            "latest_volume": 20539768.0,
+            "average_volume_30d": 29357052.266666666
           }
         },
         "News": {
@@ -3219,8 +3226,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -0.02% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -0.69% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3230,7 +3237,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
+            "positive_count": 4,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -3250,7 +3257,7 @@
     {
       "ticker": "TMUS",
       "company_name": "T-Mobile US, Inc.",
-      "total_score": 52,
+      "total_score": 49,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -3264,10 +3271,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 52.0,
+        "signal_rate": 49.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。",
+          "データが確認できた 100 点満点のうち 49 点を獲得し、シグナル充足率は 49.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3293,7 +3300,7 @@
           ],
           "metrics": {
             "total_revenue": 88309000000.0,
-            "eps": 10.62,
+            "eps": 9.75,
             "net_income": 10992000000.0,
             "operating_income": 18557000000.0,
             "research_and_development": null,
@@ -3344,7 +3351,7 @@
           "reasons": [
             "PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。",
             "Forward PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
-            "PEG はセクター内 5.56 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
+            "PEG はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PBR はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
@@ -3354,30 +3361,30 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 16.201506,
-            "forward_pe": 12.069567,
-            "peg_ratio": 0.52,
-            "price_to_book": 3.2477632,
+            "trailing_pe": 16.27001,
+            "forward_pe": 11.835275,
+            "peg_ratio": 0.54,
+            "price_to_book": 3.1847181,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 55.56,
             "trailing_pe_peer_count": 10,
             "forward_pe_percentile": 44.44,
             "forward_pe_peer_count": 10,
-            "peg_ratio_percentile": 5.56,
+            "peg_ratio_percentile": 11.11,
             "peg_ratio_peer_count": 10,
             "price_to_book_percentile": 55.56,
             "price_to_book_peer_count": 10
           }
         },
         "Momentum": {
-          "score": 6,
+          "score": 7,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +9.86pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは -4.38pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンは -2.50pt と、市場を小幅に下回っています。",
-            "1Y の対SPY超過リターンは -24.67pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.13 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンが +12.04pt と、市場を大きく上回っています。",
+            "3M の対SPY超過リターンは -5.49pt と、市場を小幅に下回っています。",
+            "6M の対SPY超過リターンは -1.60pt と、市場を小幅に下回っています。",
+            "1Y の対SPY超過リターンは -27.48pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.54 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -3385,34 +3392,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 8.14311579428124,
-            "3M": -7.532736349428366,
-            "6M": -4.000678330822385,
-            "1Y": -14.83423973247196,
+            "1M": 10.03706469877282,
+            "3M": -9.632895185693618,
+            "6M": -3.4635315605234704,
+            "1Y": -17.840275572908368,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 9.86,
-              "3M": -4.38,
-              "6M": -2.5,
-              "1Y": -24.67
+              "1M": 12.04,
+              "3M": -5.49,
+              "6M": -1.6,
+              "1Y": -27.48
             },
-            "latest_volume": 731476.0,
-            "average_volume_30d": 5805472.533333333
+            "latest_volume": 3166634.0,
+            "average_volume_30d": 5832237.8
           }
         },
         "News": {
-          "score": 11,
+          "score": 7,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が 0.39% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
+            "イベント後の平均株価反応が -2.82% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -3423,8 +3430,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 2,
-            "negative_count": 2,
-            "sentiment_net_ratio": 0.0,
+            "negative_count": 3,
+            "sentiment_net_ratio": -0.2,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -3442,7 +3449,7 @@
     {
       "ticker": "AMZN",
       "company_name": "Amazon.com, Inc.",
-      "total_score": 76,
+      "total_score": 73,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -3456,10 +3463,10 @@
       },
       "signal_strength": {
         "level": "Strong",
-        "signal_rate": 76.0,
+        "signal_rate": 73.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 76 点を獲得し、シグナル充足率は 76.0% です。",
+          "データが確認できた 100 点満点のうち 73 点を獲得し、シグナル充足率は 73.0% です。",
           "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3486,7 +3493,7 @@
           ],
           "metrics": {
             "total_revenue": 716924000000.0,
-            "eps": 12.37,
+            "eps": 7.29,
             "net_income": 77670000000.0,
             "operating_income": 79975000000.0,
             "research_and_development": null,
@@ -3536,7 +3543,7 @@
           "max_score": 20,
           "reasons": [
             "PER はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。",
-            "Forward PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。",
+            "Forward PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
             "PEG はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PBR はセクター内 25.00 パーセンタイル / 母数 5 で、相対的に割安寄りです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
@@ -3547,14 +3554,14 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 21.218271,
-            "forward_pe": 24.02234,
-            "peg_ratio": 0.56,
-            "price_to_book": 4.6244516,
+            "trailing_pe": 20.919968,
+            "forward_pe": 23.684616,
+            "peg_ratio": 0.57,
+            "price_to_book": 4.5594378,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 33.33,
             "trailing_pe_peer_count": 10,
-            "forward_pe_percentile": 55.56,
+            "forward_pe_percentile": 44.44,
             "forward_pe_peer_count": 10,
             "peg_ratio_percentile": 11.11,
             "peg_ratio_peer_count": 10,
@@ -3566,11 +3573,11 @@
           "score": 11,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +8.57pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは +6.09pt で、市場並み以上です。",
-            "6M の対SPY超過リターンは +6.48pt で、市場並み以上です。",
-            "1Y の対SPY超過リターンは +2.39pt で、市場並み以上です。",
-            "直近出来高が30日平均の 0.62 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +5.23pt で、市場並み以上です。",
+            "3M の対SPY超過リターンは +4.10pt で、市場並み以上です。",
+            "6M の対SPY超過リターンは +3.83pt で、市場並み以上です。",
+            "1Y の対SPY超過リターンは +0.75pt で、市場並み以上です。",
+            "直近出来高が30日平均の 0.68 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -3578,34 +3585,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 6.857876027295484,
-            "3M": 2.9394503496601536,
-            "6M": 4.9816021191175555,
-            "1Y": 12.226355662610358,
+            "1M": 3.227091730465597,
+            "3M": -0.04634805717124794,
+            "6M": 1.9661947378430065,
+            "1Y": 10.391605153411627,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 8.57,
-              "3M": 6.09,
-              "6M": 6.48,
-              "1Y": 2.39
+              "1M": 5.23,
+              "3M": 4.1,
+              "6M": 3.83,
+              "1Y": 0.75
             },
-            "latest_volume": 30638774.0,
-            "average_volume_30d": 49167505.8
+            "latest_volume": 34303655.0,
+            "average_volume_30d": 50152868.5
           }
         },
         "News": {
-          "score": 15,
+          "score": 12,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -0.00% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -1.41% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -3615,7 +3622,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
+            "positive_count": 3,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -3635,7 +3642,7 @@
     {
       "ticker": "TSLA",
       "company_name": "Tesla, Inc.",
-      "total_score": 54,
+      "total_score": 60,
       "max_score": 100,
       "confidence": {
         "level": "High",
@@ -3649,10 +3656,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 54.0,
+        "signal_rate": 60.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。",
+          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3677,7 +3684,7 @@
           "missing_data": [],
           "metrics": {
             "total_revenue": 94827000000.0,
-            "eps": 0.91,
+            "eps": 1.18,
             "net_income": 3794000000.0,
             "operating_income": 4849000000.0,
             "research_and_development": 6411000000.0,
@@ -3738,10 +3745,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 464.73627,
-            "forward_pe": 195.44963,
+            "trailing_pe": 466.76923,
+            "forward_pe": 196.7192,
             "peg_ratio": 40.78,
-            "price_to_book": 18.722775,
+            "price_to_book": 18.804676,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 100,
             "trailing_pe_peer_count": 10,
@@ -3757,11 +3764,11 @@
           "score": 10,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +6.46pt で、市場並み以上です。",
-            "3M の対SPY超過リターンが +21.63pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンは +1.32pt で、市場並み以上です。",
-            "1Y の対SPY超過リターンは -11.50pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.30 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +8.59pt で、市場並み以上です。",
+            "3M の対SPY超過リターンが +17.00pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンは +3.37pt で、市場並み以上です。",
+            "1Y の対SPY超過リターンは -10.69pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -3769,34 +3776,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 4.739731510007184,
-            "3M": 18.472866274183435,
-            "6M": -0.1746567690896331,
-            "1Y": -1.669229308793268,
+            "1M": 6.589713868412798,
+            "3M": 12.857033046263602,
+            "6M": 1.507945363727645,
+            "1Y": -1.0437006268460276,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 6.46,
-              "3M": 21.63,
-              "6M": 1.32,
-              "1Y": -11.5
+              "1M": 8.59,
+              "3M": 17.0,
+              "6M": 3.37,
+              "1Y": -10.69
             },
-            "latest_volume": 11176568.0,
-            "average_volume_30d": 36666212.266666666
+            "latest_volume": 23434829.0,
+            "average_volume_30d": 36318770.96666667
           }
         },
         "News": {
-          "score": 9,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 4 件(純比率 -0.60)で、センチメントは 1.6 点です。",
-            "イベント後の平均株価反応が -0.35% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が 0.04% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3806,11 +3813,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 4,
-            "sentiment_net_ratio": -0.6,
+            "positive_count": 3,
+            "negative_count": 0,
+            "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -3826,7 +3833,7 @@
     {
       "ticker": "HD",
       "company_name": "The Home Depot, Inc.",
-      "total_score": 59,
+      "total_score": 54,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -3840,10 +3847,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 59.0,
+        "signal_rate": 54.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。",
+          "データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3868,7 +3875,7 @@
           ],
           "metrics": {
             "total_revenue": 164683000000.0,
-            "eps": 14.4,
+            "eps": 14.26,
             "net_income": 14156000000.0,
             "operating_income": 20890000000.0,
             "research_and_development": null,
@@ -3917,7 +3924,7 @@
           "score": 6,
           "max_score": 20,
           "reasons": [
-            "PER はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。",
+            "PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。",
             "Forward PER はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。",
             "PEG はセクター内 100.00 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
             "PBR はセクター内 100.00 パーセンタイル / 母数 5 で、相対的な加点は抑えています。",
@@ -3929,12 +3936,12 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 24.80139,
-            "forward_pe": 22.78023,
-            "peg_ratio": 251.0,
-            "price_to_book": 19.655478,
+            "trailing_pe": 24.575485,
+            "forward_pe": 22.635435,
+            "peg_ratio": 251.73,
+            "price_to_book": 19.530544,
             "sector_peer_count": 10,
-            "trailing_pe_percentile": 66.67,
+            "trailing_pe_percentile": 55.56,
             "trailing_pe_peer_count": 10,
             "forward_pe_percentile": 33.33,
             "forward_pe_peer_count": 10,
@@ -3948,11 +3955,11 @@
           "score": 13,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +6.40pt で、市場並み以上です。",
-            "3M の対SPY超過リターンが +16.11pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンが +17.32pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンは -7.06pt と、市場を小幅に下回っています。",
-            "直近出来高が30日平均の 0.15 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +8.36pt で、市場並み以上です。",
+            "3M の対SPY超過リターンが +15.72pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンが +17.20pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンは -6.57pt と、市場を小幅に下回っています。",
+            "直近出来高が30日平均の 0.57 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -3960,34 +3967,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 4.6870939580919355,
-            "3M": 12.954653337176103,
-            "6M": 15.816328600797123,
-            "1Y": 2.7772008293654165,
+            "1M": 6.356767734306282,
+            "3M": 11.569776132792478,
+            "6M": 15.336380833283078,
+            "1Y": 3.0758648321393305,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 6.4,
-              "3M": 16.11,
-              "6M": 17.32,
-              "1Y": -7.06
+              "1M": 8.36,
+              "3M": 15.72,
+              "6M": 17.2,
+              "1Y": -6.57
             },
-            "latest_volume": 734155.0,
-            "average_volume_30d": 4873821.833333333
+            "latest_volume": 2812482.0,
+            "average_volume_30d": 4967462.733333333
           }
         },
         "News": {
-          "score": 15,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が 0.16% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
+            "イベント後の平均株価反応が -0.27% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3997,9 +4004,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 0,
-            "sentiment_net_ratio": 1.0,
+            "positive_count": 2,
+            "negative_count": 3,
+            "sentiment_net_ratio": -0.2,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -4017,7 +4024,7 @@
     {
       "ticker": "MCD",
       "company_name": "McDonald's Corporation",
-      "total_score": 48,
+      "total_score": 53,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -4031,10 +4038,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 48.0,
+        "signal_rate": 53.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 48 点を獲得し、シグナル充足率は 48.0% です。",
+          "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -4059,7 +4066,7 @@
           ],
           "metrics": {
             "total_revenue": 26885000000.0,
-            "eps": 12.34,
+            "eps": 12.05038,
             "net_income": 8563000000.0,
             "operating_income": 12394000000.0,
             "research_and_development": null,
@@ -4111,7 +4118,7 @@
             "PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
             "Forward PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PEG はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
-            "PBR は -569.20 で、指標がマイナスのため加点対象外です。",
+            "PBR は -578.19 で、指標がマイナスのため加点対象外です。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -4120,10 +4127,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 22.417341,
-            "forward_pe": 20.279737,
+            "trailing_pe": 22.231012,
+            "forward_pe": 20.600101,
             "peg_ratio": 4.05,
-            "price_to_book": -569.1975,
+            "price_to_book": -578.1893,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 44.44,
             "trailing_pe_peer_count": 10,
@@ -4136,14 +4143,14 @@
           }
         },
         "Momentum": {
-          "score": 9,
+          "score": 10,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは +6.58pt で、市場並み以上です。",
-            "3M の対SPY超過リターンは +9.90pt で、市場並み以上です。",
-            "6M の対SPY超過リターンは +4.15pt で、市場並み以上です。",
-            "1Y の対SPY超過リターンは -16.27pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.26 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは +9.57pt で、市場並み以上です。",
+            "3M の対SPY超過リターンが +13.13pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンは +6.35pt で、市場並み以上です。",
+            "1Y の対SPY超過リターンは -13.70pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.77 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -4151,34 +4158,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 4.864085584787775,
-            "3M": 6.748790795917252,
-            "6M": 2.6532092533400524,
-            "1Y": -6.439566042662889,
+            "1M": 7.573555887193082,
+            "3M": 8.986431095774416,
+            "6M": 4.4927840826300045,
+            "1Y": -4.060858858681762,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 6.58,
-              "3M": 9.9,
-              "6M": 4.15,
-              "1Y": -16.27
+              "1M": 9.57,
+              "3M": 13.13,
+              "6M": 6.35,
+              "1Y": -13.7
             },
-            "latest_volume": 1321638.0,
-            "average_volume_30d": 5119777.933333334
+            "latest_volume": 4040873.0,
+            "average_volume_30d": 5220235.766666667
           }
         },
         "News": {
-          "score": 11,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が 0.39% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が 0.86% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -4188,9 +4195,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "positive_count": 4,
+            "negative_count": 0,
+            "sentiment_net_ratio": 1.0,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -4208,7 +4215,7 @@
     {
       "ticker": "NKE",
       "company_name": "NIKE, Inc.",
-      "total_score": 50,
+      "total_score": 51,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -4222,10 +4229,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 50.0,
+        "signal_rate": 51.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。",
+          "データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -4251,7 +4258,7 @@
           ],
           "metrics": {
             "total_revenue": 46398000000.0,
-            "eps": 2.08,
+            "eps": 2.1,
             "net_income": 3108000000.0,
             "operating_income": 3797000000.0,
             "research_and_development": null,
@@ -4312,10 +4319,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 17.134615,
-            "forward_pe": 26.012508,
-            "peg_ratio": 6.01,
-            "price_to_book": 3.472669,
+            "trailing_pe": 17.341347,
+            "forward_pe": 26.326353,
+            "peg_ratio": 5.87,
+            "price_to_book": 3.5145671,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 11.11,
             "trailing_pe_peer_count": 10,
@@ -4328,14 +4335,14 @@
           }
         },
         "Momentum": {
-          "score": 3,
+          "score": 5,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンは -6.14pt と、市場を小幅に下回っています。",
-            "3M の対SPY超過リターンは -2.58pt と、市場を小幅に下回っています。",
-            "6M の対SPY超過リターンは -15.35pt と、市場を大きく下回っています。",
-            "1Y の対SPY超過リターンは -53.25pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.23 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンは -3.19pt と、市場を小幅に下回っています。",
+            "3M の対SPY超過リターンは -1.75pt と、市場を小幅に下回っています。",
+            "6M の対SPY超過リターンは -13.62pt と、市場を大きく下回っています。",
+            "1Y の対SPY超過リターンは -51.97pt と、市場を大きく下回っています。",
+            "直近出来高が30日平均の 0.83 倍で、通常水準の流動性があります。"
           ],
           "evidence": [
             "Prices",
@@ -4343,34 +4350,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": -7.854081244885543,
-            "3M": -5.733578137014658,
-            "6M": -16.845760868588115,
-            "1Y": -43.41669732187165,
+            "1M": -5.19126469314537,
+            "3M": -5.900440625784948,
+            "6M": -15.475911235321082,
+            "1Y": -42.32831505174026,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": -6.14,
-              "3M": -2.58,
-              "6M": -15.35,
-              "1Y": -53.25
+              "1M": -3.19,
+              "3M": -1.75,
+              "6M": -13.62,
+              "1Y": -51.97
             },
-            "latest_volume": 5626964.0,
-            "average_volume_30d": 24010418.8
+            "latest_volume": 20260562.0,
+            "average_volume_30d": 24415742.066666666
           }
         },
         "News": {
-          "score": 10,
+          "score": 9,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
-            "イベント後の平均株価反応が -0.30% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 2 件(純比率 -1.00)で、センチメントは 0.0 点です。",
+            "イベント後の平均株価反応が 1.72% とプラスです。"
           ],
           "evidence": [
             "News",
@@ -4380,9 +4387,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
-            "negative_count": 3,
-            "sentiment_net_ratio": -0.2,
+            "positive_count": 0,
+            "negative_count": 2,
+            "sentiment_net_ratio": -1.0,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -4442,7 +4449,7 @@
           ],
           "metrics": {
             "total_revenue": 86286000000.0,
-            "eps": 11.92,
+            "eps": 11.87,
             "net_income": 6654000000.0,
             "operating_income": 10153000000.0,
             "research_and_development": null,
@@ -4494,7 +4501,7 @@
             "PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "Forward PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
-            "PBR は -20.75 で、指標がマイナスのため加点対象外です。",
+            "PBR は -20.84 で、指標がマイナスのため加点対象外です。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -4503,10 +4510,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 19.880873,
-            "forward_pe": 18.612577,
-            "peg_ratio": 31.39,
-            "price_to_book": -20.747679,
+            "trailing_pe": 19.970638,
+            "forward_pe": 18.696617,
+            "peg_ratio": 31.36,
+            "price_to_book": -20.84136,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 22.22,
             "trailing_pe_peer_count": 10,
@@ -4519,14 +4526,14 @@
           }
         },
         "Momentum": {
-          "score": 13,
+          "score": 14,
           "max_score": 20,
           "reasons": [
-            "1M の対SPY超過リターンが +10.35pt と、市場を大きく上回っています。",
-            "3M の対SPY超過リターンが +22.49pt と、市場を大きく上回っています。",
-            "6M の対SPY超過リターンが +17.06pt と、市場を大きく上回っています。",
-            "1Y の対SPY超過リターンは -11.54pt と、市場を大きく下回っています。",
-            "直近出来高が30日平均の 0.18 倍で、市場関心はやや弱めです。"
+            "1M の対SPY超過リターンが +13.56pt と、市場を大きく上回っています。",
+            "3M の対SPY超過リターンが +22.80pt と、市場を大きく上回っています。",
+            "6M の対SPY超過リターンが +18.01pt と、市場を大きく上回っています。",
+            "1Y の対SPY超過リターンは -9.60pt と、市場を小幅に下回っています。",
+            "直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。"
           ],
           "evidence": [
             "Prices",
@@ -4534,34 +4541,34 @@
           ],
           "missing_data": [],
           "metrics": {
-            "1M": 8.631676533527552,
-            "3M": 19.336246191003035,
-            "6M": 15.557619242597756,
-            "1Y": -1.7046023085118513,
+            "1M": 11.561532291881791,
+            "3M": 18.651978144576752,
+            "6M": 16.146504924047278,
+            "1Y": 0.04670517230124755,
             "benchmark": "SPY",
             "benchmark_returns": {
-              "1M": -1.72,
-              "3M": -3.15,
-              "6M": -1.5,
-              "1Y": 9.83
+              "1M": -2.0,
+              "3M": -4.15,
+              "6M": -1.86,
+              "1Y": 9.64
             },
             "excess_returns": {
-              "1M": 10.35,
-              "3M": 22.49,
-              "6M": 17.06,
-              "1Y": -11.54
+              "1M": 13.56,
+              "3M": 22.8,
+              "6M": 18.01,
+              "1Y": -9.6
             },
-            "latest_volume": 602525.0,
-            "average_volume_30d": 3381550.8333333335
+            "latest_volume": 2238086.0,
+            "average_volume_30d": 3422596.2
           }
         },
         "News": {
-          "score": 11,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が 0.04% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。",
+            "イベント後の平均株価反応が 0.45% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -4571,9 +4578,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "positive_count": 3,
+            "negative_count": 4,
+            "sentiment_net_ratio": -0.14,
             "event_count": 10,
             "events_with_price_reaction": 10
           }

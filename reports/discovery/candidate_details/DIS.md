@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-79 / 100
+75 / 100
 
 ## Discovery Reasons
 
@@ -20,10 +20,10 @@
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +16.84pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +23.75pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +33.52pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで +13.90pt と、市場を大きく上回っています。
+- 1Mモメンタムは対SPYで +15.78pt と、市場を大きく上回っています。
+- 3Mモメンタムは対SPYで +25.38pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +33.63pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +16.08pt と、市場を大きく上回っています。
 
 ## Strengths
 
@@ -32,6 +32,7 @@
 
 ## Watch Points
 
+- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Communication Services セクター全体の需要変化と競争環境を確認する必要があります。
@@ -44,7 +45,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 81.29%)
+Strong(シグナル充足率: 77.42%)
 
 ## Evidence
 
@@ -63,8 +64,8 @@ Strong(シグナル充足率: 81.29%)
 
 ## Metrics
 
-- scoring_total: 69.0
-- signal_earned_points: 78.85
+- scoring_total: 71.0
+- signal_earned_points: 75.1
 - signal_max_points: 97.0
 - weak_signals: []
 - scoring_signal_strength: Strong
@@ -72,10 +73,10 @@ Strong(シグナル充足率: 81.29%)
 - financial_health_score: 16.0
 - valuation_score: 9.0
 - news_score: 15.0
-- momentum: {'1m': 15.128540896346943, '3m': 20.598156382799456, '6m': 32.02507018773865, '1y': 23.7309462706471}
+- momentum: {'1m': 13.776496159477198, '3m': 21.229935817969885, '6m': 31.775156171643314, '1y': 25.718891179421504}
 - benchmark: SPY
-- excess_momentum: {'1m': 16.84, '3m': 23.75, '6m': 33.52, '1y': 13.9}
-- positive_news: 5
+- excess_momentum: {'1m': 15.78, '3m': 25.38, '6m': 33.63, '1y': 16.08}
+- positive_news: 4
 - watch_news: 0
 - event_count: 10
 - events_with_reaction: 10

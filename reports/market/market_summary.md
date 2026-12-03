@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -1.18%
+- 市場全体の1Mモメンタム平均: -1.88%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-02T17:00:00+00:00 / AAPL / Yahoo Finance Video: Warren Buffett's greatest lesson for bitcoin holders
-- 2026-12-02T16:57:42+00:00 / MSFT / GuruFocus.com: IREN stock gets a tough reality check from Wall Street
-- 2026-12-02T16:55:34+00:00 / AMZN / GuruFocus.com: Amazon Revives Bold Financing Strategy Not Used Since 2000
-- 2026-12-02T16:52:21+00:00 / AMD / 24/7 Wall St.: Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
-- 2026-12-02T16:52:15+00:00 / AMZN / Yahoo Finance: Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply
+- 2026-12-03T21:08:53+00:00 / TSLA / Investor's Business Daily: Tesla's Truck Rivals Are Surging, Breaking Out While Semi Ramps Up
+- 2026-12-03T21:05:01+00:00 / GOOGL / Motley Fool: Alphabet: Stock to Avoid or Once-in-a-Decade 投資判断表現 Opportunity?
+- 2026-12-03T21:00:30+00:00 / AMD / Reuters: Wall Street ends mixed after US senators grill Nvidia CEO
+- 2026-12-03T20:53:44+00:00 / NVDA / Yahoo Finance: Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today
+- 2026-12-03T20:50:02+00:00 / META / Motley Fool: Market 投資判断表現-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings
 
 ### 注目イベント
 
-- 2026-12-01T20:49:18+00:00 / AMAT: Bernstein Names Its Top Chip Stocks After 37% Semiconductor 投資判断表現-Off (株価反応: 4.20%, 出来高: 8.18M)
-- 2026-12-01T19:01:00+00:00 / AMAT: Nvidia Stock Faces Volatile Week With Huang Testimony, But New Export Rules Are the Real Risk, Chip Expert Says (株価反応: 4.20%, 出来高: 8.18M)
-- 2026-12-01T15:56:49+00:00 / AMAT: Bill Gates and 7 Other Big Funds Sold Waste Management Last Quarter, While 7 Bought. Who’s Right? (株価反応: 4.20%, 出来高: 8.18M)
-- 2026-12-01T17:50:34+00:00 / TXN: Is Analog Devices Still Worth Owning After Its Drop? (株価反応: 3.71%, 出来高: 7.78M)
-- 2026-12-01T17:44:12+00:00 / TXN: Should Analog Devices Stock's Drop After Earnings Worry You? (株価反応: 3.71%, 出来高: 7.78M)
+- 2026-12-03T20:11:23+00:00 / AMD: Jensen's rough Senate hearing: What it means for Nvidia stock (株価反応: 7.14%, 出来高: 27.89M)
+- 2026-12-03T19:08:25+00:00 / AMD: AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues (株価反応: 7.14%, 出来高: 27.89M)
+- 2026-12-03T18:51:11+00:00 / AMD: Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill (株価反応: 7.14%, 出来高: 27.89M)
+- 2026-12-03T18:15:08+00:00 / AMD: ⚡Flash Heard: Encryption Worries Drive a Rally for Defenders (株価反応: 7.14%, 出来高: 27.89M)
+- 2026-12-03T16:13:40+00:00 / AMD: Macron: Data Center Dependency on Nvidia Is “Very, Very High.” That’s Good News for Nvidia, for Now (株価反応: 7.14%, 出来高: 27.89M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 60.17 | 16.98 | 11.92 | 6.36% | 60 |
-| Consumer Cyclical | 6 | 56.33 | 95.03 | 9.00 | 3.65% | 60 |
-| Technology | 12 | 61.08 | 33.96 | 10.03 | -7.36% | 120 |
+| Communication Services | 6 | 60.17 | 16.74 | 12.01 | 4.75% | 60 |
+| Consumer Cyclical | 6 | 57.00 | 95.30 | 9.06 | 5.02% | 60 |
+| Technology | 12 | 61.83 | 34.47 | 9.98 | -8.65% | 120 |
 
 ## 市場トレンド
 

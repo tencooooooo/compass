@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 123,707,000,000.0000
-- eps: 3.1300
+- eps: 5.5485
 - net_income: 19,998,000,000.0000
 - operating_income: 20,670,000,000.0000
 - research_and_development: N/A
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 8.1518
-- forward_pe: 7.2486
-- peg_ratio: 25.3600
-- price_to_book: 0.9787
+- trailing_pe: 7.8829
+- forward_pe: 7.0768
+- peg_ratio: 25.0500
+- price_to_book: 0.9555
 - sector_peer_count: 10
 - trailing_pe_percentile: 0
 - trailing_pe_peer_count: 10
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +8.57pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -0.23pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンが +13.12pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -1.97pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.22 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +7.24pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -0.93pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンが +11.77pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -6.01pt と、市場を小幅に下回っています。
+- 直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,15 +144,15 @@ Evidence
 
 使用データ
 
-- 1M: 6.8496
-- 3M: -3.3888
-- 6M: 11.6257
-- 1Y: 7.8682
+- 1M: 5.2387
+- 3M: -5.0762
+- 6M: 9.9095
+- 1Y: 3.6362
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.72, '3M': -3.15, '6M': -1.5, '1Y': 9.83}
-- excess_returns: {'1M': 8.57, '3M': -0.23, '6M': 13.12, '1Y': -1.97}
-- latest_volume: 6,564,200.0000
-- average_volume_30d: 29,442,083.3333
+- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
+- excess_returns: {'1M': 7.24, '3M': -0.93, '6M': 11.77, '1Y': -6.01}
+- latest_volume: 20,539,768.0000
+- average_volume_30d: 29,357,052.2667
 
 ## News
 
@@ -161,8 +161,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -0.02% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.69% と中立圏です。
 
 Evidence
 
@@ -173,7 +173,7 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
+- positive_count: 4
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10

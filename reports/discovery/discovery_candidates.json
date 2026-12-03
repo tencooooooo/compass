@@ -2,7 +2,7 @@
   "project": "Compass",
   "engine": "Discovery Engine",
   "version": "v1.0-alpha",
-  "generated_at": "2026-12-02T12:09:03.748657-05:00",
+  "generated_at": "2026-12-03T16:17:05.270844-05:00",
   "universe": {
     "source": "config/tickers.yaml",
     "count": 24,
@@ -36,21 +36,100 @@
   "market": {
     "ticker_count": 24,
     "sector_count": 3,
-    "average_momentum_1m": -1.1771758322012327,
-    "average_momentum_3m": -5.014009832541504,
-    "average_momentum_6m": -7.858484408436947,
-    "average_momentum_1y": 0.047518169859822997,
-    "average_score": 59.666666666666664,
+    "average_momentum_1m": -1.8838897120078544,
+    "average_momentum_3m": -6.144266433179744,
+    "average_momentum_6m": -7.59310603924019,
+    "average_momentum_1y": -0.05654083302291219,
+    "average_score": 60.208333333333336,
     "news_count": 240,
     "event_count": 240
   },
   "candidates": [
     {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "discovery_score": 78,
+      "max_score": 100,
+      "status": "Primary Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +3.35pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +11.66pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで -4.40pt と、市場を小幅に下回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "フリーキャッシュフローがプラスで、現金創出力があります。",
+        "研究開発費を計上しており、将来成長への投資が続いています。"
+      ],
+      "watch_points": [
+        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "High",
+      "signal_strength": "Strong",
+      "signal_rate": 78.15,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 65.0,
+        "signal_earned_points": 78.15,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Strong",
+        "growth_score": 20.0,
+        "financial_health_score": 20.0,
+        "valuation_score": 3.0,
+        "news_score": 9.0,
+        "momentum": {
+          "1m": 1.3494521309487402,
+          "3m": 7.512712368148937,
+          "6m": -6.263382791796033,
+          "1y": 127.85262040487966
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 3.35,
+          "3m": 11.66,
+          "6m": -4.4,
+          "1y": 118.21
+        },
+        "positive_news": 0,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 9,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
       "ticker": "DIS",
       "company": "The Walt Disney Company",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "discovery_score": 79,
+      "discovery_score": 75,
       "max_score": 100,
       "status": "Primary Candidate",
       "discovery_reasons": [
@@ -60,16 +139,17 @@
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +16.84pt と、市場を大きく上回っています。",
-        "3Mモメンタムは対SPYで +23.75pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +33.52pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで +13.90pt と、市場を大きく上回っています。"
+        "1Mモメンタムは対SPYで +15.78pt と、市場を大きく上回っています。",
+        "3Mモメンタムは対SPYで +25.38pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +33.63pt と、市場を大きく上回っています。",
+        "1Yモメンタムは対SPYで +16.08pt と、市場を大きく上回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
         "フリーキャッシュフローがプラスで、現金創出力があります。"
       ],
       "watch_points": [
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -78,7 +158,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Strong",
-      "signal_rate": 81.29,
+      "signal_rate": 77.42,
       "evidence": [
         "Company",
         "Events",
@@ -93,8 +173,8 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 69.0,
-        "signal_earned_points": 78.85,
+        "scoring_total": 71.0,
+        "signal_earned_points": 75.1,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
@@ -103,99 +183,20 @@
         "valuation_score": 9.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 15.128540896346943,
-          "3m": 20.598156382799456,
-          "6m": 32.02507018773865,
-          "1y": 23.7309462706471
+          "1m": 13.776496159477198,
+          "3m": 21.229935817969885,
+          "6m": 31.775156171643314,
+          "1y": 25.718891179421504
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 16.84,
-          "3m": 23.75,
-          "6m": 33.52,
-          "1y": 13.9
+          "1m": 15.78,
+          "3m": 25.38,
+          "6m": 33.63,
+          "1y": 16.08
         },
-        "positive_news": 5,
+        "positive_news": 4,
         "watch_news": 0,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 60.166666666666664
-      }
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "discovery_score": 76,
-      "max_score": 100,
-      "status": "Primary Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +7.99pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +12.00pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +5.18pt と、市場並み以上です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
-        "注意材料になり得るニュース表現が 1 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 75.7,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 75.7,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Strong",
-        "growth_score": 20.0,
-        "financial_health_score": 20.0,
-        "valuation_score": 0.0,
-        "news_score": 14.0,
-        "momentum": {
-          "1m": 6.271331573021681,
-          "3m": 8.845228844313908,
-          "6m": 3.676993333864604,
-          "1y": 0.9514056837411305
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": 7.99,
-          "3m": 12.0,
-          "6m": 5.18,
-          "1y": -8.88
-        },
-        "positive_news": 5,
-        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
         "sector_average_score": 60.166666666666664
@@ -206,20 +207,20 @@
       "company": "Texas Instruments Incorporated",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "discovery_score": 75,
+      "discovery_score": 73,
       "max_score": 100,
-      "status": "Primary Candidate",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -3.49pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで +16.06pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで -4.80pt と、市場を小幅に下回っています。"
+        "1Mモメンタムは対SPYで -3.72pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで +20.79pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで -0.69pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -229,85 +230,6 @@
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
         "注意材料になり得るニュース表現が 1 件あります。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 74.75,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 62.0,
-        "signal_earned_points": 74.75,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 19.0,
-        "financial_health_score": 17.0,
-        "valuation_score": 3.0,
-        "news_score": 12.0,
-        "momentum": {
-          "1m": -5.2082580759374615,
-          "3m": 12.907125124078794,
-          "6m": -6.296268032508991,
-          "1y": 73.95728370657861
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -3.49,
-          "3m": 16.06,
-          "6m": -4.8,
-          "1y": 64.12
-        },
-        "positive_news": 2,
-        "watch_news": 1,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "discovery_score": 72,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +0.16pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +3.70pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで -13.79pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "フリーキャッシュフローがプラスで、現金創出力があります。",
-        "研究開発費を計上しており、将来成長への投資が続いています。"
-      ],
-      "watch_points": [
-        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
-        "注意材料になり得るニュース表現が 2 件あります。",
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
@@ -317,7 +239,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Strong",
-      "signal_rate": 71.8,
+      "signal_rate": 72.9,
       "evidence": [
         "Company",
         "Events",
@@ -331,32 +253,110 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 63.0,
-        "signal_earned_points": 71.8,
+        "signal_earned_points": 72.9,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
-        "growth_score": 20.0,
-        "financial_health_score": 20.0,
+        "growth_score": 19.0,
+        "financial_health_score": 17.0,
         "valuation_score": 3.0,
-        "news_score": 10.0,
+        "news_score": 13.0,
         "momentum": {
-          "1m": -1.561179004580709,
-          "3m": 0.5451780476949166,
-          "6m": -15.293118818519982,
-          "1y": 109.11530752508418
+          "1m": -5.715378383213837,
+          "3m": 16.640292701479346,
+          "6m": -2.549703059522545,
+          "1y": 71.77238535769708
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 0.16,
-          "3m": 3.7,
-          "6m": -13.79,
-          "1y": 99.28
+          "1m": -3.72,
+          "3m": 20.79,
+          "6m": -0.69,
+          "1y": 62.13
         },
-        "positive_news": 1,
-        "watch_news": 2,
+        "positive_news": 3,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "discovery_score": 71,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +5.60pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +0.66pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで -15.72pt と弱く、候補評価では注意点です。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "High",
+      "signal_strength": "Strong",
+      "signal_rate": 70.55,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 65.0,
+        "signal_earned_points": 70.55,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Strong",
+        "growth_score": 20.0,
+        "financial_health_score": 17.0,
+        "valuation_score": 8.0,
+        "news_score": 14.0,
+        "momentum": {
+          "1m": 3.597983173387033,
+          "3m": -3.4867994288035775,
+          "6m": -17.58322824868363,
+          "1y": -9.1547139010902
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 5.6,
+          "3m": 0.66,
+          "6m": -15.72,
+          "1y": -18.8
+        },
+        "positive_news": 2,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -364,20 +364,20 @@
       "company": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "discovery_score": 72,
+      "discovery_score": 71,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +8.57pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +6.09pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで +6.48pt と、市場並み以上です。",
-        "1Yモメンタムは対SPYで +2.39pt と、市場並み以上です。"
+        "1Mモメンタムは対SPYで +5.23pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +4.10pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +3.83pt と、市場並み以上です。",
+        "1Yモメンタムは対SPYで +0.75pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -393,7 +393,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Strong",
-      "signal_rate": 74.69,
+      "signal_rate": 73.45,
       "evidence": [
         "Company",
         "Events",
@@ -408,33 +408,112 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 76.0,
-        "signal_earned_points": 72.45,
+        "scoring_total": 73.0,
+        "signal_earned_points": 71.25,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
         "growth_score": 16.0,
         "financial_health_score": 18.0,
         "valuation_score": 16.0,
-        "news_score": 15.0,
+        "news_score": 12.0,
         "momentum": {
-          "1m": 6.857876027295484,
-          "3m": 2.9394503496601536,
-          "6m": 4.9816021191175555,
-          "1y": 12.226355662610358
+          "1m": 3.227091730465597,
+          "3m": -0.04634805717124794,
+          "6m": 1.9661947378430065,
+          "1y": 10.391605153411627
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 8.57,
-          "3m": 6.09,
-          "6m": 6.48,
-          "1y": 2.39
+          "1m": 5.23,
+          "3m": 4.1,
+          "6m": 3.83,
+          "1y": 0.75
         },
-        "positive_news": 1,
+        "positive_news": 3,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "sector_average_score": 57.0
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "discovery_score": 70,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで -8.17pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -4.11pt と、市場を小幅に下回っています。",
+        "6Mモメンタムは対SPYで +11.40pt と、市場を大きく上回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "High",
+      "signal_strength": "Strong",
+      "signal_rate": 70.4,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 67.0,
+        "signal_earned_points": 70.4,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Strong",
+        "growth_score": 20.0,
+        "financial_health_score": 18.0,
+        "valuation_score": 12.0,
+        "news_score": 10.0,
+        "momentum": {
+          "1m": -10.168657739713735,
+          "3m": -8.25446444198611,
+          "6m": 9.541726737896921,
+          "1y": -3.881329808665178
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": -8.17,
+          "3m": -4.11,
+          "6m": 11.4,
+          "1y": -13.52
+        },
+        "positive_news": 3,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -453,9 +532,9 @@
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +5.35pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +2.52pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで -30.70pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +4.80pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +4.42pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで -28.08pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -473,7 +552,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Strong",
-      "signal_rate": 70.35,
+      "signal_rate": 69.6,
       "evidence": [
         "Company",
         "Events",
@@ -487,7 +566,7 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 71.0,
-        "signal_earned_points": 70.35,
+        "signal_earned_points": 69.6,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
@@ -496,364 +575,49 @@
         "valuation_score": 14.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 3.6370953886128654,
-          "3m": -0.6300298080754231,
-          "6m": -32.19751149251876,
-          "1y": 2.0430088589091038
+          "1m": 2.7975468639628276,
+          "3m": 0.2728785875849204,
+          "6m": -29.93777249988236,
+          "1y": 1.083788523905033
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 5.35,
-          "3m": 2.52,
-          "6m": -30.7,
-          "1y": -7.79
+          "1m": 4.8,
+          "3m": 4.42,
+          "6m": -28.08,
+          "1y": -8.56
         },
-        "positive_news": 2,
+        "positive_news": 1,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
-      "ticker": "AMAT",
-      "company": "Applied Materials, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductor Equipment & Materials",
-      "discovery_score": 69,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -8.91pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -20.51pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -31.59pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "注意材料になり得るニュース表現が 3 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 68.55,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 63.0,
-        "signal_earned_points": 68.55,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 17.0,
-        "financial_health_score": 20.0,
-        "valuation_score": 12.0,
-        "news_score": 8.0,
-        "momentum": {
-          "1m": -10.629709022325198,
-          "3m": -23.660409754965944,
-          "6m": -33.087748348922894,
-          "1y": 31.85925213322754
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -8.91,
-          "3m": -20.51,
-          "6m": -31.59,
-          "1y": 22.03
-        },
-        "positive_news": 3,
-        "watch_news": 3,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "sector": "Technology",
-      "industry": "Consumer Electronics",
-      "discovery_score": 68,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +5.54pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +11.25pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +14.81pt と、市場を大きく上回っています。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
-        "注意材料になり得るニュース表現が 1 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 67.85,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 58.0,
-        "signal_earned_points": 67.85,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 17.0,
-        "financial_health_score": 14.0,
-        "valuation_score": 0.0,
-        "news_score": 11.0,
-        "momentum": {
-          "1m": 3.8228314246709116,
-          "3m": 8.091282836306522,
-          "6m": 13.310237399000032,
-          "1y": 24.4116907343515
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": 5.54,
-          "3m": 11.25,
-          "6m": 14.81,
-          "1y": 14.58
-        },
-        "positive_news": 1,
-        "watch_news": 1,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "company": "Microsoft Corporation",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "discovery_score": 68,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -5.03pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -1.66pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで +12.37pt と、市場を大きく上回っています。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "注意材料になり得るニュース表現が 5 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 68.1,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 68.1,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Strong",
-        "growth_score": 20.0,
-        "financial_health_score": 18.0,
-        "valuation_score": 12.0,
-        "news_score": 8.0,
-        "momentum": {
-          "1m": -6.747560139060753,
-          "3m": -4.814267980682428,
-          "6m": 10.870034290053088,
-          "1y": -2.2266614996848717
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -5.03,
-          "3m": -1.66,
-          "6m": 12.37,
-          "1y": -12.06
-        },
-        "positive_news": 1,
-        "watch_news": 5,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "CRM",
-      "company": "Salesforce, Inc.",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "discovery_score": 64,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -12.94pt と弱く、候補評価では注意点です。",
-        "3Mモメンタムは対SPYで -21.58pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで +3.21pt と、市場並み以上です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "注意材料になり得るニュース表現が 1 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Moderate",
-      "signal_rate": 63.95,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 63.95,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Strong",
-        "growth_score": 17.0,
-        "financial_health_score": 16.0,
-        "valuation_score": 16.0,
-        "news_score": 12.0,
-        "momentum": {
-          "1m": -14.656466075672478,
-          "3m": -24.738407595353614,
-          "6m": 1.7096061458570782,
-          "1y": -16.39082711153839
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -12.94,
-          "3m": -21.58,
-          "6m": 3.21,
-          "1y": -26.22
-        },
-        "positive_news": 2,
-        "watch_news": 1,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "HD",
-      "company": "The Home Depot, Inc.",
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
       "sector": "Consumer Cyclical",
-      "industry": "Home Improvement Retail",
-      "discovery_score": 62,
+      "industry": "Auto Manufacturers",
+      "discovery_score": 66,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 12/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
         "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +6.40pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +16.11pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +17.32pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで -7.06pt と、市場を小幅に下回っています。"
+        "1Mモメンタムは対SPYで +8.59pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +17.00pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +3.37pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "フリーキャッシュフローがプラスで、現金創出力があります。"
+        "フリーキャッシュフローがプラスで、現金創出力があります。",
+        "研究開発費を計上しており、将来成長への投資が続いています。"
       ],
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
@@ -863,9 +627,9 @@
         "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
         "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
-      "confidence": "Medium",
-      "signal_strength": "Moderate",
-      "signal_rate": 63.56,
+      "confidence": "High",
+      "signal_strength": "Strong",
+      "signal_rate": 66.1,
       "evidence": [
         "Company",
         "Events",
@@ -876,60 +640,211 @@
         "Prices",
         "Scoring"
       ],
-      "missing_data": [
-        "research_and_development"
-      ],
+      "missing_data": [],
       "metrics": {
-        "scoring_total": 59.0,
-        "signal_earned_points": 61.65,
-        "signal_max_points": 97.0,
+        "scoring_total": 60.0,
+        "signal_earned_points": 66.1,
+        "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 12.0,
-        "financial_health_score": 13.0,
-        "valuation_score": 6.0,
+        "financial_health_score": 20.0,
+        "valuation_score": 3.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 4.6870939580919355,
-          "3m": 12.954653337176103,
-          "6m": 15.816328600797123,
-          "1y": 2.7772008293654165
+          "1m": 6.589713868412798,
+          "3m": 12.857033046263602,
+          "6m": 1.507945363727645,
+          "1y": -1.0437006268460276
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 6.4,
-          "3m": 16.11,
-          "6m": 17.32,
-          "1y": -7.06
+          "1m": 8.59,
+          "3m": 17.0,
+          "6m": 3.37,
+          "1y": -10.69
+        },
+        "positive_news": 3,
+        "watch_news": 0,
+        "event_count": 10,
+        "events_with_reaction": 9,
+        "sector_average_score": 57.0
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "discovery_score": 65,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +6.17pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで -10.62pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -19.67pt と弱く、候補評価では注意点です。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 64.55,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 64.0,
+        "signal_earned_points": 64.55,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 20.0,
+        "financial_health_score": 14.0,
+        "valuation_score": 11.0,
+        "news_score": 15.0,
+        "momentum": {
+          "1m": 4.170979083204129,
+          "3m": -14.769478428158417,
+          "6m": -21.52614936293661,
+          "1y": -7.390952911553894
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 6.17,
+          "3m": -10.62,
+          "6m": -19.67,
+          "1y": -17.03
         },
         "positive_news": 1,
         "watch_news": 0,
         "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "events_with_reaction": 9,
+        "sector_average_score": 60.166666666666664
       }
-    }
-  ],
-  "all_companies": [
+    },
     {
       "ticker": "AAPL",
       "company": "Apple Inc.",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "discovery_score": 68,
+      "discovery_score": 64,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +5.54pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +11.25pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +14.81pt と、市場を大きく上回っています。"
+        "1Mモメンタムは対SPYで +6.58pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +9.91pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +13.48pt と、市場を大きく上回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
+        "注意材料になり得るニュース表現が 2 件あります。",
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。"
+      ],
+      "confidence": "High",
+      "signal_strength": "Moderate",
+      "signal_rate": 64.5,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 52.0,
+        "signal_earned_points": 64.5,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 17.0,
+        "financial_health_score": 14.0,
+        "valuation_score": 0.0,
+        "news_score": 7.0,
+        "momentum": {
+          "1m": 4.583774176112465,
+          "3m": 5.759597506899612,
+          "6m": 11.625772538045846,
+          "1y": 21.61794207921915
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 6.58,
+          "3m": 9.91,
+          "6m": 13.48,
+          "1y": 11.98
+        },
+        "positive_news": 1,
+        "watch_news": 2,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "discovery_score": 63,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +3.04pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +6.98pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +2.02pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -940,15 +855,15 @@
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
         "注意材料になり得るニュース表現が 1 件あります。",
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。"
+        "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
       "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 67.85,
+      "signal_strength": "Moderate",
+      "signal_rate": 63.2,
       "evidence": [
         "Company",
         "Events",
@@ -962,53 +877,53 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 58.0,
-        "signal_earned_points": 67.85,
+        "signal_earned_points": 63.2,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
-        "growth_score": 17.0,
-        "financial_health_score": 14.0,
+        "growth_score": 20.0,
+        "financial_health_score": 20.0,
         "valuation_score": 0.0,
-        "news_score": 11.0,
+        "news_score": 9.0,
         "momentum": {
-          "1m": 3.8228314246709116,
-          "3m": 8.091282836306522,
-          "6m": 13.310237399000032,
-          "1y": 24.4116907343515
+          "1m": 1.0434246595267833,
+          "3m": 2.83704181379108,
+          "6m": 0.162102628626765,
+          "1y": -2.6984044661471
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 5.54,
-          "3m": 11.25,
-          "6m": 14.81,
-          "1y": 14.58
+          "1m": 3.04,
+          "3m": 6.98,
+          "6m": 2.02,
+          "1y": -12.34
         },
-        "positive_news": 1,
+        "positive_news": 2,
         "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 60.166666666666664
       }
     },
     {
-      "ticker": "MSFT",
-      "company": "Microsoft Corporation",
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "discovery_score": 68,
+      "discovery_score": 60,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -5.03pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -1.66pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで +12.37pt と、市場を大きく上回っています。"
+        "1Mモメンタムは対SPYで -12.68pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -25.70pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -52.26pt と弱く、候補評価では注意点です。",
+        "1Yモメンタムは対SPYで -55.39pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1016,18 +931,18 @@
         "純利益率が高く、売上から利益を残す力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 5 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "注意材料になり得るニュース表現が 1 件あります。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
         "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。",
+        "データは取得済みですがシグナルが弱い項目: free_cash_flow"
       ],
       "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 68.1,
+      "signal_strength": "Moderate",
+      "signal_rate": 60.05,
       "evidence": [
         "Company",
         "Events",
@@ -1040,54 +955,56 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 68.1,
+        "scoring_total": 62.0,
+        "signal_earned_points": 60.05,
         "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Strong",
-        "growth_score": 20.0,
-        "financial_health_score": 18.0,
-        "valuation_score": 12.0,
-        "news_score": 8.0,
+        "weak_signals": [
+          "free_cash_flow"
+        ],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 19.0,
+        "financial_health_score": 13.0,
+        "valuation_score": 16.0,
+        "news_score": 13.0,
         "momentum": {
-          "1m": -6.747560139060753,
-          "3m": -4.814267980682428,
-          "6m": 10.870034290053088,
-          "1y": -2.2266614996848717
+          "1m": -14.676284899083267,
+          "3m": -29.844055945307424,
+          "6m": -54.11518146072193,
+          "1y": -45.74311839273316
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -5.03,
-          "3m": -1.66,
-          "6m": 12.37,
-          "1y": -12.06
+          "1m": -12.68,
+          "3m": -25.7,
+          "6m": -52.26,
+          "1y": -55.39
         },
-        "positive_news": 1,
-        "watch_news": 5,
+        "positive_news": 3,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
       "sector": "Technology",
-      "industry": "Semiconductors",
-      "discovery_score": 57,
+      "industry": "Software - Application",
+      "discovery_score": 60,
       "max_score": 100,
-      "status": "Not Selected",
+      "status": "Watch Candidate",
       "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 4/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -23.15pt と弱く、候補評価では注意点です。",
-        "3Mモメンタムは対SPYで -29.12pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -27.64pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで -15.70pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -26.57pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -0.83pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1106,7 +1023,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 56.6,
+      "signal_rate": 60.4,
       "evidence": [
         "Company",
         "Events",
@@ -1119,59 +1036,61 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 60.0,
-        "signal_earned_points": 56.6,
+        "scoring_total": 64.0,
+        "signal_earned_points": 60.4,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
-        "growth_score": 20.0,
-        "financial_health_score": 20.0,
-        "valuation_score": 15.0,
-        "news_score": 4.0,
+        "growth_score": 17.0,
+        "financial_health_score": 16.0,
+        "valuation_score": 16.0,
+        "news_score": 10.0,
         "momentum": {
-          "1m": -24.86389727873093,
-          "3m": -32.27134060007232,
-          "6m": -29.142244277070677,
-          "1y": -15.415891924683518
+          "1m": -17.695766249082638,
+          "3m": -30.718245010621846,
+          "6m": -2.6889658088624544,
+          "1y": -21.421686881272922
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -23.15,
-          "3m": -29.12,
-          "6m": -27.64,
-          "1y": -25.25
+          "1m": -15.7,
+          "3m": -26.57,
+          "6m": -0.83,
+          "1y": -31.06
         },
-        "positive_news": 0,
+        "positive_news": 3,
         "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
-    },
+    }
+  ],
+  "all_companies": [
     {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices, Inc.",
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
       "sector": "Technology",
-      "industry": "Semiconductors",
-      "discovery_score": 72,
+      "industry": "Consumer Electronics",
+      "discovery_score": 64,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +0.16pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +3.70pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで -13.79pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +6.58pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +9.91pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +13.48pt と、市場を大きく上回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "フリーキャッシュフローがプラスで、現金創出力があります。",
-        "研究開発費を計上しており、将来成長への投資が続いています。"
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
       ],
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
@@ -1184,8 +1103,165 @@
         "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。"
       ],
       "confidence": "High",
+      "signal_strength": "Moderate",
+      "signal_rate": 64.5,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 52.0,
+        "signal_earned_points": 64.5,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 17.0,
+        "financial_health_score": 14.0,
+        "valuation_score": 0.0,
+        "news_score": 7.0,
+        "momentum": {
+          "1m": 4.583774176112465,
+          "3m": 5.759597506899612,
+          "6m": 11.625772538045846,
+          "1y": 21.61794207921915
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 6.58,
+          "3m": 9.91,
+          "6m": 13.48,
+          "1y": 11.98
+        },
+        "positive_news": 1,
+        "watch_news": 2,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "discovery_score": 70,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで -8.17pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -4.11pt と、市場を小幅に下回っています。",
+        "6Mモメンタムは対SPYで +11.40pt と、市場を大きく上回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "High",
       "signal_strength": "Strong",
-      "signal_rate": 71.8,
+      "signal_rate": 70.4,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 67.0,
+        "signal_earned_points": 70.4,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Strong",
+        "growth_score": 20.0,
+        "financial_health_score": 18.0,
+        "valuation_score": 12.0,
+        "news_score": 10.0,
+        "momentum": {
+          "1m": -10.168657739713735,
+          "3m": -8.25446444198611,
+          "6m": 9.541726737896921,
+          "1y": -3.881329808665178
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": -8.17,
+          "3m": -4.11,
+          "6m": 11.4,
+          "1y": -13.52
+        },
+        "positive_news": 3,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "discovery_score": 58,
+      "max_score": 100,
+      "status": "Not Selected",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで -25.04pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -29.76pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -29.09pt と弱く、候補評価では注意点です。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 58.2,
       "evidence": [
         "Company",
         "Events",
@@ -1199,32 +1275,111 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 63.0,
-        "signal_earned_points": 71.8,
+        "signal_earned_points": 58.2,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 20.0,
-        "financial_health_score": 20.0,
-        "valuation_score": 3.0,
-        "news_score": 10.0,
+        "financial_health_score": 14.0,
+        "valuation_score": 15.0,
+        "news_score": 11.0,
         "momentum": {
-          "1m": -1.561179004580709,
-          "3m": 0.5451780476949166,
-          "6m": -15.293118818519982,
-          "1y": 109.11530752508418
+          "1m": -27.03533956358098,
+          "3m": -33.9113974247445,
+          "6m": -30.95243493148672,
+          "1y": -16.691296304676275
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 0.16,
-          "3m": 3.7,
-          "6m": -13.79,
-          "1y": 99.28
+          "1m": -25.04,
+          "3m": -29.76,
+          "6m": -29.09,
+          "1y": -26.33
         },
-        "positive_news": 1,
-        "watch_news": 2,
+        "positive_news": 0,
+        "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "discovery_score": 78,
+      "max_score": 100,
+      "status": "Primary Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +3.35pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +11.66pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで -4.40pt と、市場を小幅に下回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "フリーキャッシュフローがプラスで、現金創出力があります。",
+        "研究開発費を計上しており、将来成長への投資が続いています。"
+      ],
+      "watch_points": [
+        "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "High",
+      "signal_strength": "Strong",
+      "signal_rate": 78.15,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 65.0,
+        "signal_earned_points": 78.15,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Strong",
+        "growth_score": 20.0,
+        "financial_health_score": 20.0,
+        "valuation_score": 3.0,
+        "news_score": 9.0,
+        "momentum": {
+          "1m": 1.3494521309487402,
+          "3m": 7.512712368148937,
+          "6m": -6.263382791796033,
+          "1y": 127.85262040487966
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 3.35,
+          "3m": 11.66,
+          "6m": -4.4,
+          "1y": 118.21
+        },
+        "positive_news": 0,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 9,
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1232,20 +1387,20 @@
       "company": "Broadcom Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "discovery_score": 59,
+      "discovery_score": 71,
       "max_score": 100,
-      "status": "Not Selected",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +7.03pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで -4.27pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで -27.45pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +5.60pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +0.66pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで -15.72pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1253,8 +1408,7 @@
         "純利益率が高く、売上から利益を残す力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 4 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "注意材料になり得るニュース表現が 1 件あります。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
@@ -1263,8 +1417,8 @@
         "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
       "confidence": "High",
-      "signal_strength": "Moderate",
-      "signal_rate": 59.45,
+      "signal_strength": "Strong",
+      "signal_rate": 70.55,
       "evidence": [
         "Company",
         "Events",
@@ -1277,33 +1431,33 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 60.0,
-        "signal_earned_points": 59.45,
+        "scoring_total": 65.0,
+        "signal_earned_points": 70.55,
         "signal_max_points": 100.0,
         "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
+        "scoring_signal_strength": "Strong",
         "growth_score": 20.0,
         "financial_health_score": 17.0,
         "valuation_score": 8.0,
-        "news_score": 10.0,
+        "news_score": 14.0,
         "momentum": {
-          "1m": 5.314526709533146,
-          "3m": -7.424853147063895,
-          "6m": -28.946223144815015,
-          "1y": -11.44885790373363
+          "1m": 3.597983173387033,
+          "3m": -3.4867994288035775,
+          "6m": -17.58322824868363,
+          "1y": -9.1547139010902
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 7.03,
-          "3m": -4.27,
-          "6m": -27.45,
-          "1y": -21.28
+          "1m": 5.6,
+          "3m": 0.66,
+          "6m": -15.72,
+          "1y": -18.8
         },
         "positive_news": 2,
-        "watch_news": 4,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1311,20 +1465,20 @@
       "company": "Oracle Corporation",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "discovery_score": 51,
+      "discovery_score": 60,
       "max_score": 100,
-      "status": "Not Selected",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "1Mモメンタムは対SPYで -8.61pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -23.23pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -51.75pt と弱く、候補評価では注意点です。",
-        "1Yモメンタムは対SPYで -55.92pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで -12.68pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -25.70pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -52.26pt と弱く、候補評価では注意点です。",
+        "1Yモメンタムは対SPYで -55.39pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1332,18 +1486,18 @@
         "純利益率が高く、売上から利益を残す力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 2 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "注意材料になり得るニュース表現が 1 件あります。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
         "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。",
+        "データは取得済みですがシグナルが弱い項目: free_cash_flow"
       ],
       "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 51.15,
+      "signal_rate": 60.05,
       "evidence": [
         "Company",
         "Events",
@@ -1356,8 +1510,8 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 57.0,
-        "signal_earned_points": 51.15,
+        "scoring_total": 62.0,
+        "signal_earned_points": 60.05,
         "signal_max_points": 100.0,
         "weak_signals": [
           "free_cash_flow"
@@ -1366,25 +1520,25 @@
         "growth_score": 19.0,
         "financial_health_score": 13.0,
         "valuation_score": 16.0,
-        "news_score": 7.0,
+        "news_score": 13.0,
         "momentum": {
-          "1m": -10.329644619453074,
-          "3m": -26.380526812148155,
-          "6m": -53.25242754723648,
-          "1y": -46.08571724291041
+          "1m": -14.676284899083267,
+          "3m": -29.844055945307424,
+          "6m": -54.11518146072193,
+          "1y": -45.74311839273316
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -8.61,
-          "3m": -23.23,
-          "6m": -51.75,
-          "1y": -55.92
+          "1m": -12.68,
+          "3m": -25.7,
+          "6m": -52.26,
+          "1y": -55.39
         },
-        "positive_news": 1,
-        "watch_news": 2,
+        "positive_news": 3,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1392,20 +1546,20 @@
       "company": "Salesforce, Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
-      "discovery_score": 64,
+      "discovery_score": 60,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -12.94pt と弱く、候補評価では注意点です。",
-        "3Mモメンタムは対SPYで -21.58pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで +3.21pt と、市場並み以上です。"
+        "1Mモメンタムは対SPYで -15.70pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -26.57pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -0.83pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1424,7 +1578,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 63.95,
+      "signal_rate": 60.4,
       "evidence": [
         "Company",
         "Events",
@@ -1437,33 +1591,33 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 63.95,
+        "scoring_total": 64.0,
+        "signal_earned_points": 60.4,
         "signal_max_points": 100.0,
         "weak_signals": [],
-        "scoring_signal_strength": "Strong",
+        "scoring_signal_strength": "Moderate",
         "growth_score": 17.0,
         "financial_health_score": 16.0,
         "valuation_score": 16.0,
-        "news_score": 12.0,
+        "news_score": 10.0,
         "momentum": {
-          "1m": -14.656466075672478,
-          "3m": -24.738407595353614,
-          "6m": 1.7096061458570782,
-          "1y": -16.39082711153839
+          "1m": -17.695766249082638,
+          "3m": -30.718245010621846,
+          "6m": -2.6889658088624544,
+          "1y": -21.421686881272922
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -12.94,
-          "3m": -21.58,
-          "6m": 3.21,
-          "1y": -26.22
+          "1m": -15.7,
+          "3m": -26.57,
+          "6m": -0.83,
+          "1y": -31.06
         },
-        "positive_news": 2,
+        "positive_news": 3,
         "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1482,9 +1636,9 @@
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -10.07pt と弱く、候補評価では注意点です。",
-        "3Mモメンタムは対SPYで -17.56pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -11.93pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで -9.51pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -19.63pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -13.86pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "営業利益率が高く、収益性の強さが示されています。",
@@ -1492,7 +1646,7 @@
         "フリーキャッシュフローがプラスで、現金創出力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 2 件あります。",
+        "注意材料になり得るニュース表現が 1 件あります。",
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
@@ -1503,7 +1657,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 51.65,
+      "signal_rate": 51.9,
       "evidence": [
         "Company",
         "Events",
@@ -1516,8 +1670,8 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 54.0,
-        "signal_earned_points": 51.65,
+        "scoring_total": 57.0,
+        "signal_earned_points": 51.9,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
@@ -1526,23 +1680,23 @@
         "valuation_score": 16.0,
         "news_score": 9.0,
         "momentum": {
-          "1m": -11.786973058440912,
-          "3m": -20.71578928768578,
-          "6m": -13.429086644962313,
-          "1y": -31.290290929828096
+          "1m": -11.509710693631435,
+          "3m": -23.776028850885837,
+          "6m": -15.714733286513432,
+          "1y": -32.52687363901772
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -10.07,
-          "3m": -17.56,
-          "6m": -11.93,
-          "1y": -41.12
+          "1m": -9.51,
+          "3m": -19.63,
+          "6m": -13.86,
+          "1y": -42.17
         },
-        "positive_news": 3,
-        "watch_news": 2,
+        "positive_news": 2,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1561,9 +1715,9 @@
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +5.35pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +2.52pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで -30.70pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +4.80pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +4.42pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで -28.08pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1581,7 +1735,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Strong",
-      "signal_rate": 70.35,
+      "signal_rate": 69.6,
       "evidence": [
         "Company",
         "Events",
@@ -1595,7 +1749,7 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 71.0,
-        "signal_earned_points": 70.35,
+        "signal_earned_points": 69.6,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
@@ -1604,23 +1758,23 @@
         "valuation_score": 14.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 3.6370953886128654,
-          "3m": -0.6300298080754231,
-          "6m": -32.19751149251876,
-          "1y": 2.0430088589091038
+          "1m": 2.7975468639628276,
+          "3m": 0.2728785875849204,
+          "6m": -29.93777249988236,
+          "1y": 1.083788523905033
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 5.35,
-          "3m": 2.52,
-          "6m": -30.7,
-          "1y": -7.79
+          "1m": 4.8,
+          "3m": 4.42,
+          "6m": -28.08,
+          "1y": -8.56
         },
-        "positive_news": 2,
+        "positive_news": 1,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
@@ -1628,20 +1782,20 @@
       "company": "Texas Instruments Incorporated",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "discovery_score": 75,
+      "discovery_score": 73,
       "max_score": 100,
-      "status": "Primary Candidate",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -3.49pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで +16.06pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで -4.80pt と、市場を小幅に下回っています。"
+        "1Mモメンタムは対SPYで -3.72pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで +20.79pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで -0.69pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1651,172 +1805,16 @@
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
         "注意材料になり得るニュース表現が 1 件あります。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 74.75,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 62.0,
-        "signal_earned_points": 74.75,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 19.0,
-        "financial_health_score": 17.0,
-        "valuation_score": 3.0,
-        "news_score": 12.0,
-        "momentum": {
-          "1m": -5.2082580759374615,
-          "3m": 12.907125124078794,
-          "6m": -6.296268032508991,
-          "1y": 73.95728370657861
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -3.49,
-          "3m": 16.06,
-          "6m": -4.8,
-          "1y": 64.12
-        },
-        "positive_news": 2,
-        "watch_news": 1,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "NOW",
-      "company": "ServiceNow, Inc.",
-      "sector": "Technology",
-      "industry": "Software - Application",
-      "discovery_score": 53,
-      "max_score": 100,
-      "status": "Not Selected",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 14/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -13.59pt と弱く、候補評価では注意点です。",
-        "3Mモメンタムは対SPYで -31.18pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -22.35pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "フリーキャッシュフローがプラスで、現金創出力があります。",
-        "研究開発費を計上しており、将来成長への投資が続いています。"
-      ],
-      "watch_points": [
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "High",
-      "signal_strength": "Moderate",
-      "signal_rate": 53.4,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [],
-      "metrics": {
-        "scoring_total": 55.0,
-        "signal_earned_points": 53.4,
-        "signal_max_points": 100.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 14.0,
-        "financial_health_score": 16.0,
-        "valuation_score": 9.0,
-        "news_score": 15.0,
-        "momentum": {
-          "1m": -15.30987928485926,
-          "3m": -34.3329447208184,
-          "6m": -23.85072297086419,
-          "1y": -45.39394578356861
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": -13.59,
-          "3m": -31.18,
-          "6m": -22.35,
-          "1y": -55.23
-        },
-        "positive_news": 4,
-        "watch_news": 0,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
-      }
-    },
-    {
-      "ticker": "AMAT",
-      "company": "Applied Materials, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductor Equipment & Materials",
-      "discovery_score": 69,
-      "max_score": 100,
-      "status": "Watch Candidate",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -8.91pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -20.51pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -31.59pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "注意材料になり得るニュース表現が 3 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
-        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。"
       ],
       "confidence": "High",
       "signal_strength": "Strong",
-      "signal_rate": 68.55,
+      "signal_rate": 72.9,
       "evidence": [
         "Company",
         "Events",
@@ -1830,70 +1828,71 @@
       "missing_data": [],
       "metrics": {
         "scoring_total": 63.0,
-        "signal_earned_points": 68.55,
+        "signal_earned_points": 72.9,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
-        "growth_score": 17.0,
-        "financial_health_score": 20.0,
-        "valuation_score": 12.0,
-        "news_score": 8.0,
+        "growth_score": 19.0,
+        "financial_health_score": 17.0,
+        "valuation_score": 3.0,
+        "news_score": 13.0,
         "momentum": {
-          "1m": -10.629709022325198,
-          "3m": -23.660409754965944,
-          "6m": -33.087748348922894,
-          "1y": 31.85925213322754
+          "1m": -5.715378383213837,
+          "3m": 16.640292701479346,
+          "6m": -2.549703059522545,
+          "1y": 71.77238535769708
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -8.91,
-          "3m": -20.51,
-          "6m": -31.59,
-          "1y": 22.03
+          "1m": -3.72,
+          "3m": 20.79,
+          "6m": -0.69,
+          "1y": 62.13
         },
         "positive_news": 3,
-        "watch_news": 3,
+        "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 61.083333333333336
+        "sector_average_score": 61.833333333333336
       }
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet Inc.",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "discovery_score": 56,
+      "ticker": "NOW",
+      "company": "ServiceNow, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "discovery_score": 51,
       "max_score": 100,
       "status": "Not Selected",
       "discovery_reasons": [
-        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Scoring EngineのGrowthが 14/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +6.65pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで -9.95pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで -16.85pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで -17.61pt と弱く、候補評価では注意点です。",
+        "3Mモメンタムは対SPYで -35.58pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -24.62pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
+        "フリーキャッシュフローがプラスで、現金創出力があります。",
+        "研究開発費を計上しており、将来成長への投資が続いています。"
       ],
       "watch_points": [
+        "注意材料になり得るニュース表現が 1 件あります。",
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
         "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
         "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
-      "confidence": "Medium",
+      "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 56.25,
+      "signal_rate": 51.4,
       "evidence": [
         "Company",
         "Events",
@@ -1906,32 +1905,189 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 58.0,
-        "signal_earned_points": 56.25,
+        "scoring_total": 53.0,
+        "signal_earned_points": 51.4,
+        "signal_max_points": 100.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 14.0,
+        "financial_health_score": 16.0,
+        "valuation_score": 9.0,
+        "news_score": 10.0,
+        "momentum": {
+          "1m": -19.613414202862494,
+          "3m": -39.72800178087334,
+          "6m": -26.48290922311722,
+          "1y": -46.77818710312352
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": -17.61,
+          "3m": -35.58,
+          "6m": -24.62,
+          "1y": -56.42
+        },
+        "positive_news": 4,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "AMAT",
+      "company": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "discovery_score": 58,
+      "max_score": 100,
+      "status": "Not Selected",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 7/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで -7.77pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -16.80pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -29.38pt と弱く、候補評価では注意点です。",
+        "1Yモメンタムは対SPYで +20.70pt と、市場を大きく上回っています。",
+        "ニュース内に好材料候補が 4 件あり、追加調査の入口になります。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 1 件あります。",
+        "TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 61.16,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [
+        "total_revenue",
+        "research_and_development"
+      ],
+      "metrics": {
+        "scoring_total": 60.0,
+        "signal_earned_points": 58.1,
+        "signal_max_points": 95.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 7.0,
+        "financial_health_score": 20.0,
+        "valuation_score": 12.0,
+        "news_score": 15.0,
+        "momentum": {
+          "1m": -9.77210336039068,
+          "3m": -20.947350412728294,
+          "6m": -31.240407039147573,
+          "1y": 30.338270124100276
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": -7.77,
+          "3m": -16.8,
+          "6m": -29.38,
+          "1y": 20.7
+        },
+        "positive_news": 4,
+        "watch_news": 1,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 61.833333333333336
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "discovery_score": 65,
+      "max_score": 100,
+      "status": "Watch Candidate",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "研究開発費が確認でき、将来成長への投資シグナルがあります。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +6.17pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで -10.62pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -19.67pt と弱く、候補評価では注意点です。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
+      ],
+      "watch_points": [
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 64.55,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [],
+      "metrics": {
+        "scoring_total": 64.0,
+        "signal_earned_points": 64.55,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 20.0,
         "financial_health_score": 14.0,
         "valuation_score": 11.0,
-        "news_score": 8.0,
+        "news_score": 15.0,
         "momentum": {
-          "1m": 4.932080091499139,
-          "3m": -13.105666736596408,
-          "6m": -18.350607423219884,
-          "1y": -6.789248773095522
+          "1m": 4.170979083204129,
+          "3m": -14.769478428158417,
+          "6m": -21.52614936293661,
+          "1y": -7.390952911553894
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 6.65,
-          "3m": -9.95,
-          "6m": -16.85,
-          "1y": -16.62
+          "1m": 6.17,
+          "3m": -10.62,
+          "6m": -19.67,
+          "1y": -17.03
         },
-        "positive_news": 0,
+        "positive_news": 1,
         "watch_news": 0,
         "event_count": 10,
-        "events_with_reaction": 10,
+        "events_with_reaction": 9,
         "sector_average_score": 60.166666666666664
       }
     },
@@ -1940,20 +2096,20 @@
       "company": "Meta Platforms, Inc.",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "discovery_score": 76,
+      "discovery_score": 63,
       "max_score": 100,
-      "status": "Primary Candidate",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +7.99pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +12.00pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +5.18pt と、市場並み以上です。"
+        "1Mモメンタムは対SPYで +3.04pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +6.98pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +2.02pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -1971,8 +2127,8 @@
         "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
       "confidence": "High",
-      "signal_strength": "Strong",
-      "signal_rate": 75.7,
+      "signal_strength": "Moderate",
+      "signal_rate": 63.2,
       "evidence": [
         "Company",
         "Events",
@@ -1985,29 +2141,29 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 65.0,
-        "signal_earned_points": 75.7,
+        "scoring_total": 58.0,
+        "signal_earned_points": 63.2,
         "signal_max_points": 100.0,
         "weak_signals": [],
-        "scoring_signal_strength": "Strong",
+        "scoring_signal_strength": "Moderate",
         "growth_score": 20.0,
         "financial_health_score": 20.0,
         "valuation_score": 0.0,
-        "news_score": 14.0,
+        "news_score": 9.0,
         "momentum": {
-          "1m": 6.271331573021681,
-          "3m": 8.845228844313908,
-          "6m": 3.676993333864604,
-          "1y": 0.9514056837411305
+          "1m": 1.0434246595267833,
+          "3m": 2.83704181379108,
+          "6m": 0.162102628626765,
+          "1y": -2.6984044661471
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 7.99,
-          "3m": 12.0,
-          "6m": 5.18,
-          "1y": -8.88
+          "1m": 3.04,
+          "3m": 6.98,
+          "6m": 2.02,
+          "1y": -12.34
         },
-        "positive_news": 5,
+        "positive_news": 2,
         "watch_news": 1,
         "event_count": 10,
         "events_with_reaction": 10,
@@ -2030,9 +2186,9 @@
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -1.47pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -23.89pt と弱く、候補評価では注意点です。",
-        "6Mモメンタムは対SPYで -24.46pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで -3.74pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -23.54pt と弱く、候補評価では注意点です。",
+        "6Mモメンタムは対SPYで -24.85pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2049,7 +2205,7 @@
       ],
       "confidence": "High",
       "signal_strength": "Moderate",
-      "signal_rate": 54.4,
+      "signal_rate": 53.65,
       "evidence": [
         "Company",
         "Events",
@@ -2062,8 +2218,8 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 56.0,
-        "signal_earned_points": 54.4,
+        "scoring_total": 58.0,
+        "signal_earned_points": 53.65,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
@@ -2072,19 +2228,19 @@
         "valuation_score": 9.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": -3.1841523989299514,
-          "3m": -27.045815190121132,
-          "6m": -25.962951389093615,
-          "1y": -44.694400200449
+          "1m": -5.739513552100382,
+          "3m": -27.68839953627455,
+          "6m": -26.704266100118307,
+          "1y": -45.331504697327915
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -1.47,
-          "3m": -23.89,
-          "6m": -24.46,
-          "1y": -54.53
+          "1m": -3.74,
+          "3m": -23.54,
+          "6m": -24.85,
+          "1y": -54.97
         },
-        "positive_news": 4,
+        "positive_news": 3,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
@@ -2096,7 +2252,7 @@
       "company": "The Walt Disney Company",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "discovery_score": 79,
+      "discovery_score": 75,
       "max_score": 100,
       "status": "Primary Candidate",
       "discovery_reasons": [
@@ -2106,16 +2262,17 @@
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +16.84pt と、市場を大きく上回っています。",
-        "3Mモメンタムは対SPYで +23.75pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +33.52pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで +13.90pt と、市場を大きく上回っています。"
+        "1Mモメンタムは対SPYで +15.78pt と、市場を大きく上回っています。",
+        "3Mモメンタムは対SPYで +25.38pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +33.63pt と、市場を大きく上回っています。",
+        "1Yモメンタムは対SPYで +16.08pt と、市場を大きく上回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
         "フリーキャッシュフローがプラスで、現金創出力があります。"
       ],
       "watch_points": [
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -2124,7 +2281,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Strong",
-      "signal_rate": 81.29,
+      "signal_rate": 77.42,
       "evidence": [
         "Company",
         "Events",
@@ -2139,8 +2296,8 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 69.0,
-        "signal_earned_points": 78.85,
+        "scoring_total": 71.0,
+        "signal_earned_points": 75.1,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
@@ -2149,19 +2306,19 @@
         "valuation_score": 9.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 15.128540896346943,
-          "3m": 20.598156382799456,
-          "6m": 32.02507018773865,
-          "1y": 23.7309462706471
+          "1m": 13.776496159477198,
+          "3m": 21.229935817969885,
+          "6m": 31.775156171643314,
+          "1y": 25.718891179421504
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 16.84,
-          "3m": 23.75,
-          "6m": 33.52,
-          "1y": 13.9
+          "1m": 15.78,
+          "3m": 25.38,
+          "6m": 33.63,
+          "1y": 16.08
         },
-        "positive_news": 5,
+        "positive_news": 4,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
@@ -2173,7 +2330,7 @@
       "company": "Comcast Corporation",
       "sector": "Communication Services",
       "industry": "Telecom Services",
-      "discovery_score": 58,
+      "discovery_score": 59,
       "max_score": 100,
       "status": "Not Selected",
       "discovery_reasons": [
@@ -2183,10 +2340,10 @@
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +8.57pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで -0.23pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで +13.12pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで -1.97pt と、市場を小幅に下回っています。"
+        "1Mモメンタムは対SPYで +7.24pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで -0.93pt と、市場を小幅に下回っています。",
+        "6Mモメンタムは対SPYで +11.77pt と、市場を大きく上回っています。",
+        "1Yモメンタムは対SPYで -6.01pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "純利益率が高く、売上から利益を残す力があります。",
@@ -2202,7 +2359,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Moderate",
-      "signal_rate": 60.21,
+      "signal_rate": 60.98,
       "evidence": [
         "Company",
         "Events",
@@ -2218,7 +2375,7 @@
       ],
       "metrics": {
         "scoring_total": 61.0,
-        "signal_earned_points": 58.4,
+        "signal_earned_points": 59.15,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
@@ -2227,19 +2384,19 @@
         "valuation_score": 15.0,
         "news_score": 15.0,
         "momentum": {
-          "1m": 6.849594738370827,
-          "3m": -3.388848044103121,
-          "6m": 11.625679683380243,
-          "1y": 7.868160755924496
+          "1m": 5.238697790964744,
+          "3m": -5.076166482561144,
+          "6m": 9.909463649124934,
+          "1y": 3.6361653961595306
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 8.57,
-          "3m": -0.23,
-          "6m": 13.12,
-          "1y": -1.97
+          "1m": 7.24,
+          "3m": -0.93,
+          "6m": 11.77,
+          "1y": -6.01
         },
-        "positive_news": 3,
+        "positive_news": 4,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
@@ -2251,20 +2408,20 @@
       "company": "T-Mobile US, Inc.",
       "sector": "Communication Services",
       "industry": "Telecom Services",
-      "discovery_score": 50,
+      "discovery_score": 47,
       "max_score": 100,
       "status": "Not Selected",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 10/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 11/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +9.86pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで -4.38pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで -2.50pt と、市場を小幅に下回っています。",
-        "1Yモメンタムは対SPYで -24.67pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +12.04pt と、市場を大きく上回っています。",
+        "3Mモメンタムは対SPYで -5.49pt と、市場を小幅に下回っています。",
+        "6Mモメンタムは対SPYで -1.60pt と、市場を小幅に下回っています。",
+        "1Yモメンタムは対SPYで -27.48pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2272,7 +2429,8 @@
         "フリーキャッシュフローがプラスで、現金創出力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 2 件あります。",
+        "注意材料になり得るニュース表現が 3 件あります。",
+        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -2281,7 +2439,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Moderate",
-      "signal_rate": 51.86,
+      "signal_rate": 48.56,
       "evidence": [
         "Company",
         "Events",
@@ -2296,30 +2454,30 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 52.0,
-        "signal_earned_points": 50.3,
+        "scoring_total": 49.0,
+        "signal_earned_points": 47.1,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 10.0,
         "financial_health_score": 11.0,
         "valuation_score": 14.0,
-        "news_score": 11.0,
+        "news_score": 7.0,
         "momentum": {
-          "1m": 8.14311579428124,
-          "3m": -7.532736349428366,
-          "6m": -4.000678330822385,
-          "1y": -14.83423973247196
+          "1m": 10.03706469877282,
+          "3m": -9.632895185693618,
+          "6m": -3.4635315605234704,
+          "1y": -17.840275572908368
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 9.86,
-          "3m": -4.38,
-          "6m": -2.5,
-          "1y": -24.67
+          "1m": 12.04,
+          "3m": -5.49,
+          "6m": -1.6,
+          "1y": -27.48
         },
         "positive_news": 2,
-        "watch_news": 2,
+        "watch_news": 3,
         "event_count": 10,
         "events_with_reaction": 10,
         "sector_average_score": 60.166666666666664
@@ -2330,20 +2488,20 @@
       "company": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "discovery_score": 72,
+      "discovery_score": 71,
       "max_score": 100,
       "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +8.57pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +6.09pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで +6.48pt と、市場並み以上です。",
-        "1Yモメンタムは対SPYで +2.39pt と、市場並み以上です。"
+        "1Mモメンタムは対SPYで +5.23pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +4.10pt と、市場並み以上です。",
+        "6Mモメンタムは対SPYで +3.83pt と、市場並み以上です。",
+        "1Yモメンタムは対SPYで +0.75pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2359,7 +2517,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Strong",
-      "signal_rate": 74.69,
+      "signal_rate": 73.45,
       "evidence": [
         "Company",
         "Events",
@@ -2374,33 +2532,33 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 76.0,
-        "signal_earned_points": 72.45,
+        "scoring_total": 73.0,
+        "signal_earned_points": 71.25,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Strong",
         "growth_score": 16.0,
         "financial_health_score": 18.0,
         "valuation_score": 16.0,
-        "news_score": 15.0,
+        "news_score": 12.0,
         "momentum": {
-          "1m": 6.857876027295484,
-          "3m": 2.9394503496601536,
-          "6m": 4.9816021191175555,
-          "1y": 12.226355662610358
+          "1m": 3.227091730465597,
+          "3m": -0.04634805717124794,
+          "6m": 1.9661947378430065,
+          "1y": 10.391605153411627
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 8.57,
-          "3m": 6.09,
-          "6m": 6.48,
-          "1y": 2.39
+          "1m": 5.23,
+          "3m": 4.1,
+          "6m": 3.83,
+          "1y": 0.75
         },
-        "positive_news": 1,
+        "positive_news": 3,
         "watch_news": 0,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "sector_average_score": 57.0
       }
     },
     {
@@ -2408,20 +2566,20 @@
       "company": "Tesla, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "discovery_score": 56,
+      "discovery_score": 66,
       "max_score": 100,
-      "status": "Not Selected",
+      "status": "Watch Candidate",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 12/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "研究開発費が確認でき、将来成長への投資シグナルがあります。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +6.46pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +21.63pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +1.32pt と、市場並み以上です。"
+        "1Mモメンタムは対SPYで +8.59pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +17.00pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +3.37pt と、市場並み以上です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2430,8 +2588,6 @@
       ],
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
-        "注意材料になり得るニュース表現が 4 件あります。",
-        "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -2439,8 +2595,8 @@
         "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
       ],
       "confidence": "High",
-      "signal_strength": "Moderate",
-      "signal_rate": 56.2,
+      "signal_strength": "Strong",
+      "signal_rate": 66.1,
       "evidence": [
         "Company",
         "Events",
@@ -2453,33 +2609,33 @@
       ],
       "missing_data": [],
       "metrics": {
-        "scoring_total": 54.0,
-        "signal_earned_points": 56.2,
+        "scoring_total": 60.0,
+        "signal_earned_points": 66.1,
         "signal_max_points": 100.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 12.0,
         "financial_health_score": 20.0,
         "valuation_score": 3.0,
-        "news_score": 9.0,
+        "news_score": 15.0,
         "momentum": {
-          "1m": 4.739731510007184,
-          "3m": 18.472866274183435,
-          "6m": -0.1746567690896331,
-          "1y": -1.669229308793268
+          "1m": 6.589713868412798,
+          "3m": 12.857033046263602,
+          "6m": 1.507945363727645,
+          "1y": -1.0437006268460276
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 6.46,
-          "3m": 21.63,
-          "6m": 1.32,
-          "1y": -11.5
+          "1m": 8.59,
+          "3m": 17.0,
+          "6m": 3.37,
+          "1y": -10.69
         },
-        "positive_news": 1,
-        "watch_news": 4,
+        "positive_news": 3,
+        "watch_news": 0,
         "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "events_with_reaction": 9,
+        "sector_average_score": 57.0
       }
     },
     {
@@ -2487,20 +2643,20 @@
       "company": "The Home Depot, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
-      "discovery_score": 62,
+      "discovery_score": 54,
       "max_score": 100,
-      "status": "Watch Candidate",
+      "status": "Not Selected",
       "discovery_reasons": [
         "Scoring EngineのGrowthが 12/20 で、成長性の基礎条件が確認できます。",
         "Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +6.40pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +16.11pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +17.32pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで -7.06pt と、市場を小幅に下回っています。"
+        "1Mモメンタムは対SPYで +8.36pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +15.72pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +17.20pt と、市場を大きく上回っています。",
+        "1Yモメンタムは対SPYで -6.57pt と、市場を小幅に下回っています。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2508,161 +2664,6 @@
       ],
       "watch_points": [
         "バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "Medium",
-      "signal_strength": "Moderate",
-      "signal_rate": 63.56,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [
-        "research_and_development"
-      ],
-      "metrics": {
-        "scoring_total": 59.0,
-        "signal_earned_points": 61.65,
-        "signal_max_points": 97.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 12.0,
-        "financial_health_score": 13.0,
-        "valuation_score": 6.0,
-        "news_score": 15.0,
-        "momentum": {
-          "1m": 4.6870939580919355,
-          "3m": 12.954653337176103,
-          "6m": 15.816328600797123,
-          "1y": 2.7772008293654165
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": 6.4,
-          "3m": 16.11,
-          "6m": 17.32,
-          "1y": -7.06
-        },
-        "positive_news": 1,
-        "watch_news": 0,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
-      }
-    },
-    {
-      "ticker": "MCD",
-      "company": "McDonald's Corporation",
-      "sector": "Consumer Cyclical",
-      "industry": "Restaurants",
-      "discovery_score": 48,
-      "max_score": 100,
-      "status": "Not Selected",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 10/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 7/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +6.58pt と、市場並み以上です。",
-        "3Mモメンタムは対SPYで +9.90pt と、市場並み以上です。",
-        "6Mモメンタムは対SPYで +4.15pt と、市場並み以上です。",
-        "1Yモメンタムは対SPYで -16.27pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "営業利益率が高く、収益性の強さが示されています。",
-        "純利益率が高く、売上から利益を残す力があります。"
-      ],
-      "watch_points": [
-        "注意材料になり得るニュース表現が 1 件あります。",
-        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
-        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
-        "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
-        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
-        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
-      ],
-      "confidence": "Medium",
-      "signal_strength": "Moderate",
-      "signal_rate": 49.02,
-      "evidence": [
-        "Company",
-        "Events",
-        "Financials",
-        "Knowledge",
-        "Market Intelligence",
-        "News",
-        "Prices",
-        "Scoring"
-      ],
-      "missing_data": [
-        "research_and_development"
-      ],
-      "metrics": {
-        "scoring_total": 48.0,
-        "signal_earned_points": 47.55,
-        "signal_max_points": 97.0,
-        "weak_signals": [],
-        "scoring_signal_strength": "Moderate",
-        "growth_score": 10.0,
-        "financial_health_score": 7.0,
-        "valuation_score": 11.0,
-        "news_score": 11.0,
-        "momentum": {
-          "1m": 4.864085584787775,
-          "3m": 6.748790795917252,
-          "6m": 2.6532092533400524,
-          "1y": -6.439566042662889
-        },
-        "benchmark": "SPY",
-        "excess_momentum": {
-          "1m": 6.58,
-          "3m": 9.9,
-          "6m": 4.15,
-          "1y": -16.27
-        },
-        "positive_news": 1,
-        "watch_news": 1,
-        "event_count": 10,
-        "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
-      }
-    },
-    {
-      "ticker": "NKE",
-      "company": "NIKE, Inc.",
-      "sector": "Consumer Cyclical",
-      "industry": "Footwear & Accessories",
-      "discovery_score": 43,
-      "max_score": 100,
-      "status": "Not Selected",
-      "discovery_reasons": [
-        "Scoring EngineのGrowthが 6/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
-        "売上が取得でき、事業規模の確認ができます。",
-        "EPSがプラスで、利益を伴う成長候補として確認できます。",
-        "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで -6.14pt と、市場を小幅に下回っています。",
-        "3Mモメンタムは対SPYで -2.58pt と、市場を小幅に下回っています。",
-        "6Mモメンタムは対SPYで -15.35pt と弱く、候補評価では注意点です。",
-        "1Yモメンタムは対SPYで -53.25pt と弱く、候補評価では注意点です。"
-      ],
-      "strengths": [
-        "フリーキャッシュフローがプラスで、現金創出力があります。"
-      ],
-      "watch_points": [
         "注意材料になり得るニュース表現が 3 件あります。",
         "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
@@ -2673,7 +2674,7 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Moderate",
-      "signal_rate": 44.28,
+      "signal_rate": 56.08,
       "evidence": [
         "Company",
         "Events",
@@ -2688,61 +2689,61 @@
         "research_and_development"
       ],
       "metrics": {
-        "scoring_total": 50.0,
-        "signal_earned_points": 42.95,
+        "scoring_total": 54.0,
+        "signal_earned_points": 54.4,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
-        "growth_score": 6.0,
-        "financial_health_score": 18.0,
-        "valuation_score": 13.0,
+        "growth_score": 12.0,
+        "financial_health_score": 13.0,
+        "valuation_score": 6.0,
         "news_score": 10.0,
         "momentum": {
-          "1m": -7.854081244885543,
-          "3m": -5.733578137014658,
-          "6m": -16.845760868588115,
-          "1y": -43.41669732187165
+          "1m": 6.356767734306282,
+          "3m": 11.569776132792478,
+          "6m": 15.336380833283078,
+          "1y": 3.0758648321393305
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": -6.14,
-          "3m": -2.58,
-          "6m": -15.35,
-          "1y": -53.25
+          "1m": 8.36,
+          "3m": 15.72,
+          "6m": 17.2,
+          "1y": -6.57
         },
         "positive_news": 2,
         "watch_news": 3,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "sector_average_score": 57.0
       }
     },
     {
-      "ticker": "LOW",
-      "company": "Lowe's Companies, Inc.",
+      "ticker": "MCD",
+      "company": "McDonald's Corporation",
       "sector": "Consumer Cyclical",
-      "industry": "Home Improvement Retail",
-      "discovery_score": 52,
+      "industry": "Restaurants",
+      "discovery_score": 53,
       "max_score": 100,
       "status": "Not Selected",
       "discovery_reasons": [
-        "Scoring EngineのGrowthが 8/20 で、成長性の基礎条件が確認できます。",
-        "Financial Healthが 9/20 で、継続調査に必要な財務基盤を評価しています。",
-        "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "Scoring EngineのGrowthが 10/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 7/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
         "売上が取得でき、事業規模の確認ができます。",
         "EPSがプラスで、利益を伴う成長候補として確認できます。",
         "FCFがプラスで、成長投資を支える現金創出力があります。",
-        "1Mモメンタムは対SPYで +10.35pt と、市場を大きく上回っています。",
-        "3Mモメンタムは対SPYで +22.49pt と、市場を大きく上回っています。",
-        "6Mモメンタムは対SPYで +17.06pt と、市場を大きく上回っています。",
-        "1Yモメンタムは対SPYで -11.54pt と弱く、候補評価では注意点です。"
+        "1Mモメンタムは対SPYで +9.57pt と、市場並み以上です。",
+        "3Mモメンタムは対SPYで +13.13pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +6.35pt と、市場並み以上です。",
+        "1Yモメンタムは対SPYで -13.70pt と弱く、候補評価では注意点です。"
       ],
       "strengths": [
         "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
-        "フリーキャッシュフローがプラスで、現金創出力があります。"
+        "営業利益率が高く、収益性の強さが示されています。",
+        "純利益率が高く、売上から利益を残す力があります。"
       ],
       "watch_points": [
-        "注意材料になり得るニュース表現が 1 件あります。",
         "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
         "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
         "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -2751,7 +2752,84 @@
       ],
       "confidence": "Medium",
       "signal_strength": "Moderate",
-      "signal_rate": 53.25,
+      "signal_rate": 54.79,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [
+        "research_and_development"
+      ],
+      "metrics": {
+        "scoring_total": 53.0,
+        "signal_earned_points": 53.15,
+        "signal_max_points": 97.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 10.0,
+        "financial_health_score": 7.0,
+        "valuation_score": 11.0,
+        "news_score": 15.0,
+        "momentum": {
+          "1m": 7.573555887193082,
+          "3m": 8.986431095774416,
+          "6m": 4.4927840826300045,
+          "1y": -4.060858858681762
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": 9.57,
+          "3m": 13.13,
+          "6m": 6.35,
+          "1y": -13.7
+        },
+        "positive_news": 4,
+        "watch_news": 0,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 57.0
+      }
+    },
+    {
+      "ticker": "NKE",
+      "company": "NIKE, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Footwear & Accessories",
+      "discovery_score": 44,
+      "max_score": 100,
+      "status": "Not Selected",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 6/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで -3.19pt と、市場を小幅に下回っています。",
+        "3Mモメンタムは対SPYで -1.75pt と、市場を小幅に下回っています。",
+        "6Mモメンタムは対SPYで -13.62pt と弱く、候補評価では注意点です。",
+        "1Yモメンタムは対SPYで -51.97pt と弱く、候補評価では注意点です。"
+      ],
+      "strengths": [
+        "フリーキャッシュフローがプラスで、現金創出力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 2 件あります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 45.41,
       "evidence": [
         "Company",
         "Events",
@@ -2767,32 +2845,110 @@
       ],
       "metrics": {
         "scoring_total": 51.0,
-        "signal_earned_points": 51.65,
+        "signal_earned_points": 44.05,
+        "signal_max_points": 97.0,
+        "weak_signals": [],
+        "scoring_signal_strength": "Moderate",
+        "growth_score": 6.0,
+        "financial_health_score": 18.0,
+        "valuation_score": 13.0,
+        "news_score": 9.0,
+        "momentum": {
+          "1m": -5.19126469314537,
+          "3m": -5.900440625784948,
+          "6m": -15.475911235321082,
+          "1y": -42.32831505174026
+        },
+        "benchmark": "SPY",
+        "excess_momentum": {
+          "1m": -3.19,
+          "3m": -1.75,
+          "6m": -13.62,
+          "1y": -51.97
+        },
+        "positive_news": 0,
+        "watch_news": 2,
+        "event_count": 10,
+        "events_with_reaction": 10,
+        "sector_average_score": 57.0
+      }
+    },
+    {
+      "ticker": "LOW",
+      "company": "Lowe's Companies, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Home Improvement Retail",
+      "discovery_score": 55,
+      "max_score": 100,
+      "status": "Not Selected",
+      "discovery_reasons": [
+        "Scoring EngineのGrowthが 8/20 で、成長性の基礎条件が確認できます。",
+        "Financial Healthが 9/20 で、継続調査に必要な財務基盤を評価しています。",
+        "Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。",
+        "売上が取得でき、事業規模の確認ができます。",
+        "EPSがプラスで、利益を伴う成長候補として確認できます。",
+        "FCFがプラスで、成長投資を支える現金創出力があります。",
+        "1Mモメンタムは対SPYで +13.56pt と、市場を大きく上回っています。",
+        "3Mモメンタムは対SPYで +22.80pt と、市場を大きく上回っています。",
+        "6Mモメンタムは対SPYで +18.01pt と、市場を大きく上回っています。",
+        "1Yモメンタムは対SPYで -9.60pt と、市場を小幅に下回っています。"
+      ],
+      "strengths": [
+        "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
+        "フリーキャッシュフローがプラスで、現金創出力があります。"
+      ],
+      "watch_points": [
+        "注意材料になり得るニュース表現が 4 件あります。",
+        "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
+        "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
+        "Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。",
+        "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
+        "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
+      ],
+      "confidence": "Medium",
+      "signal_strength": "Moderate",
+      "signal_rate": 56.44,
+      "evidence": [
+        "Company",
+        "Events",
+        "Financials",
+        "Knowledge",
+        "Market Intelligence",
+        "News",
+        "Prices",
+        "Scoring"
+      ],
+      "missing_data": [
+        "research_and_development"
+      ],
+      "metrics": {
+        "scoring_total": 51.0,
+        "signal_earned_points": 54.75,
         "signal_max_points": 97.0,
         "weak_signals": [],
         "scoring_signal_strength": "Moderate",
         "growth_score": 8.0,
         "financial_health_score": 9.0,
         "valuation_score": 10.0,
-        "news_score": 11.0,
+        "news_score": 10.0,
         "momentum": {
-          "1m": 8.631676533527552,
-          "3m": 19.336246191003035,
-          "6m": 15.557619242597756,
-          "1y": -1.7046023085118513
+          "1m": 11.561532291881791,
+          "3m": 18.651978144576752,
+          "6m": 16.146504924047278,
+          "1y": 0.04670517230124755
         },
         "benchmark": "SPY",
         "excess_momentum": {
-          "1m": 10.35,
-          "3m": 22.49,
-          "6m": 17.06,
-          "1y": -11.54
+          "1m": 13.56,
+          "3m": 22.8,
+          "6m": 18.01,
+          "1y": -9.6
         },
-        "positive_news": 1,
-        "watch_news": 1,
+        "positive_news": 3,
+        "watch_news": 4,
         "event_count": 10,
         "events_with_reaction": 10,
-        "sector_average_score": 56.333333333333336
+        "sector_average_score": 57.0
       }
     }
   ]
