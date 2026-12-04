@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -1.88%
+- 市場全体の1Mモメンタム平均: -1.83%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-03T21:08:53+00:00 / TSLA / Investor's Business Daily: Tesla's Truck Rivals Are Surging, Breaking Out While Semi Ramps Up
-- 2026-12-03T21:05:01+00:00 / GOOGL / Motley Fool: Alphabet: Stock to Avoid or Once-in-a-Decade 投資判断表現 Opportunity?
-- 2026-12-03T21:00:30+00:00 / AMD / Reuters: Wall Street ends mixed after US senators grill Nvidia CEO
-- 2026-12-03T20:53:44+00:00 / NVDA / Yahoo Finance: Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today
-- 2026-12-03T20:50:02+00:00 / META / Motley Fool: Market 投資判断表現-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings
+- 2026-12-04T10:52:28+00:00 / AAPL / Yahoo Finance: Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls
+- 2026-12-04T10:47:44+00:00 / NVDA / Investor's Business Daily: OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall
+- 2026-12-04T10:42:10+00:00 / AMD / Investing.com: Global AI chip stocks fall on report OpenAI revenue missed internal target
+- 2026-12-04T10:42:10+00:00 / AVGO / Investing.com: Global AI chip stocks fall on report OpenAI revenue missed internal target
+- 2026-12-04T10:39:22+00:00 / TSLA / Simply Wall St.: This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion
 
 ### 注目イベント
 
-- 2026-12-03T20:11:23+00:00 / AMD: Jensen's rough Senate hearing: What it means for Nvidia stock (株価反応: 7.14%, 出来高: 27.89M)
-- 2026-12-03T19:08:25+00:00 / AMD: AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues (株価反応: 7.14%, 出来高: 27.89M)
-- 2026-12-03T18:51:11+00:00 / AMD: Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill (株価反応: 7.14%, 出来高: 27.89M)
-- 2026-12-03T18:15:08+00:00 / AMD: ⚡Flash Heard: Encryption Worries Drive a Rally for Defenders (株価反応: 7.14%, 出来高: 27.89M)
-- 2026-12-03T16:13:40+00:00 / AMD: Macron: Data Center Dependency on Nvidia Is “Very, Very High.” That’s Good News for Nvidia, for Now (株価反応: 7.14%, 出来高: 27.89M)
+- 2026-12-03T20:11:23+00:00 / AMD: Jensen's rough Senate hearing: What it means for Nvidia stock (株価反応: 7.14%, 出来高: 28.12M)
+- 2026-12-03T19:42:41+00:00 / AMAT: Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials (株価反応: 3.88%, 出来高: 5.99M)
+- 2026-12-03T18:04:34+00:00 / AMAT: Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment” (株価反応: 3.88%, 出来高: 5.99M)
+- 2026-12-03T16:53:11+00:00 / AMAT: Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5% (株価反応: 3.88%, 出来高: 5.99M)
+- 2026-12-03T14:53:00+00:00 / AMAT: Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge? (株価反応: 3.88%, 出来高: 5.99M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 60.17 | 16.74 | 12.01 | 4.75% | 60 |
-| Consumer Cyclical | 6 | 57.00 | 95.30 | 9.06 | 5.02% | 60 |
-| Technology | 12 | 61.83 | 34.47 | 9.98 | -8.65% | 120 |
+| Communication Services | 6 | 59.33 | 16.92 | 11.85 | 4.76% | 60 |
+| Consumer Cyclical | 6 | 57.67 | 95.26 | 9.08 | 5.14% | 60 |
+| Technology | 12 | 64.08 | 34.48 | 10.01 | -8.61% | 120 |
 
 ## 市場トレンド
 

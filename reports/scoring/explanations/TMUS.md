@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: T-Mobile US, Inc.
-- Total Score: 49 / 100
+- Total Score: 50 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 49 点を獲得し、シグナル充足率は 49.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 88,309,000,000.0000
-- eps: 9.7500
+- eps: 10.3700
 - net_income: 10,992,000,000.0000
 - operating_income: 18,557,000,000.0000
 - research_and_development: N/A
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +12.04pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは -5.49pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -1.60pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -27.48pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.54 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +12.05pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは -5.47pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -1.59pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -27.47pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.55 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -149,19 +149,19 @@ Evidence
 - 6M: -3.4635
 - 1Y: -17.8403
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 12.04, '3M': -5.49, '6M': -1.6, '1Y': -27.48}
-- latest_volume: 3,166,634.0000
-- average_volume_30d: 5,832,237.8000
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 12.05, '3M': -5.47, '6M': -1.59, '1Y': -27.47}
+- latest_volume: 3,224,300.0000
+- average_volume_30d: 5,834,160.0000
 
 ## News
 
-7点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベント後の平均株価反応が -2.82% と弱く、注意が必要です。
 
 Evidence
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
+- positive_count: 3
 - negative_count: 3
-- sentiment_net_ratio: -0.2000
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

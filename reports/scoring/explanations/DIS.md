@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Walt Disney Company
-- Total Score: 71 / 100
+- Total Score: 68 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。
+- データが確認できた 100 点満点のうち 68 点を獲得し、シグナル充足率は 68.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 102,344,000,000.0000
-- eps: 5.6400
+- eps: 5.5700
 - net_income: 9,899,000,000.0000
 - operating_income: 16,497,000,000.0000
 - research_and_development: N/A
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.0746
-- forward_pe: 15.1723
+- trailing_pe: 23.3303
+- forward_pe: 15.1770
 - peg_ratio: 0.6100
-- price_to_book: 2.0197
+- price_to_book: 2.0203
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +15.78pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +25.38pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +33.63pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +16.08pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 1.10 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +15.82pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +25.43pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +33.69pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +16.13pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 1.15 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 13.7765
-- 3M: 21.2299
-- 6M: 31.7752
-- 1Y: 25.7189
+- 1M: 13.8115
+- 3M: 21.2673
+- 6M: 31.8157
+- 1Y: 25.7576
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 15.78, '3M': 25.38, '6M': 33.63, '1Y': 16.08}
-- latest_volume: 11,782,242.0000
-- average_volume_30d: 10,682,804.7333
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 15.82, '3M': 25.43, '6M': 33.69, '1Y': 16.13}
+- latest_volume: 12,281,600.0000
+- average_volume_30d: 10,699,450.0000
 
 ## News
 
-15点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -0.96% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -1.07% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
+- positive_count: 3
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 7
 
 ## Note
 

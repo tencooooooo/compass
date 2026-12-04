@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Broadcom Inc.
-- Total Score: 65 / 100
+- Total Score: 66 / 100
 - Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- データが確認できた 100 点満点のうち 66 点を獲得し、シグナル充足率は 66.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -53,7 +53,7 @@ Evidence
 使用データ
 
 - total_revenue: 63,887,000,000.0000
-- eps: 4.9100
+- eps: 7.8300
 - net_income: 23,126,000,000.0000
 - operating_income: 26,075,000,000.0000
 - research_and_development: 10,977,000,000.0000
@@ -108,8 +108,8 @@ Evidence
 
 使用データ
 
-- trailing_pe: 41.7067
-- forward_pe: 17.8223
+- trailing_pe: 43.9438
+- forward_pe: 17.7980
 - peg_ratio: 1.0300
 - price_to_book: 16.4773
 - sector_peer_count: 16
@@ -128,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +5.60pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +0.66pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -15.72pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -18.80pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.53 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.61pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +0.67pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -15.71pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -18.78pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.57 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -146,19 +146,19 @@ Evidence
 - 6M: -17.5832
 - 1Y: -9.1547
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 5.6, '3M': 0.66, '6M': -15.72, '1Y': -18.8}
-- latest_volume: 15,484,647.0000
-- average_volume_30d: 29,035,758.2333
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 5.61, '3M': 0.67, '6M': -15.71, '1Y': -18.78}
+- latest_volume: 16,518,900.0000
+- average_volume_30d: 29,070,233.3333
 
 ## News
 
-14点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
 - イベント後の平均株価反応が 1.09% とプラスです。
 
 Evidence
@@ -170,11 +170,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
+- positive_count: 4
 - negative_count: 1
-- sentiment_net_ratio: 0.3300
+- sentiment_net_ratio: 0.6000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 2
 
 ## Note
 

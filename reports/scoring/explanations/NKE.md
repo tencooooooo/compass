@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NIKE, Inc.
-- Total Score: 51 / 100
+- Total Score: 55 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。
+- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 46,398,000,000.0000
-- eps: 2.1000
+- eps: 2.0800
 - net_income: 3,108,000,000.0000
 - operating_income: 3,797,000,000.0000
 - research_and_development: N/A
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -3.19pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -1.75pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -13.62pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -51.97pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.83 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -3.18pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -1.74pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -13.60pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -51.96pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.92 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -149,19 +149,19 @@ Evidence
 - 6M: -15.4759
 - 1Y: -42.3283
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': -3.19, '3M': -1.75, '6M': -13.62, '1Y': -51.97}
-- latest_volume: 20,260,562.0000
-- average_volume_30d: 24,415,742.0667
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': -3.18, '3M': -1.74, '6M': -13.6, '1Y': -51.96}
+- latest_volume: 22,478,500.0000
+- average_volume_30d: 24,489,673.3333
 
 ## News
 
-9点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 2 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベント後の平均株価反応が 1.72% とプラスです。
 
 Evidence
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
+- positive_count: 2
 - negative_count: 2
-- sentiment_net_ratio: -1.0000
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 8
 
 ## Note
 

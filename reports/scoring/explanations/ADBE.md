@@ -51,7 +51,7 @@ Evidence
 使用データ
 
 - total_revenue: 23,769,000,000.0000
-- eps: 16.7300
+- eps: 17.5100
 - net_income: 7,130,000,000.0000
 - operating_income: 8,706,000,000.0000
 - research_and_development: 4,294,000,000.0000
@@ -95,7 +95,7 @@ Evidence
 
 - PER はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
-- PEG はセクター内 42.86 パーセンタイル / 母数 15 で、中位レンジです。
+- PEG はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。
 - PBR はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -106,7 +106,7 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.1614
+- trailing_pe: 12.4392
 - forward_pe: 7.9472
 - peg_ratio: 1.5200
 - price_to_book: 7.2393
@@ -115,7 +115,7 @@ Evidence
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 6.6700
 - forward_pe_peer_count: 16
-- peg_ratio_percentile: 42.8600
+- peg_ratio_percentile: 50.0000
 - peg_ratio_peer_count: 15
 - price_to_book_percentile: 46.6700
 - price_to_book_peer_count: 16
@@ -126,10 +126,10 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -9.51pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -19.63pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -13.86pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -42.17pt と、市場を大きく下回っています。
+- 1M の対SPY超過リターンは -9.50pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -19.62pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -13.84pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -42.16pt と、市場を大きく下回っています。
 - 直近出来高が30日平均の 1.01 倍で、通常水準の流動性があります。
 
 Evidence
@@ -144,10 +144,10 @@ Evidence
 - 6M: -15.7147
 - 1Y: -32.5269
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': -9.51, '3M': -19.63, '6M': -13.86, '1Y': -42.17}
-- latest_volume: 4,015,194.0000
-- average_volume_30d: 3,976,873.1333
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': -9.5, '3M': -19.62, '6M': -13.84, '1Y': -42.16}
+- latest_volume: 4,023,700.0000
+- average_volume_30d: 3,977,156.6667
 
 ## News
 

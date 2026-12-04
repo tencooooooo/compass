@@ -5,34 +5,34 @@
 ## Summary
 
 - Company: Applied Materials, Inc.
-- Total Score: 60 / 100
-- Confidence: Medium
-- Signal Strength: Moderate
+- Total Score: 70 / 100
+- Confidence: High
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 4 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 70 点を獲得し、シグナル充足率は 70.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-7点
+17点
 
 理由
 
@@ -40,10 +40,10 @@ Moderate
 - eps_growth(直近4四半期平均) は 39.93% で、+30%以上の高成長です。
 - revenue_growth は直近四半期が前四半期より +13.42pt 高く、成長の加速がみられます。
 - eps_growth は直近四半期が前四半期より +9.33pt 高く、成長の加速がみられます。
-- 純利益 が取得できないため、この項目は加点していません。
-- 営業利益 が取得できないため、この項目は加点していません。
-- 研究開発費が取得できないため、R&D項目は加点していません。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 純利益 がプラスで確認できるため加点しています。
+- 営業利益 がプラスで確認できるため加点しています。
+- 研究開発費が確認でき、将来成長への投資が続いています。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -52,24 +52,17 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 12.7100
-- net_income: N/A
-- operating_income: N/A
-- research_and_development: N/A
+- total_revenue: 28,368,000,000.0000
+- eps: 13.1100
+- net_income: 6,998,000,000.0000
+- operating_income: 8,470,000,000.0000
+- research_and_development: 3,570,000,000.0000
 - revenue_yoy_growth: 24.8300
 - eps_yoy_growth: 42.7900
 - revenue_yoy_growth_avg: 10.4500
 - eps_yoy_growth_avg: 39.9300
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
-
-欠損・計算不可
-
-- 純利益
-- 営業利益
-- research_and_development
-- total_revenue
 
 ## Financial Health
 
@@ -115,7 +108,7 @@ Evidence
 
 使用データ
 
-- trailing_pe: 27.2647
+- trailing_pe: 26.2456
 - forward_pe: 13.8940
 - peg_ratio: 1.8000
 - price_to_book: 10.4517
@@ -135,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -7.77pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -16.80pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -29.38pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンが +20.70pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.65 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -7.76pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -16.79pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -29.37pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンが +20.71pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -153,10 +146,10 @@ Evidence
 - 6M: -31.2404
 - 1Y: 30.3383
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': -7.77, '3M': -16.8, '6M': -29.38, '1Y': 20.7}
-- latest_volume: 5,635,156.0000
-- average_volume_30d: 8,636,865.2000
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': -7.76, '3M': -16.79, '6M': -29.37, '1Y': 20.71}
+- latest_volume: 5,990,200.0000
+- average_volume_30d: 8,648,700.0000
 
 ## News
 
@@ -181,7 +174,7 @@ Evidence
 - negative_count: 1
 - sentiment_net_ratio: 0.6000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

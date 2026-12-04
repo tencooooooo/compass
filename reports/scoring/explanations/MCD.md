@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: McDonald's Corporation
-- Total Score: 53 / 100
+- Total Score: 55 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
+- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -51,7 +51,7 @@ Evidence
 使用データ
 
 - total_revenue: 26,885,000,000.0000
-- eps: 12.0504
+- eps: 12.7500
 - net_income: 8,563,000,000.0000
 - operating_income: 12,394,000,000.0000
 - research_and_development: N/A
@@ -110,7 +110,7 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.2310
+- trailing_pe: 22.0392
 - forward_pe: 20.6001
 - peg_ratio: 4.0500
 - price_to_book: -578.1893
@@ -126,15 +126,15 @@ Evidence
 
 ## Momentum
 
-10点
+12点
 
 理由
 
-- 1M の対SPY超過リターンは +9.57pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +13.13pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +6.35pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -13.70pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.77 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +9.58pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +13.15pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +6.36pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -13.69pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.95 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -146,12 +146,12 @@ Evidence
 - 1M: 7.5736
 - 3M: 8.9864
 - 6M: 4.4928
-- 1Y: -4.0609
+- 1Y: -4.0608
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 9.57, '3M': 13.13, '6M': 6.35, '1Y': -13.7}
-- latest_volume: 4,040,873.0000
-- average_volume_30d: 5,220,235.7667
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 9.58, '3M': 13.15, '6M': 6.36, '1Y': -13.69}
+- latest_volume: 4,972,200.0000
+- average_volume_30d: 5,251,280.0000
 
 ## News
 

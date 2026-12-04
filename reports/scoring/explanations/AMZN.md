@@ -53,7 +53,7 @@ Evidence
 使用データ
 
 - total_revenue: 716,924,000,000.0000
-- eps: 7.2900
+- eps: 12.3700
 - net_income: 77,670,000,000.0000
 - operating_income: 79,975,000,000.0000
 - research_and_development: N/A
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +5.23pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +4.10pt で、市場並み以上です。
-- 6M の対SPY超過リターンは +3.83pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは +0.75pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.68 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.24pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +4.11pt で、市場並み以上です。
+- 6M の対SPY超過リターンは +3.84pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは +0.76pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -150,10 +150,10 @@ Evidence
 - 6M: 1.9662
 - 1Y: 10.3916
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 5.23, '3M': 4.1, '6M': 3.83, '1Y': 0.75}
-- latest_volume: 34,303,655.0000
-- average_volume_30d: 50,152,868.5000
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 5.24, '3M': 4.11, '6M': 3.84, '1Y': 0.76}
+- latest_volume: 34,695,800.0000
+- average_volume_30d: 50,165,940.0000
 
 ## News
 
@@ -178,7 +178,7 @@ Evidence
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 1
 
 ## Note
 

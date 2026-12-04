@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 58 / 100
+- Total Score: 57 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 200,966,000,000.0000
-- eps: 23.9800
+- eps: 29.3100
 - net_income: 60,458,000,000.0000
 - operating_income: 83,276,000,000.0000
 - research_and_development: 57,372,000,000.0000
@@ -107,8 +107,8 @@ Evidence
 
 使用データ
 
-- trailing_pe: 20.7031
-- forward_pe: 17.6475
+- trailing_pe: 21.4094
+- forward_pe: 17.5895
 - peg_ratio: 1.3800
 - price_to_book: 5.8884
 - sector_peer_count: 10
@@ -127,11 +127,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +3.04pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +6.98pt で、市場並み以上です。
-- 6M の対SPY超過リターンは +2.02pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -12.34pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.49 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +3.05pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +7.00pt で、市場並み以上です。
+- 6M の対SPY超過リターンは +2.03pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -12.33pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.52 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,19 +145,19 @@ Evidence
 - 6M: 0.1621
 - 1Y: -2.6984
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': 3.04, '3M': 6.98, '6M': 2.02, '1Y': -12.34}
-- latest_volume: 9,968,489.0000
-- average_volume_30d: 20,205,779.6333
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': 3.05, '3M': 7.0, '6M': 2.03, '1Y': -12.33}
+- latest_volume: 10,486,500.0000
+- average_volume_30d: 20,223,046.6667
 
 ## News
 
-9点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベント後の平均株価反応が -2.91% と弱く、注意が必要です。
 
 Evidence
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
+- positive_count: 1
 - negative_count: 1
-- sentiment_net_ratio: 0.3300
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 2
 
 ## Note
 

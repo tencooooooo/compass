@@ -5,30 +5,30 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 63 / 100
-- Confidence: Medium
-- Signal Strength: Moderate
+- Total Score: 65 / 100
+- Confidence: High
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -53,7 +53,7 @@ Evidence
 使用データ
 
 - total_revenue: 215,938,000,000.0000
-- eps: 4.9300
+- eps: 9.2400
 - net_income: 120,067,000,000.0000
 - operating_income: 130,387,000,000.0000
 - research_and_development: 18,497,000,000.0000
@@ -66,14 +66,14 @@ Evidence
 
 ## Financial Health
 
-14点
+20点
 
 理由
 
 - 現金 がプラスで確認できるため加点しています。
 - 自己資本がプラスで、財務基盤を確認できます。
-- 総負債が取得できないため、負債項目は加点していません。
-- 長期債務が確認できるため、返済負担の継続確認が必要です。
+- 総負債/自己資本が 0.31 倍で、負債負担は相対的に抑えられています。
+- 長期債務が総負債に対して過度に大きくないため加点しています。
 - Current Ratio が 3.91 で、短期支払余力が確認できます。
 
 Evidence
@@ -84,14 +84,10 @@ Evidence
 使用データ
 
 - cash: 10,605,000,000.0000
-- total_liabilities: N/A
+- total_liabilities: 49,510,000,000.0000
 - shareholders_equity: 157,293,000,000.0000
 - long_term_debt: 7,469,000,000.0000
 - current_ratio: 3.9053
-
-欠損・計算不可
-
-- total_liabilities
 
 ## Valuation
 
@@ -112,7 +108,7 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.1729
+- trailing_pe: 16.2955
 - forward_pe: 9.0676
 - peg_ratio: 0.1700
 - price_to_book: 13.6115
@@ -132,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -25.04pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -29.76pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -29.09pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -26.33pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.90 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -25.02pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -29.75pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -29.08pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -26.32pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.91 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -150,19 +146,19 @@ Evidence
 - 6M: -30.9524
 - 1Y: -16.6913
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.0, '3M': -4.15, '6M': -1.86, '1Y': 9.64}
-- excess_returns: {'1M': -25.04, '3M': -29.76, '6M': -29.09, '1Y': -26.33}
-- latest_volume: 260,536,421.0000
-- average_volume_30d: 288,748,907.3667
+- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
+- excess_returns: {'1M': -25.02, '3M': -29.75, '6M': -29.08, '1Y': -26.32}
+- latest_volume: 264,097,100.0000
+- average_volume_30d: 288,867,596.6667
 
 ## News
 
-11点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
 - イベント後の平均株価反応が -0.76% と中立圏です。
 
 Evidence
@@ -175,10 +171,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 0
-- negative_count: 0
-- sentiment_net_ratio: N/A
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 5
 
 ## Note
 

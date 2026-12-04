@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-64 / 100
+69 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +6.58pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +9.91pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +13.48pt と、市場を大きく上回っています。
+- 1Mモメンタムは対SPYで +6.59pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +9.92pt と、市場並み以上です。
+- 6Mモメンタムは対SPYで +13.50pt と、市場を大きく上回っています。
 
 ## Strengths
 
@@ -34,13 +34,13 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- 注意材料になり得るニュース表現が 2 件あります。
 - イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
 - TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Technology セクター全体の需要変化と競争環境を確認する必要があります。
 - yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。
+- ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。
 
 ## Confidence
 
@@ -48,7 +48,7 @@ High
 
 ## Signal Strength
 
-Moderate(シグナル充足率: 64.5%)
+Strong(シグナル充足率: 68.75%)
 
 ## Evidence
 
@@ -67,20 +67,20 @@ Moderate(シグナル充足率: 64.5%)
 
 ## Metrics
 
-- scoring_total: 52.0
-- signal_earned_points: 64.5
+- scoring_total: 57.0
+- signal_earned_points: 68.75
 - signal_max_points: 100.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 17.0
 - financial_health_score: 14.0
 - valuation_score: 0.0
-- news_score: 7.0
+- news_score: 12.0
 - momentum: {'1m': 4.583774176112465, '3m': 5.759597506899612, '6m': 11.625772538045846, '1y': 21.61794207921915}
 - benchmark: SPY
-- excess_momentum: {'1m': 6.58, '3m': 9.91, '6m': 13.48, '1y': 11.98}
-- positive_news: 1
-- watch_news: 2
+- excess_momentum: {'1m': 6.59, '3m': 9.92, '6m': 13.5, '1y': 11.99}
+- positive_news: 4
+- watch_news: 0
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 61.833333333333336
+- events_with_reaction: 1
+- sector_average_score: 64.08333333333333

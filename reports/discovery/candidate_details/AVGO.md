@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-71 / 100
+72 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +5.60pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +0.66pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで -15.72pt と弱く、候補評価では注意点です。
+- 1Mモメンタムは対SPYで +5.61pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +0.67pt と、市場並み以上です。
+- 6Mモメンタムは対SPYで -15.71pt と弱く、候補評価では注意点です。
 
 ## Strengths
 
@@ -47,7 +47,7 @@ High
 
 ## Signal Strength
 
-Strong(シグナル充足率: 70.55%)
+Strong(シグナル充足率: 72.45%)
 
 ## Evidence
 
@@ -66,20 +66,20 @@ Strong(シグナル充足率: 70.55%)
 
 ## Metrics
 
-- scoring_total: 65.0
-- signal_earned_points: 70.55
+- scoring_total: 66.0
+- signal_earned_points: 72.45
 - signal_max_points: 100.0
 - weak_signals: []
 - scoring_signal_strength: Strong
 - growth_score: 20.0
 - financial_health_score: 17.0
 - valuation_score: 8.0
-- news_score: 14.0
-- momentum: {'1m': 3.597983173387033, '3m': -3.4867994288035775, '6m': -17.58322824868363, '1y': -9.1547139010902}
+- news_score: 15.0
+- momentum: {'1m': 3.597983173387033, '3m': -3.4867994288035775, '6m': -17.58322824868363, '1y': -9.154721220826096}
 - benchmark: SPY
-- excess_momentum: {'1m': 5.6, '3m': 0.66, '6m': -15.72, '1y': -18.8}
-- positive_news: 2
+- excess_momentum: {'1m': 5.61, '3m': 0.67, '6m': -15.71, '1y': -18.78}
+- positive_news: 4
 - watch_news: 1
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 61.833333333333336
+- events_with_reaction: 2
+- sector_average_score: 64.08333333333333
