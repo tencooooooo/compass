@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 71 / 100
+- Total Score: 58 / 100
 - Confidence: High
-- Signal Strength: Strong
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ High
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 43,120,000,000.0000
-- eps: 12.8900
+- eps: 12.7000
 - net_income: 13,628,000,000.0000
 - operating_income: 8,658,000,000.0000
 - research_and_development: 10,207,000,000.0000
@@ -95,7 +95,7 @@ Evidence
 理由
 
 - PER はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
-- Forward PER はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。
+- Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
 - PBR はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -107,14 +107,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.1133
-- forward_pe: 13.8757
-- peg_ratio: 1.3100
-- price_to_book: 5.9604
+- trailing_pe: 12.7535
+- forward_pe: 13.3385
+- peg_ratio: 1.3300
+- price_to_book: 5.7114
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
-- forward_pe_percentile: 33.3300
+- forward_pe_percentile: 40.0000
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 28.5700
 - peg_ratio_peer_count: 15
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-7点
+5点
 
 理由
 
-- 1M の対SPY超過リターンは +5.38pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +4.99pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -27.68pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -7.98pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.61 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -0.91pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +1.75pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -23.38pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -12.64pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.79 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: 3.3684
-- 3M: 0.8297
-- 6M: -29.5487
-- 1Y: 1.6451
+- 1M: -5.9591
+- 3M: -3.4791
+- 6M: -24.1661
+- 1Y: -5.0316
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
-- excess_returns: {'1M': 5.38, '3M': 4.99, '6M': -27.68, '1Y': -7.98}
-- latest_volume: 8,621,700.0000
-- average_volume_30d: 14,217,340.0000
+- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
+- excess_returns: {'1M': -0.91, '3M': 1.75, '6M': -23.38, '1Y': -12.64}
+- latest_volume: 11,139,400.0000
+- average_volume_30d: 14,086,483.3333
 
 ## News
 
-15点
+4点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -0.18% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 2 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が -2.32% と弱く、注意が必要です。
 
 Evidence
 
@@ -169,9 +169,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 0
+- negative_count: 2
+- sentiment_net_ratio: -1.0000
 - event_count: 10
 - events_with_price_reaction: 10
 

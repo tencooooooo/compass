@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -1.83%
+- 市場全体の1Mモメンタム平均: -7.03%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-04T10:52:28+00:00 / AAPL / Yahoo Finance: Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls
-- 2026-12-04T10:47:44+00:00 / NVDA / Investor's Business Daily: OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall
-- 2026-12-04T10:42:10+00:00 / AMD / Investing.com: Global AI chip stocks fall on report OpenAI revenue missed internal target
-- 2026-12-04T10:42:10+00:00 / AVGO / Investing.com: Global AI chip stocks fall on report OpenAI revenue missed internal target
-- 2026-12-04T10:39:22+00:00 / TSLA / Simply Wall St.: This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion
+- 2026-12-05T02:58:01+00:00 / NVDA / Investor's Business Daily: Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In 投資判断表現 Areas
+- 2026-12-05T02:37:00+00:00 / MSFT / TheStreet: CoreWeave borrows like a blue chip as its bonds trade like junk
+- 2026-12-05T02:37:00+00:00 / META / TheStreet: CoreWeave borrows like a blue chip as its bonds trade like junk
+- 2026-12-05T02:27:00+00:00 / NVDA / The Wall Street Journal: Eight New Things We Learned From the Jensen Huang Testimony Transcript
+- 2026-12-05T02:18:31+00:00 / CMCSA / Insider Monkey: This High Dividend Stock is Picked by Billionaire Ray Dalio: Should You 投資判断表現?
 
 ### 注目イベント
 
-- 2026-12-03T20:11:23+00:00 / AMD: Jensen's rough Senate hearing: What it means for Nvidia stock (株価反応: 7.14%, 出来高: 28.12M)
-- 2026-12-03T19:42:41+00:00 / AMAT: Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials (株価反応: 3.88%, 出来高: 5.99M)
-- 2026-12-03T18:04:34+00:00 / AMAT: Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment” (株価反応: 3.88%, 出来高: 5.99M)
-- 2026-12-03T16:53:11+00:00 / AMAT: Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5% (株価反応: 3.88%, 出来高: 5.99M)
-- 2026-12-03T14:53:00+00:00 / AMAT: Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge? (株価反応: 3.88%, 出来高: 5.99M)
+- 2026-12-04T15:22:52+00:00 / ORCL: Friday rundown: Weak jobs report and tech sector getting hit (株価反応: -9.44%, 出来高: 56.51M)
+- 2026-12-04T15:17:28+00:00 / ORCL: The US lost 6,000 jobs in November: The Fed will hike anyway (株価反応: -9.44%, 出来高: 56.51M)
+- 2026-12-04T20:59:52+00:00 / AMD: AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit (株価反応: -8.01%, 出来高: 34.57M)
+- 2026-12-04T20:56:57+00:00 / AMD: Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking. (株価反応: -8.01%, 出来高: 34.57M)
+- 2026-12-04T20:53:02+00:00 / AMD: AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to 投資判断表現 This Beaten-Down AI Giant? (株価反応: -8.01%, 出来高: 34.57M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 59.33 | 16.92 | 11.85 | 4.76% | 60 |
-| Consumer Cyclical | 6 | 57.67 | 95.26 | 9.08 | 5.14% | 60 |
-| Technology | 12 | 64.08 | 34.48 | 10.01 | -8.61% | 120 |
+| Communication Services | 6 | 58.67 | 16.66 | 11.87 | -0.08% | 60 |
+| Consumer Cyclical | 6 | 56.50 | 92.66 | 9.05 | -0.53% | 60 |
+| Technology | 12 | 61.08 | 32.78 | 9.97 | -13.75% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Positive | High | Good |
-| Consumer Cyclical | Positive | High | Neutral |
-| Technology | Weak | High | Good |
+| Communication Services | Weak | High | Good |
+| Consumer Cyclical | Weak | High | Neutral |
+| Technology | Risk-Off | High | Good |
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 2/3 です。
+市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 0/3 です。
 
 参照Knowledge: market_psychology.md
 

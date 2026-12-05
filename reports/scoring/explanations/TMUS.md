@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: T-Mobile US, Inc.
-- Total Score: 50 / 100
+- Total Score: 51 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
+- データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.2700
-- forward_pe: 11.8353
+- trailing_pe: 16.2170
+- forward_pe: 11.7967
 - peg_ratio: 0.5400
-- price_to_book: 3.1847
+- price_to_book: 3.1743
 - sector_peer_count: 10
 - trailing_pe_percentile: 55.5600
 - trailing_pe_peer_count: 10
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +12.05pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは -5.47pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -1.59pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -27.47pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.55 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +11.45pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは -1.47pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -3.58pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -25.08pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.61 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 10.0371
-- 3M: -9.6329
-- 6M: -3.4635
-- 1Y: -17.8403
+- 1M: 6.3984
+- 3M: -6.7021
+- 6M: -4.3617
+- 1Y: -17.4718
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
-- excess_returns: {'1M': 12.05, '3M': -5.47, '6M': -1.59, '1Y': -27.47}
-- latest_volume: 3,224,300.0000
-- average_volume_30d: 5,834,160.0000
+- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
+- excess_returns: {'1M': 11.45, '3M': -1.47, '6M': -3.58, '1Y': -25.08}
+- latest_volume: 3,522,100.0000
+- average_volume_30d: 5,760,656.6667
 
 ## News
 
-8点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -2.82% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が -2.07% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 3
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 2
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 10
 
 ## Note
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NIKE, Inc.
-- Total Score: 55 / 100
+- Total Score: 50 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 17.3413
-- forward_pe: 26.3264
+- trailing_pe: 16.7019
+- forward_pe: 25.3556
 - peg_ratio: 5.8700
-- price_to_book: 3.5146
+- price_to_book: 3.3850
 - sector_peer_count: 10
 - trailing_pe_percentile: 11.1100
 - trailing_pe_peer_count: 10
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-5点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -3.18pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -1.74pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -13.60pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -51.96pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.92 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -8.17pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -3.26pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -16.60pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -52.67pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.74 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -5.1913
-- 3M: -5.9004
-- 6M: -15.4759
-- 1Y: -42.3283
+- 1M: -13.2201
+- 3M: -8.4969
+- 6M: -17.3803
+- 1Y: -45.0640
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
-- excess_returns: {'1M': -3.18, '3M': -1.74, '6M': -13.6, '1Y': -51.96}
-- latest_volume: 22,478,500.0000
-- average_volume_30d: 24,489,673.3333
+- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
+- excess_returns: {'1M': -8.17, '3M': -3.26, '6M': -16.6, '1Y': -52.67}
+- latest_volume: 17,840,200.0000
+- average_volume_30d: 24,147,890.0000
 
 ## News
 
-13点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が 1.72% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
+- イベント後の平均株価反応が -1.28% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 2
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 1
+- sentiment_net_ratio: 0.6000
 - event_count: 10
-- events_with_price_reaction: 8
+- events_with_price_reaction: 9
 
 ## Note
 

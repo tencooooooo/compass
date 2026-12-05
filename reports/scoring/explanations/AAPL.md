@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Apple Inc.
-- Total Score: 57 / 100
+- Total Score: 62 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: 478,834,000,000.0000
-- eps: 8.8800
+- eps: 8.9800
 - net_income: 132,175,000,000.0000
 - operating_income: 158,063,000,000.0000
 - research_and_development: 45,765,000,000.0000
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 39.0597
-- forward_pe: 32.8061
+- trailing_pe: 38.5156
+- forward_pe: 32.7134
 - peg_ratio: 3.9600
-- price_to_book: 44.9695
+- price_to_book: 44.8425
 - sector_peer_count: 16
 - trailing_pe_percentile: 78.5700
 - trailing_pe_peer_count: 15
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-14点
+16点
 
 理由
 
-- 1M の対SPY超過リターンは +6.59pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +9.92pt で、市場並み以上です。
+- 1M の対SPY超過リターンは +4.08pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +13.41pt と、市場を大きく上回っています。
 - 6M の対SPY超過リターンが +13.50pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +11.99pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.71 倍で、市場関心はやや弱めです。
+- 1Y の対SPY超過リターンが +14.53pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.73 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: 4.5838
-- 3M: 5.7596
-- 6M: 11.6258
-- 1Y: 21.6179
+- 1M: -0.9663
+- 3M: 8.1766
+- 6M: 12.7192
+- 1Y: 22.1450
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
-- excess_returns: {'1M': 6.59, '3M': 9.92, '6M': 13.5, '1Y': 11.99}
-- latest_volume: 33,510,000.0000
-- average_volume_30d: 47,448,270.0000
+- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
+- excess_returns: {'1M': 4.08, '3M': 13.41, '6M': 13.5, '1Y': 14.53}
+- latest_volume: 34,364,000.0000
+- average_volume_30d: 47,031,570.0000
 
 ## News
 
-12点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -1.17% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.28% と中立圏です。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
+- positive_count: 1
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 4
 
 ## Note
 

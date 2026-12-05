@@ -95,7 +95,7 @@ Evidence
 理由
 
 - PER はセクター内 92.86 パーセンタイル / 母数 15 で、相対的な加点は抑えています。
-- Forward PER はセクター内 66.67 パーセンタイル / 母数 16 で、中位レンジです。
+- Forward PER はセクター内 60.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 35.71 パーセンタイル / 母数 15 で、中位レンジです。
 - PBR はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -107,14 +107,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 63.1295
-- forward_pe: 18.2615
+- trailing_pe: 60.7626
+- forward_pe: 17.5768
 - peg_ratio: 1.4400
-- price_to_book: 6.9544
+- price_to_book: 6.6936
 - sector_peer_count: 16
 - trailing_pe_percentile: 92.8600
 - trailing_pe_peer_count: 15
-- forward_pe_percentile: 66.6700
+- forward_pe_percentile: 60.0000
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 35.7100
 - peg_ratio_peer_count: 15
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-4点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -17.60pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -35.57pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -24.61pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -56.41pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.44 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは -17.33pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -34.98pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -24.11pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -56.91pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.90 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -19.6134
-- 3M: -39.7280
-- 6M: -26.4829
-- 1Y: -46.7782
+- 1M: -22.3785
+- 3M: -40.2095
+- 6M: -24.8911
+- 1Y: -49.2976
 - benchmark: SPY
-- benchmark_returns: {'1M': -2.01, '3M': -4.16, '6M': -1.87, '1Y': 9.63}
-- excess_returns: {'1M': -17.6, '3M': -35.57, '6M': -24.61, '1Y': -56.41}
-- latest_volume: 28,452,700.0000
-- average_volume_30d: 19,762,756.6667
+- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
+- excess_returns: {'1M': -17.33, '3M': -34.98, '6M': -24.11, '1Y': -56.91}
+- latest_volume: 17,879,700.0000
+- average_volume_30d: 19,779,936.6667
 
 ## News
 
-10点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。
-- イベント後の平均株価反応が -1.76% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
+- イベント後の平均株価反応が -3.75% と弱く、注意が必要です。
 
 Evidence
 
@@ -170,10 +170,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 5
-- negative_count: 2
-- sentiment_net_ratio: 0.4300
+- negative_count: 1
+- sentiment_net_ratio: 0.6700
 - event_count: 10
-- events_with_price_reaction: 5
+- events_with_price_reaction: 9
 
 ## Note
 
