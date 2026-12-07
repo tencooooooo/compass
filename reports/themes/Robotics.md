@@ -1,41 +1,46 @@
 # Robotics
 
-- Target companies: 8
-- Average Score: 62.71
-- Average Discovery: 68.00
-- Momentum: -15.38
+- Target companies: 11
+- Average Score: 59.10
+- Average Discovery: 66.00
+- Momentum: -21.67
 - Confidence: Medium
 
 ## Companies
 
+- ADBE - Adobe Inc. (Medium): Keyword: autonomous; Sector alignment: Technology
 - AMAT - Applied Materials, Inc. (Medium): Keyword: automation; Sector alignment: Technology
 - AVGO - Broadcom Inc. (Medium): Keyword: automation; Sector alignment: Technology
-- CRM - Salesforce, Inc. (Medium): Keyword: autonomous; Keyword: automation; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: autonomous; Sector alignment: Technology
 - INTC - Intel Corporation (Medium): Keyword: robotics; Sector alignment: Technology
 - NOW - ServiceNow, Inc. (Medium): Keyword: autonomous; Keyword: automation; Sector alignment: Technology
 - NVDA - NVIDIA Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - ORCL - Oracle Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - QCOM - QUALCOMM Incorporated (Medium): Keyword: robotics; Sector alignment: Technology
+- TMUS - T-Mobile US, Inc. (Medium): Keyword: robotics; Keyword: autonomous
+- TSLA - Tesla, Inc. (Medium): Keyword: robot; Sector alignment: Consumer Cyclical
 
 ## Market
 
-- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 56.50, momentum -0.53, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
-- AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
-- ORCL: Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”
-- QCOM: How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?
-- ORCL: 3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value
+- CRM: 5 Worst Dow Jones Stocks to Buy Right Now
+- NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
+- CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
+- NVDA: Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?
+- ADBE: Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?
 
 ## Similar Themes
 
-- Cybersecurity: 1.0 (Shared companies: AVGO, CRM, NOW, ORCL; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.998 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.996 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
-- Healthcare: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.987 (Shared companies: AMAT, AVGO, INTC, NOW, NVDA; Shared sectors: Technology; Similar average Discovery score)
+- Space: 0.997 (Shared companies: TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology)
+- Healthcare: 0.994 (Shared companies: CRM, INTC, NOW; Shared sectors: Communication Services, Technology)
+- AI: 0.983 (Shared companies: ADBE, AMAT, AVGO, CRM, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Cloud: 0.983 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Cybersecurity: 0.98 (Shared companies: ADBE, AVGO, NOW, NVDA, QCOM; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

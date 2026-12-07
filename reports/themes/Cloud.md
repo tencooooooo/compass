@@ -1,9 +1,9 @@
 # Cloud
 
-- Target companies: 17
-- Average Score: 64.08
-- Average Discovery: 69.60
-- Momentum: -10.74
+- Target companies: 18
+- Average Score: 60.50
+- Average Discovery: 68.29
+- Momentum: -12.09
 - Confidence: High
 
 ## Companies
@@ -12,41 +12,42 @@
 - ACN - Accenture plc (Medium): Keyword: cloud; Keyword: infrastructure; Sector alignment: Technology
 - AMAT - Applied Materials, Inc. (Medium): Keyword: infrastructure; Sector alignment: Technology
 - AMD - Advanced Micro Devices, Inc. (High): Keyword: cloud; Keyword: data center; Keyword: infrastructure; Sector alignment: Technology
-- AMZN - Amazon.com, Inc. (Medium): Keyword: cloud; Keyword: aws; Keyword: infrastructure
+- AMZN - Amazon.com, Inc. (Low): Keyword: aws
 - AVGO - Broadcom Inc. (High): Keyword: cloud; Keyword: data center; Keyword: infrastructure; Sector alignment: Technology
-- CRM - Salesforce, Inc. (Medium): Keyword: cloud; Keyword: infrastructure; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: cloud; Sector alignment: Technology
 - CSCO - Cisco Systems, Inc. (Medium): Keyword: cloud; Keyword: data center; Sector alignment: Technology
-- GOOGL - Alphabet Inc. (High): Keyword: cloud; Keyword: aws; Keyword: google cloud; Keyword: infrastructure; Sector alignment: Communication Services
+- GOOGL - Alphabet Inc. (High): Keyword: cloud; Keyword: azure; Keyword: google cloud; Keyword: infrastructure; Sector alignment: Communication Services
 - INTC - Intel Corporation (High): Keyword: cloud; Keyword: data center; Keyword: infrastructure; Sector alignment: Technology
+- LOW - Lowe's Companies, Inc. (Low): Keyword: cloud
 - MSFT - Microsoft Corporation (Medium): Keyword: cloud; Keyword: infrastructure; Sector alignment: Technology
 - MU - Micron Technology, Inc. (Medium): Keyword: cloud; Keyword: data center; Sector alignment: Technology
-- NOW - ServiceNow, Inc. (Medium): Keyword: cloud; Keyword: infrastructure; Sector alignment: Technology
+- NOW - ServiceNow, Inc. (High): Keyword: cloud; Keyword: aws; Keyword: infrastructure; Sector alignment: Technology
 - NVDA - NVIDIA Corporation (High): Keyword: cloud; Keyword: data center; Keyword: infrastructure; Sector alignment: Technology
-- ORCL - Oracle Corporation (High): Keyword: cloud; Keyword: aws; Keyword: infrastructure; Sector alignment: Technology
+- ORCL - Oracle Corporation (Medium): Keyword: cloud; Keyword: infrastructure; Sector alignment: Technology
 - QCOM - QUALCOMM Incorporated (Medium): Keyword: cloud; Keyword: data center; Sector alignment: Technology
-- TSLA - Tesla, Inc. (Low): Keyword: data center
+- TXN - Texas Instruments Incorporated (Medium): Keyword: data center; Sector alignment: Technology
 
 ## Market
 
-- Communication Services: score 64.83, momentum 6.49, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
-- Consumer Cyclical: score 60.17, momentum 7.55, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 56.50, momentum -0.53, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
-- AMZN: Amazon takes its car store abroad for the first time in 2027
-- AMZN: U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts
-- AAPL: Apple Is Beating the Rest of the "Magnificent Seven" in 2026. Can It Do It Again in 2027?
-- AAPL: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
+- CRM: 5 Worst Dow Jones Stocks to Buy Right Now
+- GOOGL: Google reveals major deadline amid quantum risks
+- AAPL: Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.
+- NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
+- CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
 
 ## Similar Themes
 
 - AI: 1.0 (Shared companies: AAPL, ACN, AMAT, AMD, AMZN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Robotics: 0.998 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.996 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.995 (Shared companies: AAPL, AMAT, AMD, AMZN, AVGO; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Space: 0.989 (Shared companies: AMZN, NVDA, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Cybersecurity: 1.0 (Shared companies: ACN, AVGO, CSCO, GOOGL, MSFT; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.999 (Shared companies: AAPL, AMAT, AMD, AMZN, AVGO; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Space: 0.993 (Shared companies: AAPL, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Energy: 0.99 (Shared companies: ACN, AVGO, TXN; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
 
 ## Review Note
 

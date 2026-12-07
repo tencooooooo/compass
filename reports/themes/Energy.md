@@ -1,44 +1,39 @@
 # Energy
 
-- Target companies: 9
-- Average Score: 64.57
-- Average Discovery: 72.60
-- Momentum: -5.03
+- Target companies: 5
+- Average Score: 59.33
+- Average Discovery: 76.00
+- Momentum: -9.41
 - Confidence: Medium
 
 ## Companies
 
 - ACN - Accenture plc (Low): Keyword: energy
-- AMAT - Applied Materials, Inc. (Medium): Keyword: energy; Keyword: oil
 - AVGO - Broadcom Inc. (Low): Keyword: energy
-- META - Meta Platforms, Inc. (Low): Keyword: energy
-- MSFT - Microsoft Corporation (Low): Keyword: energy
-- ORCL - Oracle Corporation (Medium): Keyword: energy; Keyword: oil
 - ORLY - O'Reilly Automotive, Inc. (Medium): Keyword: battery; Keyword: oil
-- TSLA - Tesla, Inc. (High): Keyword: energy; Keyword: battery; Keyword: solar; Keyword: grid; Keyword: gas
+- TSLA - Tesla, Inc. (Medium): Keyword: energy; Keyword: battery; Keyword: solar
 - TXN - Texas Instruments Incorporated (Low): Keyword: battery
 
 ## Market
 
-- Communication Services: score 64.83, momentum 6.49, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
-- Consumer Cyclical: score 60.17, momentum 7.55, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 63.58, momentum -15.99, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 56.50, momentum -0.53, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AMAT: Jim Cramer's says another chip stock down 56% is "comically cheap"
-- MSFT: Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.
-- TSLA: Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
-- AVGO: Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip
-- META: Meta’s (META) Muse Could Unlock a New Revenue Stream
+- AVGO: Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs
+- AVGO: Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market
+- AVGO: Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.
+- TSLA: Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it
+- TXN: 4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends
 
 ## Similar Themes
 
-- EV: 0.999 (Shared companies: ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Space: 0.998 (Shared companies: TSLA, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.994 (Shared companies: AMAT, AVGO, META, MSFT, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.983 (Shared companies: ACN, AMAT, AVGO, META, MSFT; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.979 (Shared companies: ACN, AMAT, AVGO, MSFT, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- EV: 0.996 (Shared companies: ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology)
+- Semiconductor: 0.994 (Shared companies: AVGO, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
+- Cybersecurity: 0.992 (Shared companies: ACN, AVGO; Shared sectors: Technology)
+- AI: 0.99 (Shared companies: ACN, AVGO, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
+- Cloud: 0.99 (Shared companies: ACN, AVGO, TXN; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
 
 ## Review Note
 
