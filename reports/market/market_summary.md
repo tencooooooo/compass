@@ -6,9 +6,9 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -7.03%
-- ニュース件数: 240
-- Event数: 240
+- 市場全体の1Mモメンタム平均: -3.35%
+- ニュース件数: 239
+- Event数: 239
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
 
 ### セクター構成
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-05T02:58:01+00:00 / NVDA / Investor's Business Daily: Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In 投資判断表現 Areas
-- 2026-12-05T02:37:00+00:00 / MSFT / TheStreet: CoreWeave borrows like a blue chip as its bonds trade like junk
-- 2026-12-05T02:37:00+00:00 / META / TheStreet: CoreWeave borrows like a blue chip as its bonds trade like junk
-- 2026-12-05T02:27:00+00:00 / NVDA / The Wall Street Journal: Eight New Things We Learned From the Jensen Huang Testimony Transcript
-- 2026-12-05T02:18:31+00:00 / CMCSA / Insider Monkey: This High Dividend Stock is Picked by Billionaire Ray Dalio: Should You 投資判断表現?
+- 2026-12-08T07:12:24+00:00 / NVDA / AFP: Asian stocks mostly rise after two-day drop but AI worries linger
+- 2026-12-08T06:57:52+00:00 / META / Stocktwits: Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check
+- 2026-12-08T06:57:52+00:00 / AMZN / Stocktwits: Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check
+- 2026-12-08T06:55:02+00:00 / TSLA / Motley Fool: Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter
+- 2026-12-08T06:51:29+00:00 / TSLA / TIKR: Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention
 
 ### 注目イベント
 
-- 2026-12-04T15:22:52+00:00 / ORCL: Friday rundown: Weak jobs report and tech sector getting hit (株価反応: -9.44%, 出来高: 56.51M)
-- 2026-12-04T15:17:28+00:00 / ORCL: The US lost 6,000 jobs in November: The Fed will hike anyway (株価反応: -9.44%, 出来高: 56.51M)
-- 2026-12-04T20:59:52+00:00 / AMD: AI Stocks Crash on OpenAI ARR, Core Scientific CEO Interview, Nebius Vineland Data Center Lawsuit (株価反応: -8.01%, 出来高: 34.57M)
-- 2026-12-04T20:56:57+00:00 / AMD: Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking. (株価反応: -8.01%, 出来高: 34.57M)
-- 2026-12-04T20:53:02+00:00 / AMD: AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to 投資判断表現 This Beaten-Down AI Giant? (株価反応: -8.01%, 出来高: 34.57M)
+- 2026-12-07T19:10:42+00:00 / TSLA: Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified 投資判断表現 company hits reality (株価反応: -10.36%, 出来高: 73.43M)
+- 2026-12-07T18:37:45+00:00 / TSLA: 23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead (株価反応: -10.36%, 出来高: 73.43M)
+- 2026-12-07T18:12:01+00:00 / TSLA: Is the SpaceX, Tesla merger dead forever? (株価反応: -10.36%, 出来高: 73.43M)
+- 2026-12-07T15:40:46+00:00 / TSLA: Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks (株価反応: -10.36%, 出来高: 73.43M)
+- 2026-12-07T13:34:47+00:00 / TSLA: Tesla drops 10% as SpaceX merger talks collapse: Winners and losers (株価反応: -10.36%, 出来高: 73.43M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 58.67 | 16.66 | 11.87 | -0.08% | 60 |
-| Consumer Cyclical | 6 | 56.50 | 92.66 | 9.05 | -0.53% | 60 |
-| Technology | 12 | 61.08 | 32.78 | 9.97 | -13.75% | 120 |
+| Communication Services | 6 | 58.33 | 17.00 | 11.87 | 3.26% | 60 |
+| Consumer Cyclical | 6 | 55.67 | 84.68 | 9.05 | -0.08% | 59 |
+| Technology | 12 | 60.08 | 32.00 | 9.97 | -8.28% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Weak | High | Good |
+| Communication Services | Positive | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
-| Technology | Risk-Off | High | Good |
+| Technology | Weak | High | Good |
 
 ## 市場心理
 
-市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 0/3 です。
+市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
 
 参照Knowledge: market_psychology.md
 

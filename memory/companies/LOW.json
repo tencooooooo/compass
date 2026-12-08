@@ -7,20 +7,20 @@
     "country": "United States",
     "currency": "USD",
     "exchange": "NYQ",
-    "market_cap": 134387810304,
-    "enterprise_value": 172675809280,
+    "market_cap": 130920538112,
+    "enterprise_value": 169208528896,
     "shares_outstanding": 561047916,
     "beta": 0.756,
-    "trailing_pe": 20.094799,
-    "forward_pe": 18.812857,
-    "peg_ratio": 31.36,
-    "price_to_book": -20.970934,
+    "trailing_pe": 19.576344,
+    "forward_pe": 18.327477,
+    "peg_ratio": 31.57,
+    "price_to_book": -20.429873,
     "eps": 11.92,
     "forward_eps": 12.73225,
-    "dividend_yield": 2.1,
+    "dividend_yield": 2.14,
     "52_week_high": 293.06,
     "52_week_low": 178.45,
-    "average_volume": 3337314,
+    "average_volume": 3325346,
     "employees": 300000,
     "website": "https://corporate.lowes.com",
     "business_summary": "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada. It provides a line of products for construction, maintenance, repair, remodeling, and decorating. The company also offers home improvement products, such as appliances, seasonal and outdoor living, lumber, lawn and garden, kitchens and bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. In addition, it provides installation services through independent contractors in various product categories; and extended protection plans and repair services. Further, the company provides design, distribution, and installation services for interior surface finishes to home builders and property managers. It sells its national brand-name merchandise and private brand products to professional customers, individual homeowners, and renters. The company serves its products through Lowes.com website, mobile applications, retail home improvement stores and outlet stores, and its branches. Lowe's Companies, Inc. was founded in 1921 and is based in Mooresville, North Carolina."
@@ -2233,35 +2233,59 @@
         "scoring": "Moderate",
         "discovery": "Moderate"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T02:22:57.645592-05:00",
+      "score": 53,
+      "discovery_score": 48,
+      "discovery_status": "Not Selected",
+      "validation_results": {
+        "Excellent": 1,
+        "Good": 0,
+        "Neutral": 0,
+        "Poor": 0,
+        "Pending": 4
+      },
+      "event_count": 10,
+      "news_count": 10,
+      "confidence": {
+        "scoring": "Medium",
+        "discovery": "Medium"
+      },
+      "signal_strength": {
+        "scoring": "Moderate",
+        "discovery": "Moderate"
+      }
     }
   ],
   "Scores": {
     "ticker": "LOW",
     "company_name": "Lowe's Companies, Inc.",
-    "total_score": 51,
+    "total_score": 53,
     "max_score": 100,
     "confidence": {
       "level": "Medium",
-      "completeness_score": 95.0,
+      "completeness_score": 90.0,
       "reasons": [
         "利用可能な主要データ領域は5領域中 5 領域です。",
-        "欠損または計算不可の項目数は 1 件です。",
+        "欠損または計算不可の項目数は 2 件です。",
         "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
         "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
       ]
     },
     "signal_strength": {
       "level": "Moderate",
-      "signal_rate": 51.0,
+      "signal_rate": 53.0,
       "evaluated_max_score": 100,
       "reasons": [
-        "データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。",
+        "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
         "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
       ]
     },
     "scores": {
       "Growth": {
-        "score": 8,
+        "score": 7,
         "max_score": 20,
         "reasons": [
           "revenue_growth(直近4四半期平均) は 7.78% で、プラス成長を維持しています。",
@@ -2269,17 +2293,18 @@
           "純利益 がプラスで確認できるため加点しています。",
           "営業利益 がプラスで確認できるため加点しています。",
           "研究開発費が取得できないため、R&D項目は加点していません。",
-          "売上がプラスで確認できます。"
+          "売上規模データが取得できないため、規模項目は加点していません。"
         ],
         "evidence": [
           "Financials",
           "Knowledge"
         ],
         "missing_data": [
-          "research_and_development"
+          "research_and_development",
+          "total_revenue"
         ],
         "metrics": {
-          "total_revenue": 86286000000.0,
+          "total_revenue": null,
           "eps": 11.92,
           "net_income": 6654000000.0,
           "operating_income": 10153000000.0,
@@ -2332,7 +2357,7 @@
           "PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
           "Forward PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
           "PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
-          "PBR は -20.97 で、指標がマイナスのため加点対象外です。",
+          "PBR は -20.43 で、指標がマイナスのため加点対象外です。",
           "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
         ],
         "evidence": [
@@ -2341,10 +2366,10 @@
         ],
         "missing_data": [],
         "metrics": {
-          "trailing_pe": 20.094799,
-          "forward_pe": 18.812857,
-          "peg_ratio": 31.36,
-          "price_to_book": -20.970934,
+          "trailing_pe": 19.576344,
+          "forward_pe": 18.327477,
+          "peg_ratio": 31.57,
+          "price_to_book": -20.429873,
           "sector_peer_count": 10,
           "trailing_pe_percentile": 22.22,
           "trailing_pe_peer_count": 10,
@@ -2357,14 +2382,14 @@
         }
       },
       "Momentum": {
-        "score": 13,
+        "score": 15,
         "max_score": 20,
         "reasons": [
-          "1M の対SPY超過リターンは +9.48pt で、市場並み以上です。",
-          "3M の対SPY超過リターンが +23.13pt と、市場を大きく上回っています。",
-          "6M の対SPY超過リターンが +15.87pt と、市場を大きく上回っています。",
-          "1Y の対SPY超過リターンは -8.48pt と、市場を小幅に下回っています。",
-          "直近出来高が30日平均の 0.77 倍で、市場関心はやや弱めです。"
+          "1M の対SPY超過リターンは +4.31pt で、市場並み以上です。",
+          "3M の対SPY超過リターンが +22.56pt と、市場を大きく上回っています。",
+          "6M の対SPY超過リターンが +15.56pt と、市場を大きく上回っています。",
+          "1Y の対SPY超過リターンは -9.63pt と、市場を小幅に下回っています。",
+          "直近出来高が30日平均の 0.86 倍で、通常水準の流動性があります。"
         ],
         "evidence": [
           "Prices",
@@ -2372,34 +2397,34 @@
         ],
         "missing_data": [],
         "metrics": {
-          "1M": 4.424968907673485,
-          "3M": 17.90056714227947,
-          "6M": 15.088451057540933,
-          "1Y": -0.8681859120227213,
+          "1M": 2.68878738895089,
+          "3M": 16.94649107593218,
+          "6M": 13.612454319183371,
+          "1Y": -3.1237544295746837,
           "benchmark": "SPY",
           "benchmark_returns": {
-            "1M": -5.05,
-            "3M": -5.23,
-            "6M": -0.78,
-            "1Y": 7.61
+            "1M": -1.62,
+            "3M": -5.62,
+            "6M": -1.95,
+            "1Y": 6.51
           },
           "excess_returns": {
-            "1M": 9.48,
-            "3M": 23.13,
-            "6M": 15.87,
-            "1Y": -8.48
+            "1M": 4.31,
+            "3M": 22.56,
+            "6M": 15.56,
+            "1Y": -9.63
           },
-          "latest_volume": 2583300.0,
-          "average_volume_30d": 3365713.3333333335
+          "latest_volume": 2885100.0,
+          "average_volume_30d": 3367000.0
         }
       },
       "News": {
-        "score": 11,
+        "score": 12,
         "max_score": 20,
         "reasons": [
           "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-          "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 4 件(純比率 +0.11)で、センチメントは 4.4 点です。",
-          "イベント後の平均株価反応が 0.59% と中立圏です。"
+          "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
+          "イベント後の平均株価反応が -0.64% と中立圏です。"
         ],
         "evidence": [
           "News",
@@ -2409,9 +2434,9 @@
         "missing_data": [],
         "metrics": {
           "news_count": 10,
-          "positive_count": 5,
-          "negative_count": 4,
-          "sentiment_net_ratio": 0.11,
+          "positive_count": 3,
+          "negative_count": 2,
+          "sentiment_net_ratio": 0.2,
           "event_count": 10,
           "events_with_price_reaction": 10
         }
@@ -2431,27 +2456,28 @@
     "company": "Lowe's Companies, Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Home Improvement Retail",
-    "discovery_score": 55,
+    "discovery_score": 48,
     "max_score": 100,
     "status": "Not Selected",
     "discovery_reasons": [
-      "Scoring EngineのGrowthが 8/20 で、成長性の基礎条件が確認できます。",
+      "Scoring EngineのGrowthが 7/20 で、成長性の基礎条件が確認できます。",
       "Financial Healthが 9/20 で、継続調査に必要な財務基盤を評価しています。",
-      "Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。",
-      "売上が取得でき、事業規模の確認ができます。",
+      "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
       "EPSがプラスで、利益を伴う成長候補として確認できます。",
       "FCFがプラスで、成長投資を支える現金創出力があります。",
-      "1Mモメンタムは対SPYで +9.48pt と、市場並み以上です。",
-      "3Mモメンタムは対SPYで +23.13pt と、市場を大きく上回っています。",
-      "6Mモメンタムは対SPYで +15.87pt と、市場を大きく上回っています。",
-      "1Yモメンタムは対SPYで -8.48pt と、市場を小幅に下回っています。"
+      "1Mモメンタムは対SPYで +4.31pt と、市場並み以上です。",
+      "3Mモメンタムは対SPYで +22.56pt と、市場を大きく上回っています。",
+      "6Mモメンタムは対SPYで +15.56pt と、市場を大きく上回っています。",
+      "1Yモメンタムは対SPYで -9.63pt と、市場を小幅に下回っています。",
+      "ニュース内に好材料候補が 3 件あり、追加調査の入口になります。"
     ],
     "strengths": [
       "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
       "フリーキャッシュフローがプラスで、現金創出力があります。"
     ],
     "watch_points": [
-      "注意材料になり得るニュース表現が 4 件あります。",
+      "注意材料になり得るニュース表現が 2 件あります。",
+      "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
       "Consumer CyclicalのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
       "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
       "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
@@ -2461,7 +2487,7 @@
     ],
     "confidence": "Medium",
     "signal_strength": "Moderate",
-    "signal_rate": 56.96,
+    "signal_rate": 50.79,
     "evidence": [
       "Company",
       "Events",
@@ -2473,42 +2499,43 @@
       "Scoring"
     ],
     "missing_data": [
+      "total_revenue",
       "research_and_development"
     ],
     "metrics": {
-      "scoring_total": 51.0,
-      "signal_earned_points": 55.25,
-      "signal_max_points": 97.0,
+      "scoring_total": 53.0,
+      "signal_earned_points": 48.25,
+      "signal_max_points": 95.0,
       "weak_signals": [],
       "scoring_signal_strength": "Moderate",
-      "growth_score": 8.0,
+      "growth_score": 7.0,
       "financial_health_score": 9.0,
       "valuation_score": 10.0,
-      "news_score": 11.0,
+      "news_score": 12.0,
       "momentum": {
-        "1m": 4.424968907673485,
-        "3m": 17.90056714227947,
-        "6m": 15.088451057540933,
-        "1y": -0.8681859120227213
+        "1m": 2.68878738895089,
+        "3m": 16.94649107593218,
+        "6m": 13.612454319183371,
+        "1y": -3.1237544295746837
       },
       "benchmark": "SPY",
       "excess_momentum": {
-        "1m": 9.48,
-        "3m": 23.13,
-        "6m": 15.87,
-        "1y": -8.48
+        "1m": 4.31,
+        "3m": 22.56,
+        "6m": 15.56,
+        "1y": -9.63
       },
-      "positive_news": 5,
-      "watch_news": 4,
+      "positive_news": 3,
+      "watch_news": 2,
       "event_count": 10,
       "events_with_reaction": 10,
-      "sector_average_score": 56.5
+      "sector_average_score": 55.666666666666664
     }
   },
   "Validation": [
     {
       "discovery_date": "2026-11-20",
-      "validation_date": "2026-12-04",
+      "validation_date": "2026-12-08",
       "period": "1m",
       "ticker": "LOW",
       "company": "Lowe's Companies, Inc.",
@@ -2527,18 +2554,18 @@
         "1Yモメンタムは対SPYで -6.41pt と、市場を小幅に下回っています。"
       ],
       "start_date": "2026-11-20",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-07",
       "start_price": 220.83999633789065,
-      "end_price": 239.52999877929688,
-      "return_percent": 8.463141981224295,
+      "end_price": 233.3500061035156,
+      "return_percent": 5.6647391654926125,
       "benchmark": "SPY",
-      "benchmark_return_percent": 5.547907346471776,
-      "benchmark_diff_percent": 2.915234634752519,
-      "sector_average_return_percent": 5.22954565270663,
-      "sector_diff_percent": 3.233596328517665,
+      "benchmark_return_percent": 4.541832852630194,
+      "benchmark_diff_percent": 1.1229063128624182,
+      "sector_average_return_percent": 3.4068362917920747,
+      "sector_diff_percent": 2.2579028737005378,
       "sector_benchmark": "XLY",
-      "sector_benchmark_return_percent": 6.6601439843010715,
-      "sector_benchmark_diff_percent": 1.8029979969232235,
+      "sector_benchmark_return_percent": 4.330431074362704,
+      "sector_benchmark_diff_percent": 1.3343080911299081,
       "validation_result": "Neutral",
       "confidence": "Medium",
       "signal_strength": "Moderate",
@@ -2568,7 +2595,7 @@
     },
     {
       "discovery_date": "2026-11-20",
-      "validation_date": "2026-12-04",
+      "validation_date": "2026-12-08",
       "period": "1w",
       "ticker": "LOW",
       "company": "Lowe's Companies, Inc.",
@@ -2628,7 +2655,7 @@
     },
     {
       "discovery_date": "2026-11-20",
-      "validation_date": "2026-12-04",
+      "validation_date": "2026-12-08",
       "period": "1y",
       "ticker": "LOW",
       "company": "Lowe's Companies, Inc.",
@@ -2647,18 +2674,18 @@
         "1Yモメンタムは対SPYで -6.41pt と、市場を小幅に下回っています。"
       ],
       "start_date": "2026-11-20",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-07",
       "start_price": 220.83999633789065,
-      "end_price": 239.52999877929688,
-      "return_percent": 8.463141981224295,
+      "end_price": 233.3500061035156,
+      "return_percent": 5.6647391654926125,
       "benchmark": "SPY",
-      "benchmark_return_percent": 5.547907346471776,
-      "benchmark_diff_percent": 2.915234634752519,
-      "sector_average_return_percent": 5.22954565270663,
-      "sector_diff_percent": 3.233596328517665,
+      "benchmark_return_percent": 4.541832852630194,
+      "benchmark_diff_percent": 1.1229063128624182,
+      "sector_average_return_percent": 3.4068362917920747,
+      "sector_diff_percent": 2.2579028737005378,
       "sector_benchmark": "XLY",
-      "sector_benchmark_return_percent": 6.6601439843010715,
-      "sector_benchmark_diff_percent": 1.8029979969232235,
+      "sector_benchmark_return_percent": 4.330431074362704,
+      "sector_benchmark_diff_percent": 1.3343080911299081,
       "validation_result": "Neutral",
       "confidence": "Medium",
       "signal_strength": "Moderate",
@@ -2688,7 +2715,7 @@
     },
     {
       "discovery_date": "2026-11-20",
-      "validation_date": "2026-12-04",
+      "validation_date": "2026-12-08",
       "period": "3m",
       "ticker": "LOW",
       "company": "Lowe's Companies, Inc.",
@@ -2707,18 +2734,18 @@
         "1Yモメンタムは対SPYで -6.41pt と、市場を小幅に下回っています。"
       ],
       "start_date": "2026-11-20",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-07",
       "start_price": 220.83999633789065,
-      "end_price": 239.52999877929688,
-      "return_percent": 8.463141981224295,
+      "end_price": 233.3500061035156,
+      "return_percent": 5.6647391654926125,
       "benchmark": "SPY",
-      "benchmark_return_percent": 5.547907346471776,
-      "benchmark_diff_percent": 2.915234634752519,
-      "sector_average_return_percent": 5.22954565270663,
-      "sector_diff_percent": 3.233596328517665,
+      "benchmark_return_percent": 4.541832852630194,
+      "benchmark_diff_percent": 1.1229063128624182,
+      "sector_average_return_percent": 3.4068362917920747,
+      "sector_diff_percent": 2.2579028737005378,
       "sector_benchmark": "XLY",
-      "sector_benchmark_return_percent": 6.6601439843010715,
-      "sector_benchmark_diff_percent": 1.8029979969232235,
+      "sector_benchmark_return_percent": 4.330431074362704,
+      "sector_benchmark_diff_percent": 1.3343080911299081,
       "validation_result": "Neutral",
       "confidence": "Medium",
       "signal_strength": "Moderate",
@@ -2748,7 +2775,7 @@
     },
     {
       "discovery_date": "2026-11-20",
-      "validation_date": "2026-12-04",
+      "validation_date": "2026-12-08",
       "period": "6m",
       "ticker": "LOW",
       "company": "Lowe's Companies, Inc.",
@@ -2767,18 +2794,18 @@
         "1Yモメンタムは対SPYで -6.41pt と、市場を小幅に下回っています。"
       ],
       "start_date": "2026-11-20",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-07",
       "start_price": 220.83999633789065,
-      "end_price": 239.52999877929688,
-      "return_percent": 8.463141981224295,
+      "end_price": 233.3500061035156,
+      "return_percent": 5.6647391654926125,
       "benchmark": "SPY",
-      "benchmark_return_percent": 5.547907346471776,
-      "benchmark_diff_percent": 2.915234634752519,
-      "sector_average_return_percent": 5.22954565270663,
-      "sector_diff_percent": 3.233596328517665,
+      "benchmark_return_percent": 4.541832852630194,
+      "benchmark_diff_percent": 1.1229063128624182,
+      "sector_average_return_percent": 3.4068362917920747,
+      "sector_diff_percent": 2.2579028737005378,
       "sector_benchmark": "XLY",
-      "sector_benchmark_return_percent": 6.6601439843010715,
-      "sector_benchmark_diff_percent": 1.8029979969232235,
+      "sector_benchmark_return_percent": 4.330431074362704,
+      "sector_benchmark_diff_percent": 1.3343080911299081,
       "validation_result": "Neutral",
       "confidence": "Medium",
       "signal_strength": "Moderate",
@@ -2810,6 +2837,54 @@
   "Events": {
     "count": 10,
     "latest": [
+      {
+        "event_id": "LOW_578a151325b2f92c",
+        "ticker": "LOW",
+        "published_at": "2026-12-07T11:12:16+00:00",
+        "title": "What Does A Fuel Squeeze Actually Cost Lowe's Stock?",
+        "url": "https://www.trefis.com/stock/low/articles/631805/what-does-a-fuel-squeeze-actually-cost-lowes-stock/2026-12-07",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_eddb3c93e92f935e",
+        "ticker": "LOW",
+        "published_at": "2026-12-07T04:27:35+00:00",
+        "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+        "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&tlnk=yf-261207-2wqhw935",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_78a56e65ac38ebd9",
+        "ticker": "LOW",
+        "published_at": "2026-12-06T21:29:52+00:00",
+        "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+        "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_56057d0f79a4f8e9",
+        "ticker": "LOW",
+        "published_at": "2026-12-06T06:37:38+00:00",
+        "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/18-upside-for-home-depot-td-cowen-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-4v26cpxc",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
       {
         "event_id": "LOW_f3851764ab161c41",
         "ticker": "LOW",
@@ -2881,58 +2956,58 @@
         "previous_close": 236.47000122070312,
         "price_change_percent": 0.6808477193895349,
         "volume": 2238500.0
-      },
-      {
-        "event_id": "LOW_6601c033f97e3522",
-        "ticker": "LOW",
-        "published_at": "2026-12-03T14:51:00+00:00",
-        "title": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-worth-buying-sales-improve-145100868.html",
-        "source": "STORY",
-        "close_price": 238.0800018310547,
-        "previous_close": 236.47000122070312,
-        "price_change_percent": 0.6808477193895349,
-        "volume": 2238500.0
-      },
-      {
-        "event_id": "LOW_388bb3c0c9be3cba",
-        "ticker": "LOW",
-        "published_at": "2026-12-03T14:47:00+00:00",
-        "title": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-extend-19-1-gain-144700867.html",
-        "source": "STORY",
-        "close_price": 238.0800018310547,
-        "previous_close": 236.47000122070312,
-        "price_change_percent": 0.6808477193895349,
-        "volume": 2238500.0
-      },
-      {
-        "event_id": "LOW_efe4cd716ed8c45e",
-        "ticker": "LOW",
-        "published_at": "2026-12-03T13:59:00+00:00",
-        "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html",
-        "source": "STORY",
-        "close_price": 238.0800018310547,
-        "previous_close": 236.47000122070312,
-        "price_change_percent": 0.6808477193895349,
-        "volume": 2238500.0
-      },
-      {
-        "event_id": "LOW_5e752c4f69081c66",
-        "ticker": "LOW",
-        "published_at": "2026-12-02T17:17:43+00:00",
-        "title": "Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think",
-        "url": "https://247wallst.com/investing/2026/12/02/earning-500-a-month-from-these-3-dividend-growers-takes-more-money-than-you-might-think/",
-        "source": "STORY",
-        "close_price": 236.47000122070312,
-        "previous_close": 236.6999969482422,
-        "price_change_percent": -0.09716760900058412,
-        "volume": 2303000.0
       }
     ],
-    "history_count": 264,
+    "history_count": 268,
     "history": [
+      {
+        "event_id": "LOW_578a151325b2f92c",
+        "ticker": "LOW",
+        "published_at": "2026-12-07T11:12:16+00:00",
+        "title": "What Does A Fuel Squeeze Actually Cost Lowe's Stock?",
+        "url": "https://www.trefis.com/stock/low/articles/631805/what-does-a-fuel-squeeze-actually-cost-lowes-stock/2026-12-07",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_eddb3c93e92f935e",
+        "ticker": "LOW",
+        "published_at": "2026-12-07T04:27:35+00:00",
+        "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+        "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&tlnk=yf-261207-2wqhw935",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_78a56e65ac38ebd9",
+        "ticker": "LOW",
+        "published_at": "2026-12-06T21:29:52+00:00",
+        "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+        "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
+      {
+        "event_id": "LOW_56057d0f79a4f8e9",
+        "ticker": "LOW",
+        "published_at": "2026-12-06T06:37:38+00:00",
+        "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
+        "url": "https://www.tikr.com/blog/18-upside-for-home-depot-td-cowen-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-4v26cpxc",
+        "source": "STORY",
+        "close_price": 233.3500061035156,
+        "previous_close": 239.52999877929688,
+        "price_change_percent": -2.58004955841691,
+        "volume": 2885100.0
+      },
       {
         "event_id": "LOW_f3851764ab161c41",
         "ticker": "LOW",
@@ -6108,6 +6183,50 @@
     "latest": [
       {
         "ticker": "LOW",
+        "title": "What Does A Fuel Squeeze Actually Cost Lowe's Stock?",
+        "summary": "For questions about this article or underlying research, email help@trefis.com.",
+        "published_at": "2026-12-07T11:12:16+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/low/articles/631805/what-does-a-fuel-squeeze-actually-cost-lowes-stock/2026-12-07",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+        "summary": "Key TakeawaysPresident Trump posted on Dec. 6 that the housing market is “dead” because of the Fed and called for a “giant” rate cut, three days before the Fed is expected to raise rates.",
+        "published_at": "2026-12-07T04:27:35+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&tlnk=yf-261207-2wqhw935",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+        "summary": "Two lumber-aisle giants and a feed-store favorite all raised their payouts this year, yet one carries negative equity and another is watching its margins slip. Which retailer earns the biggest check from an even three-way split?",
+        "published_at": "2026-12-06T21:29:52+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
+        "summary": "Key TakeawaysTD Cowen raised its Home Depot price target to $420 from $410 on Dec. 4 and kept its Buy rating.",
+        "published_at": "2026-12-06T06:37:38+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/18-upside-for-home-depot-td-cowen-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-4v26cpxc",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
         "title": "Lowe’s and Sherwin-Williams Have a Century of Combined Dividend Growth. Home Depot Is Still Catching Up",
         "summary": "Home sales sit at a 16-year low, yet three home-improvement giants keep lifting their payouts. Which one has the safest cash cushion, and which stock leaves almost no room for a slow recovery?",
         "published_at": "2026-12-04T19:47:59+00:00",
@@ -6171,54 +6290,54 @@
         "language": null,
         "source": "STORY",
         "related_tickers": null
-      },
-      {
-        "ticker": "LOW",
-        "title": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
-        "summary": "Lowe's offers a relative valuation discount and promising digital and professional growth opportunities, but margin pressure and acquisition risks warrant patience.",
-        "published_at": "2026-12-03T14:51:00+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-worth-buying-sales-improve-145100868.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "LOW",
-        "title": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
-        "summary": "Lowe's shares have rallied 19.1% in the past three months, backed by digital growth and resilient sales, but margin pressures and weak discretionary demand remain concerns.",
-        "published_at": "2026-12-03T14:47:00+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-extend-19-1-gain-144700867.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "LOW",
-        "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
-        "summary": "Lowe's Q3 earnings benefited from tariff refunds, but planned reinvestments, elevated freight costs and margin pressures cloud its fourth-quarter profit outlook.",
-        "published_at": "2026-12-03T13:59:00+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "LOW",
-        "title": "Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think",
-        "summary": "A $500 monthly dividend check sounds modest until you price the shares. Three blue chips with decade-long raise streaks reveal why the entry fee runs high, and why paying it may still beat chasing a fat yield.",
-        "published_at": "2026-12-02T17:17:43+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/02/earning-500-a-month-from-these-3-dividend-growers-takes-more-money-than-you-might-think/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
       }
     ],
-    "history_count": 261,
+    "history_count": 265,
     "history": [
+      {
+        "ticker": "LOW",
+        "title": "What Does A Fuel Squeeze Actually Cost Lowe's Stock?",
+        "summary": "For questions about this article or underlying research, email help@trefis.com.",
+        "published_at": "2026-12-07T11:12:16+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/low/articles/631805/what-does-a-fuel-squeeze-actually-cost-lowes-stock/2026-12-07",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+        "summary": "Key TakeawaysPresident Trump posted on Dec. 6 that the housing market is “dead” because of the Fed and called for a “giant” rate cut, three days before the Fed is expected to raise rates.",
+        "published_at": "2026-12-07T04:27:35+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&tlnk=yf-261207-2wqhw935",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+        "summary": "Two lumber-aisle giants and a feed-store favorite all raised their payouts this year, yet one carries negative equity and another is watching its margins slip. Which retailer earns the biggest check from an even three-way split?",
+        "published_at": "2026-12-06T21:29:52+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "LOW",
+        "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
+        "summary": "Key TakeawaysTD Cowen raised its Home Depot price target to $420 from $410 on Dec. 4 and kept its Buy rating.",
+        "published_at": "2026-12-06T06:37:38+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/18-upside-for-home-depot-td-cowen-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-4v26cpxc",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
       {
         "ticker": "LOW",
         "title": "Lowe’s and Sherwin-Williams Have a Century of Combined Dividend Growth. Home Depot Is Still Catching Up",
@@ -9100,5 +9219,5 @@
     "scoring": "Moderate",
     "discovery": "Moderate"
   },
-  "Timestamp": "2026-12-04T22:15:30.137589-05:00"
+  "Timestamp": "2026-12-08T02:22:57.645592-05:00"
 }

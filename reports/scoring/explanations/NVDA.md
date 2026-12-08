@@ -5,34 +5,34 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 62 / 100
-- Confidence: High
-- Signal Strength: Moderate
+- Total Score: 65 / 100
+- Confidence: Medium
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-20点
+19点
 
 理由
 
@@ -43,7 +43,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模が大きく、事業規模の強さが確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -52,7 +52,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 215,938,000,000.0000
+- total_revenue: N/A
 - eps: 9.3100
 - net_income: 120,067,000,000.0000
 - operating_income: 130,387,000,000.0000
@@ -63,6 +63,10 @@ Evidence
 - eps_yoy_growth_avg: 117.5300
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2025-Q4', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2025-Q4', '2025-Q3']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -108,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.9098
-- forward_pe: 8.3594
+- trailing_pe: 14.0569
+- forward_pe: 7.8812
 - peg_ratio: 0.1700
-- price_to_book: 12.5484
+- price_to_book: 11.8306
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -128,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -25.48pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -34.35pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -31.35pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -30.01pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.15 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -26.20pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -36.25pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -35.15pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -34.86pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.08 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -30.5292
-- 3M: -39.5783
-- 6M: -32.1368
-- 1Y: -22.3983
+- 1M: -27.8198
+- 3M: -41.8660
+- 6M: -37.1042
+- 1Y: -28.3532
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -25.48, '3M': -34.35, '6M': -31.35, '1Y': -30.01}
-- latest_volume: 341,870,600.0000
-- average_volume_30d: 296,129,930.0000
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -26.2, '3M': -36.25, '6M': -35.15, '1Y': -34.86}
+- latest_volume: 328,936,700.0000
+- average_volume_30d: 304,553,503.3333
 
 ## News
 
-4点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 4 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベント後の平均株価反応が -7.81% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- イベント後の平均株価反応が -5.72% と弱く、注意が必要です。
 
 Evidence
 
@@ -170,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 4
-- sentiment_net_ratio: -1.0000
+- positive_count: 1
+- negative_count: 1
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 5
+- events_with_price_reaction: 4
 
 ## Note
 

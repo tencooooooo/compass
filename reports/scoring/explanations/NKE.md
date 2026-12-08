@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NIKE, Inc.
-- Total Score: 50 / 100
+- Total Score: 49 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,7 +17,7 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
+- データが確認できた 100 点満点のうち 49 点を獲得し、シグナル充足率は 49.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-6点
+5点
 
 理由
 
@@ -42,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が取得できないため、R&D項目は加点していません。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -51,7 +51,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 46,398,000,000.0000
+- total_revenue: N/A
 - eps: 2.0800
 - net_income: 3,108,000,000.0000
 - operating_income: 3,797,000,000.0000
@@ -66,6 +66,7 @@ Evidence
 欠損・計算不可
 
 - research_and_development
+- total_revenue
 
 ## Financial Health
 
@@ -94,12 +95,12 @@ Evidence
 
 ## Valuation
 
-13点
+16点
 
 理由
 
 - PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
-- Forward PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
+- Forward PER はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
 - PEG はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
 - PBR はセクター内 0.00 パーセンタイル / 母数 5 で、相対的に割安寄りです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -111,14 +112,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.7019
-- forward_pe: 25.3556
-- peg_ratio: 5.8700
-- price_to_book: 3.3850
+- trailing_pe: 16.4375
+- forward_pe: 24.9542
+- peg_ratio: 5.9700
+- price_to_book: 3.3314
 - sector_peer_count: 10
 - trailing_pe_percentile: 11.1100
 - trailing_pe_peer_count: 10
-- forward_pe_percentile: 77.7800
+- forward_pe_percentile: 66.6700
 - forward_pe_peer_count: 10
 - peg_ratio_percentile: 66.6700
 - peg_ratio_peer_count: 10
@@ -127,15 +128,15 @@ Evidence
 
 ## Momentum
 
-3点
+4点
 
 理由
 
-- 1M の対SPY超過リターンは -8.17pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -3.26pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -16.60pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -52.67pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.74 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -10.97pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -3.62pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -17.21pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -52.47pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.86 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -13.2201
-- 3M: -8.4969
-- 6M: -17.3803
-- 1Y: -45.0640
+- 1M: -12.5862
+- 3M: -9.2365
+- 6M: -19.1586
+- 1Y: -45.9667
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -8.17, '3M': -3.26, '6M': -16.6, '1Y': -52.67}
-- latest_volume: 17,840,200.0000
-- average_volume_30d: 24,147,890.0000
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -10.97, '3M': -3.62, '6M': -17.21, '1Y': -52.47}
+- latest_volume: 20,538,300.0000
+- average_volume_30d: 23,970,793.3333
 
 ## News
 
-10点
+6点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
-- イベント後の平均株価反応が -1.28% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 6 件(純比率 -0.50)で、センチメントは 2.0 点です。
+- イベント後の平均株価反応が -1.58% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 1
-- sentiment_net_ratio: 0.6000
+- positive_count: 2
+- negative_count: 6
+- sentiment_net_ratio: -0.5000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 10
 
 ## Note
 

@@ -5,20 +5,20 @@
 ## Summary
 
 - Company: ServiceNow, Inc.
-- Total Score: 53 / 100
-- Confidence: High
+- Total Score: 50 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-14点
+12点
 
 理由
 
@@ -42,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -51,7 +51,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 13,278,000,000.0000
+- total_revenue: N/A
 - eps: 1.3900
 - net_income: 1,748,000,000.0000
 - operating_income: 1,824,000,000.0000
@@ -62,6 +62,10 @@ Evidence
 - eps_yoy_growth_avg: -34.9800
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -107,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 60.7626
-- forward_pe: 17.5768
-- peg_ratio: 1.4400
-- price_to_book: 6.6936
+- trailing_pe: 60.0647
+- forward_pe: 17.3750
+- peg_ratio: 1.4000
+- price_to_book: 6.6167
 - sector_peer_count: 16
 - trailing_pe_percentile: 92.8600
 - trailing_pe_peer_count: 15
@@ -127,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -17.33pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -34.98pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -24.11pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -56.91pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.90 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -16.82pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -32.17pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -24.93pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -56.74pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.88 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -22.3785
-- 3M: -40.2095
-- 6M: -24.8911
-- 1Y: -49.2976
+- 1M: -18.4349
+- 3M: -37.7915
+- 6M: -26.8850
+- 1Y: -50.2366
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -17.33, '3M': -34.98, '6M': -24.11, '1Y': -56.91}
-- latest_volume: 17,879,700.0000
-- average_volume_30d: 19,779,936.6667
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -16.82, '3M': -32.17, '6M': -24.93, '1Y': -56.74}
+- latest_volume: 17,571,200.0000
+- average_volume_30d: 19,998,260.0000
 
 ## News
 
-11点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
-- イベント後の平均株価反応が -3.75% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- イベント後の平均株価反応が -1.52% と弱く、注意が必要です。
 
 Evidence
 
@@ -169,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
+- positive_count: 3
 - negative_count: 1
-- sentiment_net_ratio: 0.6700
+- sentiment_net_ratio: 0.5000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 7
 
 ## Note
 

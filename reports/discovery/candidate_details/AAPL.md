@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-72 / 100
+67 / 100
 
 ## Discovery Reasons
 
-- Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
+- Scoring EngineのGrowthが 14/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
-- 売上が取得でき、事業規模の確認ができます。
+- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +4.08pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +13.41pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +13.50pt と、市場を大きく上回っています。
+- 1Mモメンタムは対SPYで +3.23pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +16.21pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +18.03pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +18.42pt と、市場を大きく上回っています。
 
 ## Strengths
 
@@ -34,8 +34,8 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
-- TechnologyのセクターモメンタムはRisk-Offで、短期環境は慎重に見る必要があります。
+- 注意材料になり得るニュース表現が 1 件あります。
+- TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Technology セクター全体の需要変化と競争環境を確認する必要があります。
@@ -44,11 +44,11 @@
 
 ## Confidence
 
-High
+Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 72.45%)
+Strong(シグナル充足率: 68.32%)
 
 ## Evidence
 
@@ -63,24 +63,24 @@ Strong(シグナル充足率: 72.45%)
 
 ## Missing Data
 
-- N/A
+- total_revenue
 
 ## Metrics
 
-- scoring_total: 62.0
-- signal_earned_points: 72.45
-- signal_max_points: 100.0
+- scoring_total: 57.0
+- signal_earned_points: 66.95
+- signal_max_points: 98.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
-- growth_score: 17.0
+- growth_score: 14.0
 - financial_health_score: 14.0
 - valuation_score: 0.0
-- news_score: 15.0
-- momentum: {'1m': -0.9662751356622118, '3m': 8.176644507262512, '6m': 12.719244198600062, '1y': 22.14497243256656}
+- news_score: 13.0
+- momentum: {'1m': 1.6141784687466723, '3m': 10.595632811571939, '6m': 16.07983413437585, '1y': 24.92961795409034}
 - benchmark: SPY
-- excess_momentum: {'1m': 4.08, '3m': 13.41, '6m': 13.5, '1y': 14.53}
+- excess_momentum: {'1m': 3.23, '3m': 16.21, '6m': 18.03, '1y': 18.42}
 - positive_news: 1
-- watch_news: 0
+- watch_news: 1
 - event_count: 10
-- events_with_reaction: 4
-- sector_average_score: 61.083333333333336
+- events_with_reaction: 6
+- sector_average_score: 60.083333333333336

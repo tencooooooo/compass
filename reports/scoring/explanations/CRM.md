@@ -5,34 +5,34 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 61 / 100
-- Confidence: High
-- Signal Strength: Moderate
+- Total Score: 68 / 100
+- Confidence: Medium
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 68 点を獲得し、シグナル充足率は 68.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-17点
+16点
 
 理由
 
@@ -42,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -51,7 +51,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 41,525,000,000.0000
+- total_revenue: N/A
 - eps: 10.9900
 - net_income: 7,457,000,000.0000
 - operating_income: 8,917,000,000.0000
@@ -62,6 +62,10 @@ Evidence
 - eps_yoy_growth_avg: 55.6200
 - revenue_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
 - eps_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -107,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.3995
-- forward_pe: 11.2406
-- peg_ratio: 0.3900
-- price_to_book: 3.8649
+- trailing_pe: 16.3976
+- forward_pe: 11.2394
+- peg_ratio: 0.3700
+- price_to_book: 3.8645
 - sector_peer_count: 16
 - trailing_pe_percentile: 35.7100
 - trailing_pe_peer_count: 15
@@ -123,15 +127,15 @@ Evidence
 
 ## Momentum
 
-5点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは -15.59pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -25.12pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -1.72pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -31.47pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.34 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは -17.36pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -21.92pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +1.10pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -33.06pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.83 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -20.6420
-- 3M: -30.3526
-- 6M: -2.5029
-- 1Y: -23.8611
+- 1M: -18.9740
+- 3M: -27.5341
+- 6M: -0.8529
+- 1Y: -26.5584
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -15.59, '3M': -25.12, '6M': -1.72, '1Y': -31.47}
-- latest_volume: 10,955,700.0000
-- average_volume_30d: 8,171,673.3333
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -17.36, '3M': -21.92, '6M': 1.1, '1Y': -33.06}
+- latest_volume: 6,816,800.0000
+- average_volume_30d: 8,204,713.3333
 
 ## News
 
-7点
+14点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。
-- イベント後の平均株価反応が -1.45% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
+- イベント後の平均株価反応が -0.01% と中立圏です。
 
 Evidence
 
@@ -169,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 4
-- sentiment_net_ratio: -0.1400
+- positive_count: 5
+- negative_count: 1
+- sentiment_net_ratio: 0.6700
 - event_count: 10
-- events_with_price_reaction: 3
+- events_with_price_reaction: 8
 
 ## Note
 

@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-72 / 100
+67 / 100
 
 ## Discovery Reasons
 
-- Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
+- Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。
 - Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。
-- 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで -7.76pt と、市場を小幅に下回っています。
-- 3Mモメンタムは対SPYで -23.93pt と弱く、候補評価では注意点です。
-- 6Mモメンタムは対SPYで -28.04pt と弱く、候補評価では注意点です。
+- 1Mモメンタムは対SPYで -0.49pt と、市場を小幅に下回っています。
+- 3Mモメンタムは対SPYで -28.28pt と弱く、候補評価では注意点です。
+- 6Mモメンタムは対SPYで -34.48pt と弱く、候補評価では注意点です。
+- 1Yモメンタムは対SPYで +9.90pt と、市場並み以上です。
 
 ## Strengths
 
@@ -34,7 +34,7 @@
 ## Watch Points
 
 - イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
-- TechnologyのセクターモメンタムはRisk-Offで、短期環境は慎重に見る必要があります。
+- TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Technology セクター全体の需要変化と競争環境を確認する必要があります。
@@ -43,11 +43,11 @@
 
 ## Confidence
 
-High
+Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 71.65%)
+Strong(シグナル充足率: 68.83%)
 
 ## Evidence
 
@@ -62,24 +62,24 @@ Strong(シグナル充足率: 71.65%)
 
 ## Missing Data
 
-- N/A
+- total_revenue
 
 ## Metrics
 
-- scoring_total: 69.0
-- signal_earned_points: 71.65
-- signal_max_points: 100.0
+- scoring_total: 65.0
+- signal_earned_points: 67.45
+- signal_max_points: 98.0
 - weak_signals: []
 - scoring_signal_strength: Strong
-- growth_score: 17.0
+- growth_score: 16.0
 - financial_health_score: 20.0
 - valuation_score: 12.0
 - news_score: 12.0
-- momentum: {'1m': -12.808728965524487, '3m': -29.167036631976522, '6m': -28.825201937475903, '1y': 20.32626810741981}
+- momentum: {'1m': -2.1048790066025123, '3m': -33.89662058677585, '6m': -36.431645404132794, '1y': 16.405873534522062}
 - benchmark: SPY
-- excess_momentum: {'1m': -7.76, '3m': -23.93, '6m': -28.04, '1y': 12.72}
-- positive_news: 3
+- excess_momentum: {'1m': -0.49, '3m': -28.28, '6m': -34.48, '1y': 9.9}
+- positive_news: 5
 - watch_news: 0
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 61.083333333333336
+- events_with_reaction: 9
+- sector_average_score: 60.083333333333336

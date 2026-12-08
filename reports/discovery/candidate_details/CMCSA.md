@@ -10,29 +10,28 @@
 
 ## Discovery Score
 
-60 / 100
+61 / 100
 
 ## Discovery Reasons
 
-- Scoring EngineのGrowthが 8/20 で、成長性の基礎条件が確認できます。
+- Scoring EngineのGrowthが 5/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
-- 売上が取得でき、事業規模の確認ができます。
+- Newsスコアが 16/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +19.69pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +1.88pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +8.09pt と、市場並み以上です。
-- 1Yモメンタムは対SPYで -0.69pt と、市場を小幅に下回っています。
+- 1Mモメンタムは対SPYで +2.46pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +2.66pt と、市場並み以上です。
+- 6Mモメンタムは対SPYで +10.96pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで -2.52pt と、市場を小幅に下回っています。
+- ニュース内に好材料候補が 5 件あり、追加調査の入口になります。
 
 ## Strengths
 
-- 純利益率が高く、売上から利益を残す力があります。
 - フリーキャッシュフローがプラスで、現金創出力があります。
 
 ## Watch Points
 
-- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
+- 注意材料になり得るニュース表現が 1 件あります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Communication Services セクター全体の需要変化と競争環境を確認する必要があります。
@@ -45,7 +44,7 @@ Medium
 
 ## Signal Strength
 
-Moderate(シグナル充足率: 61.91%)
+Moderate(シグナル充足率: 63.79%)
 
 ## Evidence
 
@@ -60,24 +59,25 @@ Moderate(シグナル充足率: 61.91%)
 
 ## Missing Data
 
+- total_revenue
 - research_and_development
 
 ## Metrics
 
-- scoring_total: 65.0
-- signal_earned_points: 60.05
-- signal_max_points: 97.0
+- scoring_total: 63.0
+- signal_earned_points: 60.6
+- signal_max_points: 95.0
 - weak_signals: []
-- scoring_signal_strength: Strong
-- growth_score: 8.0
+- scoring_signal_strength: Moderate
+- growth_score: 5.0
 - financial_health_score: 13.0
 - valuation_score: 15.0
-- news_score: 15.0
-- momentum: {'1m': 14.952850719610849, '3m': -2.336860432778289, '6m': 5.198221898953275, '1y': 8.310707697606432}
+- news_score: 16.0
+- momentum: {'1m': 0.8416796715476953, '3m': -2.9582710779867303, '6m': 9.00347460254606, '1y': 3.983558864747525}
 - benchmark: SPY
-- excess_momentum: {'1m': 19.69, '3m': 1.88, '6m': 8.09, '1y': -0.69}
-- positive_news: 1
-- watch_news: 0
+- excess_momentum: {'1m': 2.46, '3m': 2.66, '6m': 10.96, '1y': -2.52}
+- positive_news: 5
+- watch_news: 1
 - event_count: 10
 - events_with_reaction: 9
-- sector_average_score: 64.33333333333333
+- sector_average_score: 58.333333333333336

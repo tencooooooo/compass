@@ -5,20 +5,20 @@
 ## Summary
 
 - Company: Adobe Inc.
-- Total Score: 63 / 100
-- Confidence: High
+- Total Score: 57 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-14点
+12点
 
 理由
 
@@ -41,7 +41,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -50,7 +50,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 23,769,000,000.0000
+- total_revenue: N/A
 - eps: 17.9100
 - net_income: 7,130,000,000.0000
 - operating_income: 8,706,000,000.0000
@@ -61,6 +61,10 @@ Evidence
 - eps_yoy_growth_avg: 10.1700
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -95,8 +99,8 @@ Evidence
 
 - PER はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
-- PEG はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 53.33 パーセンタイル / 母数 16 で、中位レンジです。
+- PEG はセクター内 46.43 パーセンタイル / 母数 15 で、中位レンジです。
+- PBR はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -106,31 +110,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.2055
-- forward_pe: 7.9539
-- peg_ratio: 1.5200
-- price_to_book: 7.2656
+- trailing_pe: 11.9994
+- forward_pe: 7.7865
+- peg_ratio: 1.4800
+- price_to_book: 7.1430
 - sector_peer_count: 16
 - trailing_pe_percentile: 7.1400
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 6.6700
 - forward_pe_peer_count: 16
-- peg_ratio_percentile: 50.0000
+- peg_ratio_percentile: 46.4300
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 53.3300
+- price_to_book_percentile: 46.6700
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-4点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -6.97pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -12.74pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -12.28pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -40.71pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.17 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -11.18pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -10.84pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -10.33pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -41.13pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.10 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -139,25 +143,25 @@ Evidence
 
 使用データ
 
-- 1M: -12.0251
-- 3M: -17.9768
-- 6M: -13.0608
-- 1Y: -33.1048
+- 1M: -12.7942
+- 3M: -16.4619
+- 6M: -12.2781
+- 1Y: -34.6242
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -6.97, '3M': -12.74, '6M': -12.28, '1Y': -40.71}
-- latest_volume: 4,568,900.0000
-- average_volume_30d: 3,901,210.0000
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -11.18, '3M': -10.84, '6M': -10.33, '1Y': -41.13}
+- latest_volume: 4,340,700.0000
+- average_volume_30d: 3,941,540.0000
 
 ## News
 
-15点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -0.22% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -1.69% と弱く、注意が必要です。
 
 Evidence
 
@@ -168,11 +172,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
+- positive_count: 7
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 8
 
 ## Note
 

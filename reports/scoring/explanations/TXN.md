@@ -5,20 +5,20 @@
 ## Summary
 
 - Company: Texas Instruments Incorporated
-- Total Score: 63 / 100
-- Confidence: High
+- Total Score: 60 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-19点
+17点
 
 理由
 
@@ -42,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -51,7 +51,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 17,682,000,000.0000
+- total_revenue: N/A
 - eps: 7.7100
 - net_income: 5,001,000,000.0000
 - operating_income: 6,140,000,000.0000
@@ -62,6 +62,10 @@ Evidence
 - eps_yoy_growth_avg: 40.1800
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -107,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 36.6005
-- forward_pe: 23.9939
-- peg_ratio: 49.5900
-- price_to_book: 13.4440
+- trailing_pe: 35.5785
+- forward_pe: 23.3004
+- peg_ratio: 51.2900
+- price_to_book: 13.0686
 - sector_peer_count: 16
 - trailing_pe_percentile: 71.4300
 - trailing_pe_peer_count: 15
@@ -127,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -4.36pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンが +14.96pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +0.77pt で、市場並み以上です。
-- 1Y の対SPY超過リターンが +50.30pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.79 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +0.24pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +12.08pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは -2.81pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンが +49.10pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.76 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -9.4064
-- 3M: 9.7227
-- 6M: -0.0143
-- 1Y: 57.9065
+- 1M: -1.3805
+- 3M: 6.4610
+- 6M: -4.7576
+- 1Y: 55.6105
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -4.36, '3M': 14.96, '6M': 0.77, '1Y': 50.3}
-- latest_volume: 7,013,500.0000
-- average_volume_30d: 8,862,370.0000
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': 0.24, '3M': 12.08, '6M': -2.81, '1Y': 49.1}
+- latest_volume: 6,687,400.0000
+- average_volume_30d: 8,834,870.0000
 
 ## News
 
-11点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
-- イベント後の平均株価反応が -4.22% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。
+- イベント後の平均株価反応が -3.59% と弱く、注意が必要です。
 
 Evidence
 
@@ -170,10 +174,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 5
-- negative_count: 1
-- sentiment_net_ratio: 0.6700
+- negative_count: 2
+- sentiment_net_ratio: 0.4300
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

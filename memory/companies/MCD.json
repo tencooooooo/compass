@@ -7,20 +7,20 @@
     "country": "United States",
     "currency": "USD",
     "exchange": "NYQ",
-    "market_cap": 200894578688,
-    "enterprise_value": 254244569088,
+    "market_cap": 200492285952,
+    "enterprise_value": 253842276352,
     "shares_outstanding": 705784744,
     "beta": 0.399,
-    "trailing_pe": 22.518988,
-    "forward_pe": 20.866951,
-    "peg_ratio": 4.05,
-    "price_to_book": -585.679,
+    "trailing_pe": 22.473892,
+    "forward_pe": 20.82269,
+    "peg_ratio": 4.09,
+    "price_to_book": -584.50616,
     "eps": 12.64,
-    "forward_eps": 13.64071,
-    "dividend_yield": 2.75,
+    "forward_eps": 13.64233,
+    "dividend_yield": 2.72,
     "52_week_high": 341.75,
     "52_week_low": 229.2,
-    "average_volume": 5682808,
+    "average_volume": 5650592,
     "employees": 150000,
     "website": "https://www.mcdonalds.com",
     "business_summary": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois."
@@ -2233,35 +2233,59 @@
         "scoring": "Moderate",
         "discovery": "Moderate"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T02:22:57.645592-05:00",
+      "score": 51,
+      "discovery_score": 44,
+      "discovery_status": "Not Selected",
+      "validation_results": {
+        "Excellent": 0,
+        "Good": 0,
+        "Neutral": 0,
+        "Poor": 0,
+        "Pending": 0
+      },
+      "event_count": 9,
+      "news_count": 9,
+      "confidence": {
+        "scoring": "Medium",
+        "discovery": "Medium"
+      },
+      "signal_strength": {
+        "scoring": "Moderate",
+        "discovery": "Moderate"
+      }
     }
   ],
   "Scores": {
     "ticker": "MCD",
     "company_name": "McDonald's Corporation",
-    "total_score": 55,
+    "total_score": 51,
     "max_score": 100,
     "confidence": {
       "level": "Medium",
-      "completeness_score": 95.0,
+      "completeness_score": 90.0,
       "reasons": [
         "利用可能な主要データ領域は5領域中 5 領域です。",
-        "欠損または計算不可の項目数は 1 件です。",
+        "欠損または計算不可の項目数は 2 件です。",
         "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
         "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
       ]
     },
     "signal_strength": {
       "level": "Moderate",
-      "signal_rate": 55.0,
+      "signal_rate": 51.0,
       "evaluated_max_score": 100,
       "reasons": [
-        "データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。",
+        "データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。",
         "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
       ]
     },
     "scores": {
       "Growth": {
-        "score": 10,
+        "score": 8,
         "max_score": 20,
         "reasons": [
           "revenue_growth(直近4四半期平均) は 4.32% で、プラス成長を維持しています。",
@@ -2269,17 +2293,18 @@
           "純利益 がプラスで確認できるため加点しています。",
           "営業利益 がプラスで確認できるため加点しています。",
           "研究開発費が取得できないため、R&D項目は加点していません。",
-          "売上がプラスで確認できます。"
+          "売上規模データが取得できないため、規模項目は加点していません。"
         ],
         "evidence": [
           "Financials",
           "Knowledge"
         ],
         "missing_data": [
-          "research_and_development"
+          "research_and_development",
+          "total_revenue"
         ],
         "metrics": {
-          "total_revenue": 26885000000.0,
+          "total_revenue": null,
           "eps": 12.64,
           "net_income": 8563000000.0,
           "operating_income": 12394000000.0,
@@ -2332,7 +2357,7 @@
           "PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
           "Forward PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
           "PEG はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
-          "PBR は -585.68 で、指標がマイナスのため加点対象外です。",
+          "PBR は -584.51 で、指標がマイナスのため加点対象外です。",
           "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
         ],
         "evidence": [
@@ -2341,10 +2366,10 @@
         ],
         "missing_data": [],
         "metrics": {
-          "trailing_pe": 22.518988,
-          "forward_pe": 20.866951,
-          "peg_ratio": 4.05,
-          "price_to_book": -585.679,
+          "trailing_pe": 22.473892,
+          "forward_pe": 20.82269,
+          "peg_ratio": 4.09,
+          "price_to_book": -584.50616,
           "sector_peer_count": 10,
           "trailing_pe_percentile": 44.44,
           "trailing_pe_peer_count": 10,
@@ -2360,11 +2385,11 @@
         "score": 10,
         "max_score": 20,
         "reasons": [
-          "1M の対SPY超過リターンは +7.34pt で、市場並み以上です。",
-          "3M の対SPY超過リターンが +17.33pt と、市場を大きく上回っています。",
-          "6M の対SPY超過リターンは +3.94pt で、市場並み以上です。",
-          "1Y の対SPY超過リターンは -12.64pt と、市場を大きく下回っています。",
-          "直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。"
+          "1M の対SPY超過リターンは +4.50pt で、市場並み以上です。",
+          "3M の対SPY超過リターンが +17.44pt と、市場を大きく上回っています。",
+          "6M の対SPY超過リターンは +5.66pt で、市場並み以上です。",
+          "1Y の対SPY超過リターンは -11.98pt と、市場を大きく下回っています。",
+          "直近出来高が30日平均の 0.78 倍で、市場関心はやや弱めです。"
         ],
         "evidence": [
           "Prices",
@@ -2372,34 +2397,34 @@
         ],
         "missing_data": [],
         "metrics": {
-          "1M": 2.286382182875043,
-          "3M": 12.099376337906072,
-          "6M": 3.1533086344193184,
-          "1Y": -5.025681630867549,
+          "1M": 2.8819278003293447,
+          "3M": 11.822416257126521,
+          "6M": 3.7101847917229778,
+          "1Y": -5.470863639544074,
           "benchmark": "SPY",
           "benchmark_returns": {
-            "1M": -5.05,
-            "3M": -5.23,
-            "6M": -0.78,
-            "1Y": 7.61
+            "1M": -1.62,
+            "3M": -5.62,
+            "6M": -1.95,
+            "1Y": 6.51
           },
           "excess_returns": {
-            "1M": 7.34,
-            "3M": 17.33,
-            "6M": 3.94,
-            "1Y": -12.64
+            "1M": 4.5,
+            "3M": 17.44,
+            "6M": 5.66,
+            "1Y": -11.98
           },
-          "latest_volume": 3653200.0,
-          "average_volume_30d": 5203560.0
+          "latest_volume": 4059800.0,
+          "average_volume_30d": 5200270.0
         }
       },
       "News": {
-        "score": 17,
+        "score": 15,
         "max_score": 20,
         "reasons": [
-          "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-          "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-          "イベント後の平均株価反応が 1.15% とプラスです。"
+          "ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。",
+          "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+          "イベント後の平均株価反応が -0.20% と中立圏です。"
         ],
         "evidence": [
           "News",
@@ -2408,12 +2433,12 @@
         ],
         "missing_data": [],
         "metrics": {
-          "news_count": 10,
-          "positive_count": 2,
+          "news_count": 9,
+          "positive_count": 1,
           "negative_count": 0,
           "sentiment_net_ratio": 1.0,
-          "event_count": 10,
-          "events_with_price_reaction": 9
+          "event_count": 9,
+          "events_with_price_reaction": 8
         }
       }
     },
@@ -2431,20 +2456,20 @@
     "company": "McDonald's Corporation",
     "sector": "Consumer Cyclical",
     "industry": "Restaurants",
-    "discovery_score": 52,
+    "discovery_score": 44,
     "max_score": 100,
     "status": "Not Selected",
     "discovery_reasons": [
-      "Scoring EngineのGrowthが 10/20 で、成長性の基礎条件が確認できます。",
+      "Scoring EngineのGrowthが 8/20 で、成長性の基礎条件が確認できます。",
       "Financial Healthが 7/20 で、継続調査に必要な財務基盤を評価しています。",
-      "Newsスコアが 17/20 で、材料の量と市場関心を候補評価に反映しています。",
-      "売上が取得でき、事業規模の確認ができます。",
+      "Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。",
       "EPSがプラスで、利益を伴う成長候補として確認できます。",
       "FCFがプラスで、成長投資を支える現金創出力があります。",
-      "1Mモメンタムは対SPYで +7.34pt と、市場並み以上です。",
-      "3Mモメンタムは対SPYで +17.33pt と、市場を大きく上回っています。",
-      "6Mモメンタムは対SPYで +3.94pt と、市場並み以上です。",
-      "1Yモメンタムは対SPYで -12.64pt と弱く、候補評価では注意点です。"
+      "1Mモメンタムは対SPYで +4.50pt と、市場並み以上です。",
+      "3Mモメンタムは対SPYで +17.44pt と、市場を大きく上回っています。",
+      "6Mモメンタムは対SPYで +5.66pt と、市場並み以上です。",
+      "1Yモメンタムは対SPYで -11.98pt と弱く、候補評価では注意点です。",
+      "ニュース内に好材料候補が 1 件あり、追加調査の入口になります。"
     ],
     "strengths": [
       "時価総額が大きく、事業基盤や市場での存在感が確認できます。",
@@ -2452,6 +2477,7 @@
       "純利益率が高く、売上から利益を残す力があります。"
     ],
     "watch_points": [
+      "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
       "Consumer CyclicalのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。",
       "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
       "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
@@ -2461,7 +2487,7 @@
     ],
     "confidence": "Medium",
     "signal_strength": "Moderate",
-    "signal_rate": 54.07,
+    "signal_rate": 46.42,
     "evidence": [
       "Company",
       "Events",
@@ -2473,42 +2499,151 @@
       "Scoring"
     ],
     "missing_data": [
+      "total_revenue",
       "research_and_development"
     ],
     "metrics": {
-      "scoring_total": 55.0,
-      "signal_earned_points": 52.45,
-      "signal_max_points": 97.0,
+      "scoring_total": 51.0,
+      "signal_earned_points": 44.1,
+      "signal_max_points": 95.0,
       "weak_signals": [],
       "scoring_signal_strength": "Moderate",
-      "growth_score": 10.0,
+      "growth_score": 8.0,
       "financial_health_score": 7.0,
       "valuation_score": 11.0,
-      "news_score": 17.0,
+      "news_score": 15.0,
       "momentum": {
-        "1m": 2.286382182875043,
-        "3m": 12.099376337906072,
-        "6m": 3.1533086344193184,
-        "1y": -5.025681630867549
+        "1m": 2.8819278003293447,
+        "3m": 11.822416257126521,
+        "6m": 3.7101847917229778,
+        "1y": -5.470863639544074
       },
       "benchmark": "SPY",
       "excess_momentum": {
-        "1m": 7.34,
-        "3m": 17.33,
-        "6m": 3.94,
-        "1y": -12.64
+        "1m": 4.5,
+        "3m": 17.44,
+        "6m": 5.66,
+        "1y": -11.98
       },
-      "positive_news": 2,
+      "positive_news": 1,
       "watch_news": 0,
-      "event_count": 10,
-      "events_with_reaction": 9,
-      "sector_average_score": 56.5
+      "event_count": 9,
+      "events_with_reaction": 8,
+      "sector_average_score": 55.666666666666664
     }
   },
   "Validation": [],
   "Events": {
-    "count": 10,
+    "count": 9,
     "latest": [
+      {
+        "event_id": "MCD_9acc8273b1722acb",
+        "ticker": "MCD",
+        "published_at": "2026-12-08T00:50:19+00:00",
+        "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+        "url": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "MCD_2ad485cfc5220f2d",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T16:15:00+00:00",
+        "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_bb00e596e40d994b",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T14:07:00+00:00",
+        "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_30cc6899e639f978",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T13:40:30+00:00",
+        "title": "Accenture US boss sacked over relationship with employee",
+        "url": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_d0d280027472f8ef",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T08:58:32+00:00",
+        "title": "EPPA elects Antonio D’Amato as new president",
+        "url": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_feee7b7675aa0b01",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T18:07:00+00:00",
+        "title": "Taco Bell brings international fan favorite to U.S. menus for the first time",
+        "url": "https://www.thestreet.com/restaurants/taco-bell-brings-international-fan-favorite-to-u-s-menus-for-the-first-time",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_e4532f1c3b1cd819",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T12:47:23+00:00",
+        "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller",
+        "url": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_20f13fbc6aee261a",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T11:25:02+00:00",
+        "title": "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+        "url": "https://www.fool.com/investing/2026/12/06/all-it-takes-is-usd5-000-invested-in-each-of-these-3-dividend-stocks-to-generate-usd725-in-passive-income-in-2027/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_ea9976283cda9264",
+        "ticker": "MCD",
+        "published_at": "2026-12-05T21:48:08+00:00",
+        "title": "Drive-in chain closes 35 more restaurants without warning",
+        "url": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
       {
         "event_id": "MCD_1867cbac1cded257",
         "ticker": "MCD",
@@ -2520,118 +2655,118 @@
         "previous_close": null,
         "price_change_percent": null,
         "volume": null
-      },
-      {
-        "event_id": "MCD_7e2d14eeb12c98ed",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T19:54:40+00:00",
-        "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here’s Why Dividend Stocks Still Deserve a Look",
-        "url": "https://247wallst.com/personal-finance/2026/12/04/with-the-10-year-treasury-above-5-1-2-million-offers-about-60840-a-year-heres-why-dividend-stocks-still-deserve-a-look/",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_81a814d3247a2a54",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T19:15:39+00:00",
-        "title": "7 Best Stocks to Gift Your Grandchildren",
-        "url": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_f2399be4f3a6dfbd",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T15:30:22+00:00",
-        "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-mcdonalds-mcd-1-1-153022995.html",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_4c509cf472ec7537",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T14:09:08+00:00",
-        "title": "The fast food value war is over. The quality war is just beginning.",
-        "url": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_f050f669dc29bef5",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T14:03:31+00:00",
-        "title": "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different",
-        "url": "https://247wallst.com/investing/2026/12/04/forget-chasing-8-yields-these-5-dividend-stocks-offer-something-different/",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_d949c0b1c1c6432c",
-        "ticker": "MCD",
-        "published_at": "2026-12-04T13:03:26+00:00",
-        "title": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
-        "url": "https://247wallst.com/investing/2026/12/04/these-5-dividend-kings-have-raised-their-payouts-for-a-combined-302-years/",
-        "source": "STORY",
-        "close_price": 284.6400146484375,
-        "previous_close": 281.0,
-        "price_change_percent": 1.2953788784475089,
-        "volume": 3653200.0
-      },
-      {
-        "event_id": "MCD_1a35e3f79f037673",
-        "ticker": "MCD",
-        "published_at": "2026-12-03T20:20:30+00:00",
-        "title": "How Many Shares of Starbucks, McDonald’s or Darden Pay $1,000 a Month in Dividends?",
-        "url": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
-        "source": "STORY",
-        "close_price": 281.0,
-        "previous_close": 278.6000061035156,
-        "price_change_percent": 0.8614478980279139,
-        "volume": 4972200.0
-      },
-      {
-        "event_id": "MCD_4537e764bd8bc4b3",
-        "ticker": "MCD",
-        "published_at": "2026-12-03T20:05:02+00:00",
-        "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
-        "url": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/",
-        "source": "STORY",
-        "close_price": 281.0,
-        "previous_close": 278.6000061035156,
-        "price_change_percent": 0.8614478980279139,
-        "volume": 4972200.0
-      },
-      {
-        "event_id": "MCD_db6be29f4508463c",
-        "ticker": "MCD",
-        "published_at": "2026-12-03T19:10:36+00:00",
-        "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-        "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03",
-        "source": "STORY",
-        "close_price": 281.0,
-        "previous_close": 278.6000061035156,
-        "price_change_percent": 0.8614478980279139,
-        "volume": 4972200.0
       }
     ],
-    "history_count": 383,
+    "history_count": 392,
     "history": [
+      {
+        "event_id": "MCD_9acc8273b1722acb",
+        "ticker": "MCD",
+        "published_at": "2026-12-08T00:50:19+00:00",
+        "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+        "url": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "MCD_2ad485cfc5220f2d",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T16:15:00+00:00",
+        "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_bb00e596e40d994b",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T14:07:00+00:00",
+        "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_30cc6899e639f978",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T13:40:30+00:00",
+        "title": "Accenture US boss sacked over relationship with employee",
+        "url": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_d0d280027472f8ef",
+        "ticker": "MCD",
+        "published_at": "2026-12-07T08:58:32+00:00",
+        "title": "EPPA elects Antonio D’Amato as new president",
+        "url": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_feee7b7675aa0b01",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T18:07:00+00:00",
+        "title": "Taco Bell brings international fan favorite to U.S. menus for the first time",
+        "url": "https://www.thestreet.com/restaurants/taco-bell-brings-international-fan-favorite-to-u-s-menus-for-the-first-time",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_e4532f1c3b1cd819",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T12:47:23+00:00",
+        "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller",
+        "url": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_20f13fbc6aee261a",
+        "ticker": "MCD",
+        "published_at": "2026-12-06T11:25:02+00:00",
+        "title": "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+        "url": "https://www.fool.com/investing/2026/12/06/all-it-takes-is-usd5-000-invested-in-each-of-these-3-dividend-stocks-to-generate-usd725-in-passive-income-in-2027/",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
+      {
+        "event_id": "MCD_ea9976283cda9264",
+        "ticker": "MCD",
+        "published_at": "2026-12-05T21:48:08+00:00",
+        "title": "Drive-in chain closes 35 more restaurants without warning",
+        "url": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
+        "source": "STORY",
+        "close_price": 284.07000732421875,
+        "previous_close": 284.6400146484375,
+        "price_change_percent": -0.200255513941978,
+        "volume": 4059800.0
+      },
       {
         "event_id": "MCD_1867cbac1cded257",
         "ticker": "MCD",
@@ -7231,8 +7366,107 @@
     ]
   },
   "News": {
-    "count": 10,
+    "count": 9,
     "latest": [
+      {
+        "ticker": "MCD",
+        "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+        "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer’s $540 million addition was more than 3x all the selling combined.",
+        "published_at": "2026-12-08T00:50:19+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
+        "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
+        "published_at": "2026-12-07T16:15:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
+        "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
+        "published_at": "2026-12-07T14:07:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Accenture US boss sacked over relationship with employee",
+        "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+        "published_at": "2026-12-07T13:40:30+00:00",
+        "publisher": "The Telegraph",
+        "url": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "EPPA elects Antonio D’Amato as new president",
+        "summary": "Amato will support EPPA’s work on contribution of paper-based packaging to Europe’s circular economy.",
+        "published_at": "2026-12-07T08:58:32+00:00",
+        "publisher": "Packaging Gateway",
+        "url": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Taco Bell brings international fan favorite to U.S. menus for the first time",
+        "summary": "After receiving more than 700,000 votes from American fans, Taco Bell is bringing two new menu items to restaurants nationwide.",
+        "published_at": "2026-12-06T18:07:00+00:00",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/restaurants/taco-bell-brings-international-fan-favorite-to-u-s-menus-for-the-first-time",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller",
+        "summary": "Starbucks just extended its dividend streak, but a negative equity balance, heavy debt, and a competing buyback plan put the next raise in question. One earnings target could decide whether income investors get a real payout or a token gesture.",
+        "published_at": "2026-12-06T12:47:23+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+        "summary": "It’s not necessarily a life-changing amount of dividend income, but you’ve got to start somewhere, and every little bit helps.",
+        "published_at": "2026-12-06T11:25:02+00:00",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/all-it-takes-is-usd5-000-invested-in-each-of-these-3-dividend-stocks-to-generate-usd725-in-passive-income-in-2027/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Drive-in chain closes 35 more restaurants without warning",
+        "summary": "Sonic’s newest closures came with no announcement, and what made it famous may now be working against it.",
+        "published_at": "2026-12-05T21:48:08+00:00",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
       {
         "ticker": "MCD",
         "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
@@ -7243,109 +7477,109 @@
         "language": null,
         "source": "STORY",
         "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here’s Why Dividend Stocks Still Deserve a Look",
-        "summary": "A fixed Treasury coupon looks unbeatable until inflation starts chewing on it for a decade. Six household-name stocks pay far less today, yet one math problem on a retiree's timeline could flip the whole comparison.",
-        "published_at": "2026-12-04T19:54:40+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/personal-finance/2026/12/04/with-the-10-year-treasury-above-5-1-2-million-offers-about-60840-a-year-heres-why-dividend-stocks-still-deserve-a-look/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "7 Best Stocks to Gift Your Grandchildren",
-        "summary": "The best stocks to give your grandchildren have certain qualities in common. Here, we let you know what those are.",
-        "published_at": "2026-12-04T19:15:39+00:00",
-        "publisher": "Kiplinger",
-        "url": "https://www.kiplinger.com/investing/stocks/stocks-to-give-your-grandchildren",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?",
-        "summary": "McDonald's (MCD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-        "published_at": "2026-12-04T15:30:22+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/why-mcdonalds-mcd-1-1-153022995.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "The fast food value war is over. The quality war is just beginning.",
-        "summary": "Recent value plays drove small and ephemeral traffic gains for restaurants. Now brands are emphasizing food quality over menu prices, BTIG found.",
-        "published_at": "2026-12-04T14:09:08+00:00",
-        "publisher": "Restaurant Dive",
-        "url": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "Forget Chasing 8% Yields. These 5 Dividend Stocks Offer Something Different",
-        "summary": "A screener's biggest yield often hides the next dividend cut. Three blue chips with decades of raises and two monthly payers show what income looks like when the payout survives every downturn, and each one carries a catch worth knowing.",
-        "published_at": "2026-12-04T14:03:31+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/04/forget-chasing-8-yields-these-5-dividend-stocks-offer-something-different/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
-        "summary": "Fifty years of dividend raises sounds bulletproof, but one of these five Dividend Kings barely covers its payout with free cash flow while another trades at a valuation Barron's calls historic. We checked the cash behind each streak.",
-        "published_at": "2026-12-04T13:03:26+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/04/these-5-dividend-kings-have-raised-their-payouts-for-a-combined-302-years/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "How Many Shares of Starbucks, McDonald’s or Darden Pay $1,000 a Month in Dividends?",
-        "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes about $435,100 of McDonald’s stock, about $451,300 of Darden Restaurants, or about $520,800 of Starbucks. McDonald’s takes the fewest dollars, and its free cash flow has covered a rising dividend every year for a decade.",
-        "published_at": "2026-12-03T20:20:30+00:00",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
-        "summary": "McDonald's just joined the Dividend Kings. Here is what its payout looks like in the one currency its customers understand.",
-        "published_at": "2026-12-03T20:05:02+00:00",
-        "publisher": "Motley Fool",
-        "url": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "MCD",
-        "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
-        "summary": "If you own Starbucks, the number to watch is how much operating profit it keeps from each dollar of sales. Over the twelve months to September 2026, that came to about 11 cents, down from about 14 cents two years earlier. It matters now because the stock closed on Wednesday, December 2, at its highest level of the past year. You are paying a top-of-the-range price for a business whose profit on each sale has only partly come back.",
-        "published_at": "2026-12-03T19:10:36+00:00",
-        "publisher": "Trefis",
-        "url": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
       }
     ],
-    "history_count": 376,
+    "history_count": 385,
     "history": [
+      {
+        "ticker": "MCD",
+        "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
+        "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 9 bought SLB and 7 sold, and one buyer’s $540 million addition was more than 3x all the selling combined.",
+        "published_at": "2026-12-08T00:50:19+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Can BROS' 74% Loyalty Penetration Translate Into Higher Sales?",
+        "summary": "Dutch Bros is sharpening its loyalty strategy through targeted incentives and beverage-based personalization to boost sales.",
+        "published_at": "2026-12-07T16:15:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bros-74-loyalty-penetration-translate-161500043.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Can McDonald's ArchIQ Smart Ordering Improve Restaurant Efficiency?",
+        "summary": "MCD is expanding ArchIQ smart ordering tests across the United States and Australia to improve restaurant efficiency, order execution and the customer experience.",
+        "published_at": "2026-12-07T14:07:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-archiq-smart-ordering-improve-140700562.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Accenture US boss sacked over relationship with employee",
+        "summary": "Accenture has sacked its US chief executive after discovering he had a relationship with an employee.",
+        "published_at": "2026-12-07T13:40:30+00:00",
+        "publisher": "The Telegraph",
+        "url": "https://uk.finance.yahoo.com/news/accenture-us-boss-sacked-over-134030664.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "EPPA elects Antonio D’Amato as new president",
+        "summary": "Amato will support EPPA’s work on contribution of paper-based packaging to Europe’s circular economy.",
+        "published_at": "2026-12-07T08:58:32+00:00",
+        "publisher": "Packaging Gateway",
+        "url": "https://www.packaging-gateway.com/news/eppa-president-antonio-amato/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Taco Bell brings international fan favorite to U.S. menus for the first time",
+        "summary": "After receiving more than 700,000 votes from American fans, Taco Bell is bringing two new menu items to restaurants nationwide.",
+        "published_at": "2026-12-06T18:07:00+00:00",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/restaurants/taco-bell-brings-international-fan-favorite-to-u-s-menus-for-the-first-time",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Starbucks Has Raised Its Dividend for 16 Straight Years, but the Raises Keep Getting Smaller",
+        "summary": "Starbucks just extended its dividend streak, but a negative equity balance, heavy debt, and a competing buyback plan put the next raise in question. One earnings target could decide whether income investors get a real payout or a token gesture.",
+        "published_at": "2026-12-06T12:47:23+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/06/starbucks-has-raised-its-dividend-for-16-straight-years-but-the-raises-keep-getting-smaller/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "All It Takes Is $5,000 Invested in Each of These 3 Dividend Stocks to Generate $725 in Passive Income in 2027",
+        "summary": "It’s not necessarily a life-changing amount of dividend income, but you’ve got to start somewhere, and every little bit helps.",
+        "published_at": "2026-12-06T11:25:02+00:00",
+        "publisher": "Motley Fool",
+        "url": "https://www.fool.com/investing/2026/12/06/all-it-takes-is-usd5-000-invested-in-each-of-these-3-dividend-stocks-to-generate-usd725-in-passive-income-in-2027/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "MCD",
+        "title": "Drive-in chain closes 35 more restaurants without warning",
+        "summary": "Sonic’s newest closures came with no announcement, and what made it famous may now be working against it.",
+        "published_at": "2026-12-05T21:48:08+00:00",
+        "publisher": "TheStreet",
+        "url": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
       {
         "ticker": "MCD",
         "title": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
@@ -11492,5 +11726,5 @@
     "scoring": "Moderate",
     "discovery": "Moderate"
   },
-  "Timestamp": "2026-12-04T22:15:30.137589-05:00"
+  "Timestamp": "2026-12-08T02:22:57.645592-05:00"
 }

@@ -5,20 +5,20 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 59 / 100
-- Confidence: High
+- Total Score: 57 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-19点
+17点
 
 理由
 
@@ -43,7 +43,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上がプラスで確認できます。
+- 売上規模データが取得できないため、規模項目は加点していません。
 
 Evidence
 
@@ -52,7 +52,7 @@ Evidence
 
 使用データ
 
-- total_revenue: 67,357,000,000.0000
+- total_revenue: N/A
 - eps: 6.3800
 - net_income: 17,087,000,000.0000
 - operating_income: 22,444,000,000.0000
@@ -63,6 +63,10 @@ Evidence
 - eps_yoy_growth_avg: 41.9800
 - revenue_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
+
+欠損・計算不可
+
+- total_revenue
 
 ## Financial Health
 
@@ -108,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 15.2853
-- forward_pe: 8.8183
+- trailing_pe: 14.8589
+- forward_pe: 8.5724
 - peg_ratio: 2.6800
-- price_to_book: 4.7701
+- price_to_book: 4.6371
 - sector_peer_count: 16
 - trailing_pe_percentile: 28.5700
 - trailing_pe_peer_count: 15
@@ -124,15 +128,15 @@ Evidence
 
 ## Momentum
 
-4点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -16.13pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -33.12pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -53.25pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -60.04pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.48 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは -16.06pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -35.84pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -52.97pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -61.68pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.00 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -21.1832
-- 3M: -38.3545
-- 6M: -54.0335
-- 1Y: -52.4263
+- 1M: -17.6797
+- 3M: -41.4530
+- 6M: -54.9232
+- 1Y: -55.1773
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.05, '3M': -5.23, '6M': -0.78, '1Y': 7.61}
-- excess_returns: {'1M': -16.13, '3M': -33.12, '6M': -53.25, '1Y': -60.04}
-- latest_volume: 56,511,500.0000
-- average_volume_30d: 38,264,666.6667
+- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
+- excess_returns: {'1M': -16.06, '3M': -35.84, '6M': -52.97, '1Y': -61.68}
+- latest_volume: 38,879,100.0000
+- average_volume_30d: 38,929,606.6667
 
 ## News
 
-7点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 4 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベント後の平均株価反応が -9.44% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- イベント後の平均株価反応が -2.79% と弱く、注意が必要です。
 
 Evidence
 
@@ -170,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 4
-- sentiment_net_ratio: -0.3300
+- positive_count: 1
+- negative_count: 1
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 2
+- events_with_price_reaction: 5
 
 ## Note
 
