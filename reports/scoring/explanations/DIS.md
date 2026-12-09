@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.6128
-- forward_pe: 15.5262
+- trailing_pe: 23.6359
+- forward_pe: 15.5414
 - peg_ratio: 0.6000
-- price_to_book: 2.0668
+- price_to_book: 2.0688
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +15.03pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +32.15pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +37.44pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +21.36pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.97 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +15.47pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +32.48pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +36.22pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +21.42pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 1.17 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,15 +145,15 @@ Evidence
 
 使用データ
 
-- 1M: 13.4107
-- 3M: 26.5372
-- 6M: 35.4897
-- 1Y: 27.8705
+- 1M: 13.9786
+- 3M: 27.7309
+- 6M: 34.9941
+- 1Y: 28.2022
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
-- excess_returns: {'1M': 15.03, '3M': 32.15, '6M': 37.44, '1Y': 21.36}
-- latest_volume: 10,491,600.0000
-- average_volume_30d: 10,868,133.3333
+- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
+- excess_returns: {'1M': 15.47, '3M': 32.48, '6M': 36.22, '1Y': 21.42}
+- latest_volume: 12,898,800.0000
+- average_volume_30d: 11,056,776.6667
 
 ## News
 
@@ -161,9 +161,9 @@ Evidence
 
 理由
 
-- ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
-- イベント後の平均株価反応が 2.24% とプラスです。
+- ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 0.10% と中立圏です。
 
 Evidence
 
@@ -173,12 +173,12 @@ Evidence
 
 使用データ
 
-- news_count: 10
-- positive_count: 4
-- negative_count: 1
-- sentiment_net_ratio: 0.6000
-- event_count: 10
-- events_with_price_reaction: 8
+- news_count: 9
+- positive_count: 3
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
+- event_count: 9
+- events_with_price_reaction: 6
 
 ## Note
 

@@ -99,7 +99,7 @@ Evidence
 
 理由
 
-- PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。
+- PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
 - Forward PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
 - PEG はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PBR はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。
@@ -112,12 +112,12 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.2845
-- forward_pe: 11.7487
+- trailing_pe: 15.9441
+- forward_pe: 11.5031
 - peg_ratio: 0.5200
-- price_to_book: 3.1875
+- price_to_book: 3.1209
 - sector_peer_count: 10
-- trailing_pe_percentile: 55.5600
+- trailing_pe_percentile: 44.4400
 - trailing_pe_peer_count: 10
 - forward_pe_percentile: 44.4400
 - forward_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +7.51pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -0.78pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -2.19pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -23.44pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.81 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +4.26pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -1.36pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -5.46pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -26.07pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.88 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,15 +145,15 @@ Evidence
 
 使用データ
 
-- 1M: 5.8966
-- 3M: -6.4014
-- 6M: -4.1412
-- 1Y: -16.9291
+- 1M: 2.7742
+- 3M: -6.1100
+- 6M: -6.6837
+- 1Y: -19.2942
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.62, '3M': -5.62, '6M': -1.95, '1Y': 6.51}
-- excess_returns: {'1M': 7.51, '3M': -0.78, '6M': -2.19, '1Y': -23.44}
-- latest_volume: 4,555,600.0000
-- average_volume_30d: 5,626,766.6667
+- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
+- excess_returns: {'1M': 4.26, '3M': -1.36, '6M': -5.46, '1Y': -26.07}
+- latest_volume: 4,855,600.0000
+- average_volume_30d: 5,533,343.3333
 
 ## News
 
@@ -162,8 +162,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベント後の平均株価反応が 0.42% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。
+- イベント後の平均株価反応が -2.09% と弱く、注意が必要です。
 
 Evidence
 
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
+- positive_count: 5
 - negative_count: 2
-- sentiment_net_ratio: -0.3300
+- sentiment_net_ratio: 0.4300
 - event_count: 10
-- events_with_price_reaction: 7
+- events_with_price_reaction: 8
 
 ## Note
 

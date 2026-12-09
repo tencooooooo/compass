@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -3.35%
+- 市場全体の1Mモメンタム平均: -2.93%
 - ニュース件数: 239
 - Event数: 239
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-08T07:12:24+00:00 / NVDA / AFP: Asian stocks mostly rise after two-day drop but AI worries linger
-- 2026-12-08T06:57:52+00:00 / META / Stocktwits: Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check
-- 2026-12-08T06:57:52+00:00 / AMZN / Stocktwits: Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check
-- 2026-12-08T06:55:02+00:00 / TSLA / Motley Fool: Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter
-- 2026-12-08T06:51:29+00:00 / TSLA / TIKR: Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention
+- 2026-12-09T05:58:55+00:00 / NVDA / Stocktwits: Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR
+- 2026-12-09T05:58:55+00:00 / META / Stocktwits: Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR
+- 2026-12-09T05:58:20+00:00 / NVDA / Benzinga Prediction Markets: Stock Market: Will S&P 500 Open Up or Down Today?
+- 2026-12-09T05:58:20+00:00 / AVGO / Benzinga Prediction Markets: Stock Market: Will S&P 500 Open Up or Down Today?
+- 2026-12-09T05:53:04+00:00 / NVDA / Stocktwits: GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout
 
 ### 注目イベント
 
-- 2026-12-07T19:10:42+00:00 / TSLA: Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified 投資判断表現 company hits reality (株価反応: -10.36%, 出来高: 73.43M)
-- 2026-12-07T18:37:45+00:00 / TSLA: 23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead (株価反応: -10.36%, 出来高: 73.43M)
-- 2026-12-07T18:12:01+00:00 / TSLA: Is the SpaceX, Tesla merger dead forever? (株価反応: -10.36%, 出来高: 73.43M)
-- 2026-12-07T15:40:46+00:00 / TSLA: Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks (株価反応: -10.36%, 出来高: 73.43M)
-- 2026-12-07T13:34:47+00:00 / TSLA: Tesla drops 10% as SpaceX merger talks collapse: Winners and losers (株価反応: -10.36%, 出来高: 73.43M)
+- 2026-12-08T20:39:00+00:00 / CMCSA: Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street (株価反応: 8.55%, 出来高: 54.08M)
+- 2026-12-08T18:17:32+00:00 / CMCSA: Comcast Pays a Higher Dividend Yield, but T-Mobile Just Raised Its Payout 15% (株価反応: 8.55%, 出来高: 54.08M)
+- 2026-12-08T17:30:12+00:00 / CMCSA: Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision (株価反応: 8.55%, 出来高: 54.08M)
+- 2026-12-04T16:55:46+00:00 / TXN: 4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends (株価反応: -4.22%, 出来高: 7.01M)
+- 2026-12-04T16:00:05+00:00 / TXN: Texas Instruments (TXN) is a Great Momentum Stock: Should You 投資判断表現? (株価反応: -4.22%, 出来高: 7.01M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 58.33 | 17.00 | 11.87 | 3.26% | 60 |
-| Consumer Cyclical | 6 | 55.67 | 84.68 | 9.05 | -0.08% | 59 |
-| Technology | 12 | 60.08 | 32.00 | 9.97 | -8.28% | 120 |
+| Communication Services | 6 | 60.00 | 16.98 | 11.92 | 5.13% | 59 |
+| Consumer Cyclical | 6 | 54.17 | 84.08 | 9.02 | -0.02% | 60 |
+| Technology | 12 | 63.08 | 32.12 | 10.05 | -8.41% | 120 |
 
 ## 市場トレンド
 

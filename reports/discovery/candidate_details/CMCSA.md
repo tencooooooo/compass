@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-61 / 100
+67 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 5/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 16/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +2.46pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +2.66pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +10.96pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで -2.52pt と、市場を小幅に下回っています。
-- ニュース内に好材料候補が 5 件あり、追加調査の入口になります。
+- 1Mモメンタムは対SPYで +13.46pt と、市場を大きく上回っています。
+- 3Mモメンタムは対SPYで +17.54pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +19.10pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +5.64pt と、市場並み以上です。
+- ニュース内に好材料候補が 3 件あり、追加調査の入口になります。
 
 ## Strengths
 
@@ -44,7 +44,7 @@ Medium
 
 ## Signal Strength
 
-Moderate(シグナル充足率: 63.79%)
+Strong(シグナル充足率: 70.05%)
 
 ## Evidence
 
@@ -64,20 +64,20 @@ Moderate(シグナル充足率: 63.79%)
 
 ## Metrics
 
-- scoring_total: 63.0
-- signal_earned_points: 60.6
+- scoring_total: 67.0
+- signal_earned_points: 66.55
 - signal_max_points: 95.0
 - weak_signals: []
-- scoring_signal_strength: Moderate
+- scoring_signal_strength: Strong
 - growth_score: 5.0
 - financial_health_score: 13.0
 - valuation_score: 15.0
-- news_score: 16.0
-- momentum: {'1m': 0.8416796715476953, '3m': -2.9582710779867303, '6m': 9.00347460254606, '1y': 3.983558864747525}
+- news_score: 15.0
+- momentum: {'1m': 11.972120333603792, '3m': 12.7877452005969, '6m': 17.871665697458084, '1y': 12.41466230312151}
 - benchmark: SPY
-- excess_momentum: {'1m': 2.46, '3m': 2.66, '6m': 10.96, '1y': -2.52}
-- positive_news: 5
+- excess_momentum: {'1m': 13.46, '3m': 17.54, '6m': 19.1, '1y': 5.64}
+- positive_news: 3
 - watch_news: 1
 - event_count: 10
-- events_with_reaction: 9
-- sector_average_score: 58.333333333333336
+- events_with_reaction: 3
+- sector_average_score: 60.0
