@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -2.93%
+- 市場全体の1Mモメンタム平均: -6.23%
 - ニュース件数: 239
 - Event数: 239
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-09T05:58:55+00:00 / NVDA / Stocktwits: Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR
-- 2026-12-09T05:58:55+00:00 / META / Stocktwits: Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR
-- 2026-12-09T05:58:20+00:00 / NVDA / Benzinga Prediction Markets: Stock Market: Will S&P 500 Open Up or Down Today?
-- 2026-12-09T05:58:20+00:00 / AVGO / Benzinga Prediction Markets: Stock Market: Will S&P 500 Open Up or Down Today?
-- 2026-12-09T05:53:04+00:00 / NVDA / Stocktwits: GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout
+- 2026-12-10T09:29:56+00:00 / AMZN / Retail Insight Network: Amazon widens same-day grocery delivery to 3,000-plus US cities and towns
+- 2026-12-10T09:15:02+00:00 / NVDA / Motley Fool: 投資判断表現 the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case
+- 2026-12-10T08:53:01+00:00 / TSLA / Motley Fool: Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?
+- 2026-12-10T08:50:28+00:00 / NVDA / Investing.com: London’s FTSE 100 treads water near record highs ahead domestic data deluge
+- 2026-12-10T08:35:02+00:00 / AMZN / Motley Fool: Is 投資判断表現 Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?
 
 ### 注目イベント
 
-- 2026-12-08T20:39:00+00:00 / CMCSA: Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street (株価反応: 8.55%, 出来高: 54.08M)
-- 2026-12-08T18:17:32+00:00 / CMCSA: Comcast Pays a Higher Dividend Yield, but T-Mobile Just Raised Its Payout 15% (株価反応: 8.55%, 出来高: 54.08M)
-- 2026-12-08T17:30:12+00:00 / CMCSA: Stock Market Midday, Dec. 8: Tesla Extends 10% Rout as Nasdaq Struggles Ahead of Fed Decision (株価反応: 8.55%, 出来高: 54.08M)
-- 2026-12-04T16:55:46+00:00 / TXN: 4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends (株価反応: -4.22%, 出来高: 7.01M)
-- 2026-12-04T16:00:05+00:00 / TXN: Texas Instruments (TXN) is a Great Momentum Stock: Should You 投資判断表現? (株価反応: -4.22%, 出来高: 7.01M)
+- 2026-12-09T20:59:00+00:00 / CRM: Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says (株価反応: -4.70%, 出来高: 7.56M)
+- 2026-12-09T20:26:18+00:00 / CRM: Braze earnings analysis: questions answered and next catalysts (株価反応: -4.70%, 出来高: 7.56M)
+- 2026-12-09T17:03:10+00:00 / CRM: Palantir Stock Has Another 50% Rally Potential (株価反応: -4.70%, 出来高: 7.56M)
+- 2026-12-09T12:50:00+00:00 / CRM: Is Now the Right Time to Invest in Software ETFs Ahead of 2027? (株価反応: -4.70%, 出来高: 7.56M)
+- 2026-12-09T11:43:17+00:00 / CRM: Can Salesforce's Cash Take Its Stock To $280? (株価反応: -4.70%, 出来高: 7.56M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 60.00 | 16.98 | 11.92 | 5.13% | 59 |
-| Consumer Cyclical | 6 | 54.17 | 84.08 | 9.02 | -0.02% | 60 |
-| Technology | 12 | 63.08 | 32.12 | 10.05 | -8.41% | 120 |
+| Communication Services | 6 | 56.67 | 16.99 | 11.95 | 2.24% | 59 |
+| Consumer Cyclical | 6 | 54.50 | 81.97 | 9.07 | -3.27% | 60 |
+| Technology | 12 | 62.75 | 32.24 | 10.03 | -11.95% | 120 |
 
 ## 市場トレンド
 
@@ -49,11 +49,11 @@
 | --- | --- | --- | --- |
 | Communication Services | Positive | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
-| Technology | Weak | High | Good |
+| Technology | Risk-Off | High | Good |
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
+市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
 
 参照Knowledge: market_psychology.md
 

@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 60.083333333333336
-- 1M市場モメンタム平均: -2.930258170784007
+- 市場平均スコア: 59.166666666666664
+- 1M市場モメンタム平均: -6.2319566598614875
 - ニュース件数: 239
 - Event数: 239
 
@@ -15,27 +15,26 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| MSFT | Microsoft Corporation | Technology | 77 | Primary Candidate | Medium | Strong |
-| AMAT | Applied Materials, Inc. | Technology | 74 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 72 | Watch Candidate | Medium | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 78 | Primary Candidate | Medium | Strong |
+| AMD | Advanced Micro Devices, Inc. | Technology | 74 | Watch Candidate | Medium | Strong |
+| AMAT | Applied Materials, Inc. | Technology | 72 | Watch Candidate | Medium | Strong |
 | DIS | The Walt Disney Company | Communication Services | 72 | Watch Candidate | Medium | Strong |
 | AAPL | Apple Inc. | Technology | 68 | Watch Candidate | Medium | Strong |
-| TXN | Texas Instruments Incorporated | Technology | 68 | Watch Candidate | Medium | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 68 | Watch Candidate | Medium | Strong |
-| CRM | Salesforce, Inc. | Technology | 67 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 67 | Watch Candidate | Medium | Strong |
-| CMCSA | Comcast Corporation | Communication Services | 67 | Watch Candidate | Medium | Strong |
-| ADBE | Adobe Inc. | Technology | 63 | Watch Candidate | Medium | Moderate |
+| QCOM | QUALCOMM Incorporated | Technology | 66 | Watch Candidate | Medium | Strong |
+| AVGO | Broadcom Inc. | Technology | 65 | Watch Candidate | Medium | Strong |
+| CRM | Salesforce, Inc. | Technology | 63 | Watch Candidate | Medium | Moderate |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 63 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 62 | Watch Candidate | Medium | Strong |
 
 ## Top Candidate
 
-MSFT
+TXN
 
 理由
 
 - Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
-- Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 17/20 で、材料の量と市場関心を候補評価に反映しています。
+- Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
+- Newsスコアが 16/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 

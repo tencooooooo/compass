@@ -17,7 +17,7 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
@@ -36,10 +36,9 @@ Moderate
 
 理由
 
-- revenue_growth(直近4四半期平均) は 77.29% で、+30%以上の高成長です。
-- eps_growth(直近4四半期平均) は 117.53% で、+30%以上の高成長です。
-- revenue_growth は直近四半期が前四半期より +20.62pt 高く、成長の加速がみられます。
-- eps_growth は直近四半期が前四半期より -86.69pt 低く、成長の減速に注意が必要です。
+- revenue_growth(直近4四半期平均) は 89.20% で、+30%以上の高成長です。
+- eps_growth(直近4四半期平均) は 129.15% で、+30%以上の高成長です。
+- eps_growth は直近四半期が前四半期より -20.09pt 低く、成長の減速に注意が必要です。
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
@@ -53,16 +52,16 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 9.2400
+- eps: 9.5200
 - net_income: 120,067,000,000.0000
 - operating_income: 130,387,000,000.0000
 - research_and_development: 18,497,000,000.0000
-- revenue_yoy_growth: 105.8500
-- eps_yoy_growth: 127.7800
-- revenue_yoy_growth_avg: 77.2900
-- eps_yoy_growth_avg: 117.5300
-- revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2025-Q4', '2025-Q3']
-- eps_growth_quarters: ['2026-Q3', '2026-Q2', '2025-Q4', '2025-Q3']
+- revenue_yoy_growth: 103.2100
+- eps_yoy_growth: 107.6900
+- revenue_yoy_growth_avg: 89.2000
+- eps_yoy_growth_avg: 129.1500
+- revenue_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
+- eps_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
 
 欠損・計算不可
 
@@ -70,14 +69,14 @@ Evidence
 
 ## Financial Health
 
-20点
+14点
 
 理由
 
 - 現金 がプラスで確認できるため加点しています。
 - 自己資本がプラスで、財務基盤を確認できます。
-- 総負債/自己資本が 0.31 倍で、負債負担は相対的に抑えられています。
-- 長期債務が総負債に対して過度に大きくないため加点しています。
+- 総負債が取得できないため、負債項目は加点していません。
+- 長期債務が確認できるため、返済負担の継続確認が必要です。
 - Current Ratio が 3.91 で、短期支払余力が確認できます。
 
 Evidence
@@ -88,10 +87,14 @@ Evidence
 使用データ
 
 - cash: 10,605,000,000.0000
-- total_liabilities: 49,510,000,000.0000
+- total_liabilities: N/A
 - shareholders_equity: 157,293,000,000.0000
 - long_term_debt: 7,469,000,000.0000
 - current_ratio: 3.9053
+
+欠損・計算不可
+
+- total_liabilities
 
 ## Valuation
 
@@ -100,7 +103,7 @@ Evidence
 理由
 
 - PER はセクター内 21.43 パーセンタイル / 母数 15 で、相対的に割安寄りです。
-- Forward PER はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
+- Forward PER はセクター内 13.33 パーセンタイル / 母数 16 で、相対的に割安寄りです。
 - PEG はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - PBR はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -112,14 +115,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.0541
-- forward_pe: 7.8204
+- trailing_pe: 13.9517
+- forward_pe: 7.9858
 - peg_ratio: 0.1600
-- price_to_book: 11.7393
+- price_to_book: 12.0069
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
-- forward_pe_percentile: 6.6700
+- forward_pe_percentile: 13.3300
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 7.1400
 - peg_ratio_peer_count: 15
@@ -128,15 +131,15 @@ Evidence
 
 ## Momentum
 
-1点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -28.82pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -37.03pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -36.23pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -35.31pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -21.83pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -34.95pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -33.96pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -35.29pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.85 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,25 +148,25 @@ Evidence
 
 使用データ
 
-- 1M: -30.3110
-- 3M: -41.7834
-- 6M: -37.4547
-- 1Y: -28.5281
+- 1M: -25.5430
+- 3M: -39.0766
+- 6M: -33.5490
+- 1Y: -28.1360
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
-- excess_returns: {'1M': -28.82, '3M': -37.03, '6M': -36.23, '1Y': -35.31}
-- latest_volume: 230,735,700.0000
-- average_volume_30d: 309,266,406.6667
+- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
+- excess_returns: {'1M': -21.83, '3M': -34.95, '6M': -33.96, '1Y': -35.29}
+- latest_volume: 269,721,500.0000
+- average_volume_30d: 315,477,136.6667
 
 ## News
 
-7点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベント後の平均株価反応が -0.77% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 3 件(純比率 -0.50)で、センチメントは 2.0 点です。
+- イベント後の平均株価反応が 2.28% とプラスです。
 
 Evidence
 
@@ -174,11 +177,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 1
-- sentiment_net_ratio: -1.0000
+- positive_count: 1
+- negative_count: 3
+- sentiment_net_ratio: -0.5000
 - event_count: 10
-- events_with_price_reaction: 7
+- events_with_price_reaction: 3
 
 ## Note
 

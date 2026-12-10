@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 12.7000
+- eps: 12.7600
 - net_income: 13,628,000,000.0000
 - operating_income: 8,658,000,000.0000
 - research_and_development: 10,207,000,000.0000
@@ -101,7 +101,7 @@ Evidence
 - PER はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.3386
-- forward_pe: 12.9045
+- trailing_pe: 12.6152
+- forward_pe: 13.2562
 - peg_ratio: 1.2700
-- price_to_book: 5.5256
+- price_to_book: 5.6762
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
@@ -122,7 +122,7 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 28.5700
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 33.3300
+- price_to_book_percentile: 26.6700
 - price_to_book_peer_count: 16
 
 ## Momentum
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -3.25pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -5.92pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -21.65pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -15.23pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.46 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -1.89pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -4.36pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -15.29pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -13.39pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.53 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,15 +144,15 @@ Evidence
 
 使用データ
 
-- 1M: -4.7397
-- 3M: -10.6745
-- 6M: -22.8762
-- 1Y: -8.4527
+- 1M: -5.6022
+- 3M: -8.4895
+- 6M: -14.8824
+- 1Y: -6.2263
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
-- excess_returns: {'1M': -3.25, '3M': -5.92, '6M': -21.65, '1Y': -15.23}
-- latest_volume: 6,419,400.0000
-- average_volume_30d: 14,095,440.0000
+- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
+- excess_returns: {'1M': -1.89, '3M': -4.36, '6M': -15.29, '1Y': -13.39}
+- latest_volume: 7,345,600.0000
+- average_volume_30d: 13,930,706.6667
 
 ## News
 
@@ -161,8 +161,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 0.49% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
+- イベント後の平均株価反応が 1.83% とプラスです。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 4
+- negative_count: 1
+- sentiment_net_ratio: 0.6000
 - event_count: 10
-- events_with_price_reaction: 8
+- events_with_price_reaction: 10
 
 ## Note
 

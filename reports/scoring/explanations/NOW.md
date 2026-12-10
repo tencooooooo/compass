@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: ServiceNow, Inc.
-- Total Score: 54 / 100
+- Total Score: 53 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
+- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 61.9928
-- forward_pe: 17.9327
+- trailing_pe: 60.4173
+- forward_pe: 17.4769
 - peg_ratio: 1.3500
-- price_to_book: 6.8291
+- price_to_book: 6.6556
 - sector_peer_count: 16
 - trailing_pe_percentile: 92.8600
 - trailing_pe_peer_count: 15
@@ -131,10 +131,10 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -14.01pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -29.52pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -18.22pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -56.35pt と、市場を大きく下回っています。
+- 1M の対SPY超過リターンは -14.56pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -31.85pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -21.23pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -57.96pt と、市場を大きく下回っています。
 - 直近出来高が30日平均の 0.74 倍で、市場関心はやや弱めです。
 
 Evidence
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -15.4948
-- 3M: -34.2766
-- 6M: -19.4447
-- 1Y: -49.5704
+- 1M: -18.2756
+- 3M: -35.9762
+- 6M: -20.8184
+- 1Y: -50.8037
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
-- excess_returns: {'1M': -14.01, '3M': -29.52, '6M': -18.22, '1Y': -56.35}
-- latest_volume: 14,737,300.0000
-- average_volume_30d: 19,998,813.3333
+- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
+- excess_returns: {'1M': -14.56, '3M': -31.85, '6M': -21.23, '1Y': -57.96}
+- latest_volume: 14,909,100.0000
+- average_volume_30d: 20,047,023.3333
 
 ## News
 
-16点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
-- イベント後の平均株価反応が 2.73% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- イベント後の平均株価反応が 2.49% とプラスです。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
+- positive_count: 3
 - negative_count: 1
-- sentiment_net_ratio: 0.6700
+- sentiment_net_ratio: 0.5000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 8
 
 ## Note
 

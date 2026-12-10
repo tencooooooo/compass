@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 67 / 100
+- Total Score: 52 / 100
 - Confidence: Medium
-- Signal Strength: Strong
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ Medium
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 29.3100
+- eps: 30.3100
 - net_income: 60,458,000,000.0000
 - operating_income: 83,276,000,000.0000
 - research_and_development: 57,372,000,000.0000
@@ -99,7 +99,7 @@ Evidence
 理由
 
 - PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
-- Forward PER はセクター内 88.89 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
+- Forward PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
 - PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
 - PBR はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -111,14 +111,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.5391
-- forward_pe: 18.5176
+- trailing_pe: 21.4837
+- forward_pe: 18.3129
 - peg_ratio: 1.3400
-- price_to_book: 6.1991
+- price_to_book: 6.1104
 - sector_peer_count: 10
 - trailing_pe_percentile: 77.7800
 - trailing_pe_peer_count: 10
-- forward_pe_percentile: 88.8900
+- forward_pe_percentile: 77.7800
 - forward_pe_peer_count: 10
 - peg_ratio_percentile: 77.7800
 - peg_ratio_peer_count: 10
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-13点
+11点
 
 理由
 
-- 1M の対SPY超過リターンは +9.76pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +5.89pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +14.42pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -8.35pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.89 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +5.24pt で、市場並み以上です。
+- 3M の対SPY超過リターンは +5.26pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +13.83pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -9.17pt と、市場を小幅に下回っています。
+- 直近出来高が30日平均の 0.71 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 8.2717
-- 3M: 1.1399
-- 6M: 13.1997
-- 1Y: -1.5680
+- 1M: 1.5280
+- 3M: 1.1335
+- 6M: 14.2401
+- 1Y: -2.0128
 - benchmark: SPY
-- benchmark_returns: {'1M': -1.49, '3M': -4.75, '6M': -1.22, '1Y': 6.78}
-- excess_returns: {'1M': 9.76, '3M': 5.89, '6M': 14.42, '1Y': -8.35}
-- latest_volume: 16,818,800.0000
-- average_volume_30d: 18,889,830.0000
+- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
+- excess_returns: {'1M': 5.24, '3M': 5.26, '6M': 13.83, '1Y': -9.17}
+- latest_volume: 12,412,500.0000
+- average_volume_30d: 17,593,333.3333
 
 ## News
 
-17点
+4点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 1.54% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が -1.43% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,9 +173,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 0
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
 - events_with_price_reaction: 6
 

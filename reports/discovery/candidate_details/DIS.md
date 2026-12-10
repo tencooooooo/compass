@@ -19,11 +19,11 @@
 - Newsスコアが 15/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +15.47pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +32.48pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +36.22pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで +21.42pt と、市場を大きく上回っています。
-- ニュース内に好材料候補が 3 件あり、追加調査の入口になります。
+- 1Mモメンタムは対SPYで +15.51pt と、市場を大きく上回っています。
+- 3Mモメンタムは対SPYで +29.97pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +35.67pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +18.36pt と、市場を大きく上回っています。
+- ニュース内に好材料候補が 4 件あり、追加調査の入口になります。
 
 ## Strengths
 
@@ -44,7 +44,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 75.53%)
+Strong(シグナル充足率: 76.32%)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Strong(シグナル充足率: 75.53%)
 ## Metrics
 
 - scoring_total: 67.0
-- signal_earned_points: 71.75
+- signal_earned_points: 72.5
 - signal_max_points: 95.0
 - weak_signals: []
 - scoring_signal_strength: Strong
@@ -73,11 +73,11 @@ Strong(シグナル充足率: 75.53%)
 - financial_health_score: 16.0
 - valuation_score: 9.0
 - news_score: 15.0
-- momentum: {'1m': 13.978592997189507, '3m': 27.730857107328767, '6m': 34.99411008035367, '1y': 28.202165090602392}
+- momentum: {'1m': 11.794824629288726, '3m': 25.845774478355825, '6m': 36.08194327999208, '1y': 25.521067683480663}
 - benchmark: SPY
-- excess_momentum: {'1m': 15.47, '3m': 32.48, '6m': 36.22, '1y': 21.42}
-- positive_news: 3
+- excess_momentum: {'1m': 15.51, '3m': 29.97, '6m': 35.67, '1y': 18.36}
+- positive_news: 4
 - watch_news: 0
 - event_count: 9
-- events_with_reaction: 6
-- sector_average_score: 60.0
+- events_with_reaction: 8
+- sector_average_score: 56.666666666666664
