@@ -6,9 +6,9 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -6.23%
-- ニュース件数: 239
-- Event数: 239
+- 市場全体の1Mモメンタム平均: -8.62%
+- ニュース件数: 240
+- Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
 
 ### セクター構成
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-10T09:29:56+00:00 / AMZN / Retail Insight Network: Amazon widens same-day grocery delivery to 3,000-plus US cities and towns
-- 2026-12-10T09:15:02+00:00 / NVDA / Motley Fool: 投資判断表現 the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case
-- 2026-12-10T08:53:01+00:00 / TSLA / Motley Fool: Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?
-- 2026-12-10T08:50:28+00:00 / NVDA / Investing.com: London’s FTSE 100 treads water near record highs ahead domestic data deluge
-- 2026-12-10T08:35:02+00:00 / AMZN / Motley Fool: Is 投資判断表現 Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?
+- 2026-12-11T11:06:56+00:00 / NVDA / GuruFocus.com: S&P 500 and Dow Suffer Worst Selloff in Weeks as Inflation Fears Return
+- 2026-12-11T11:00:50+00:00 / TSLA / InvestorsHub: Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote
+- 2026-12-11T11:00:00+00:00 / NVDA / Yahoo Finance: Fed rate hike lands at the worst possible moment for the anxious AI trade
+- 2026-12-11T11:00:00+00:00 / AVGO / Yahoo Finance: Fed rate hike lands at the worst possible moment for the anxious AI trade
+- 2026-12-11T10:58:59+00:00 / NVDA / InvestorsHub: Nvidia Announces New Chip Export Safeguards as US Lawmakers Raise National Security Concerns
 
 ### 注目イベント
 
-- 2026-12-09T20:59:00+00:00 / CRM: Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says (株価反応: -4.70%, 出来高: 7.56M)
-- 2026-12-09T20:26:18+00:00 / CRM: Braze earnings analysis: questions answered and next catalysts (株価反応: -4.70%, 出来高: 7.56M)
-- 2026-12-09T17:03:10+00:00 / CRM: Palantir Stock Has Another 50% Rally Potential (株価反応: -4.70%, 出来高: 7.56M)
-- 2026-12-09T12:50:00+00:00 / CRM: Is Now the Right Time to Invest in Software ETFs Ahead of 2027? (株価反応: -4.70%, 出来高: 7.56M)
-- 2026-12-09T11:43:17+00:00 / CRM: Can Salesforce's Cash Take Its Stock To $280? (株価反応: -4.70%, 出来高: 7.56M)
+- 2026-12-10T20:21:45+00:00 / AMAT: Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff (株価反応: -8.92%, 出来高: 9.37M)
+- 2026-12-10T20:10:22+00:00 / AMAT: Applied Materials (AMAT) After Record Results And AI Demand Looks Caught Between Two Value Views (株価反応: -8.92%, 出来高: 9.37M)
+- 2026-12-10T19:10:17+00:00 / AMAT: Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (株価反応: -8.92%, 出来高: 9.37M)
+- 2026-12-10T19:06:48+00:00 / AMAT: NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment (株価反応: -8.92%, 出来高: 9.37M)
+- 2026-12-10T19:05:05+00:00 / AMAT: Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month (株価反応: -8.92%, 出来高: 9.37M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 56.67 | 16.99 | 11.95 | 2.24% | 59 |
-| Consumer Cyclical | 6 | 54.50 | 81.97 | 9.07 | -3.27% | 60 |
-| Technology | 12 | 62.75 | 32.24 | 10.03 | -11.95% | 120 |
+| Communication Services | 6 | 59.17 | 16.83 | 11.94 | 0.70% | 60 |
+| Consumer Cyclical | 6 | 53.83 | 81.43 | 9.06 | -4.73% | 60 |
+| Technology | 12 | 58.58 | 30.56 | 10.12 | -15.23% | 120 |
 
 ## 市場トレンド
 
@@ -53,7 +53,7 @@
 
 ## 市場心理
 
-市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
+市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 1/3 です。
 
 参照Knowledge: market_psychology.md
 

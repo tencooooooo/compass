@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 5.6400
+- eps: 5.6000
 - net_income: 9,899,000,000.0000
 - operating_income: 16,497,000,000.0000
 - research_and_development: N/A
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.6117
-- forward_pe: 15.5296
+- trailing_pe: 23.6446
+- forward_pe: 15.4284
 - peg_ratio: 0.6200
-- price_to_book: 2.0703
+- price_to_book: 2.0585
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +15.51pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +29.97pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +35.67pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +18.36pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.97 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +17.26pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +32.00pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +37.13pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +21.41pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 1.11 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,15 +145,15 @@ Evidence
 
 使用データ
 
-- 1M: 11.7948
-- 3M: 25.8458
-- 6M: 36.0819
-- 1Y: 25.5211
+- 1M: 11.0729
+- 3M: 24.2703
+- 6M: 32.9725
+- 1Y: 25.5161
 - benchmark: SPY
-- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
-- excess_returns: {'1M': 15.51, '3M': 29.97, '6M': 35.67, '1Y': 18.36}
-- latest_volume: 10,883,900.0000
-- average_volume_30d: 11,199,883.3333
+- benchmark_returns: {'1M': -6.19, '3M': -7.73, '6M': -4.16, '1Y': 4.11}
+- excess_returns: {'1M': 17.26, '3M': 32.0, '6M': 37.13, '1Y': 21.41}
+- latest_volume: 12,684,900.0000
+- average_volume_30d: 11,415,096.6667
 
 ## News
 
@@ -161,9 +161,9 @@ Evidence
 
 理由
 
-- ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。
+- ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 0.08% と中立圏です。
+- イベント後の平均株価反応が -0.01% と中立圏です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 
 使用データ
 
-- news_count: 9
+- news_count: 10
 - positive_count: 4
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
-- event_count: 9
+- event_count: 10
 - events_with_price_reaction: 8
 
 ## Note

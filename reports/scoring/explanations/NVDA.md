@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 62 / 100
+- Total Score: 58 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 9.5200
+- eps: 9.3100
 - net_income: 120,067,000,000.0000
 - operating_income: 130,387,000,000.0000
 - research_and_development: 18,497,000,000.0000
@@ -115,10 +115,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.9517
-- forward_pe: 7.9858
-- peg_ratio: 0.1600
-- price_to_book: 12.0069
+- trailing_pe: 13.4876
+- forward_pe: 7.5404
+- peg_ratio: 0.1500
+- price_to_book: 11.3310
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -135,11 +135,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -21.83pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -34.95pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -33.96pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -35.29pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.85 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -19.34pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -34.66pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -34.38pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -35.95pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.83 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -148,25 +148,25 @@ Evidence
 
 使用データ
 
-- 1M: -25.5430
-- 3M: -39.0766
-- 6M: -33.5490
-- 1Y: -28.1360
+- 1M: -25.5310
+- 3M: -42.3837
+- 6M: -38.5408
+- 1Y: -31.8457
 - benchmark: SPY
-- benchmark_returns: {'1M': -3.71, '3M': -4.13, '6M': 0.41, '1Y': 7.16}
-- excess_returns: {'1M': -21.83, '3M': -34.95, '6M': -33.96, '1Y': -35.29}
-- latest_volume: 269,721,500.0000
-- average_volume_30d: 315,477,136.6667
+- benchmark_returns: {'1M': -6.19, '3M': -7.73, '6M': -4.16, '1Y': 4.11}
+- excess_returns: {'1M': -19.34, '3M': -34.66, '6M': -34.38, '1Y': -35.95}
+- latest_volume: 265,929,300.0000
+- average_volume_30d: 321,389,053.3333
 
 ## News
 
-11点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 3 件(純比率 -0.50)で、センチメントは 2.0 点です。
-- イベント後の平均株価反応が 2.28% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- イベント後の平均株価反応が -5.46% と弱く、注意が必要です。
 
 Evidence
 
@@ -178,10 +178,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 1
-- negative_count: 3
-- sentiment_net_ratio: -0.5000
+- negative_count: 2
+- sentiment_net_ratio: -0.3300
 - event_count: 10
-- events_with_price_reaction: 3
+- events_with_price_reaction: 1
 
 ## Note
 
