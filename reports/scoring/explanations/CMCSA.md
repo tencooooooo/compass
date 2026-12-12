@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 8.3165
-- forward_pe: 7.4460
-- peg_ratio: 24.9200
-- price_to_book: 1.0080
+- trailing_pe: 8.3481
+- forward_pe: 7.4716
+- peg_ratio: 27.0500
+- price_to_book: 1.0119
 - sector_peer_count: 10
 - trailing_pe_percentile: 0
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +12.37pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +13.63pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +17.02pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +6.17pt で、市場並み以上です。
-- 直近出来高が30日平均の 1.08 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +12.61pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +14.75pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +15.27pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +3.84pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.98 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,15 +145,15 @@ Evidence
 
 使用データ
 
-- 1M: 6.1818
-- 3M: 5.9067
-- 6M: 12.8583
-- 1Y: 10.2746
+- 1M: 5.4356
+- 3M: 7.6771
+- 6M: 10.8370
+- 1Y: 7.5235
 - benchmark: SPY
-- benchmark_returns: {'1M': -6.19, '3M': -7.73, '6M': -4.16, '1Y': 4.11}
-- excess_returns: {'1M': 12.37, '3M': 13.63, '6M': 17.02, '1Y': 6.17}
-- latest_volume: 32,322,100.0000
-- average_volume_30d: 29,949,796.6667
+- benchmark_returns: {'1M': -7.18, '3M': -7.08, '6M': -4.43, '1Y': 3.68}
+- excess_returns: {'1M': 12.61, '3M': 14.75, '6M': 15.27, '1Y': 3.84}
+- latest_volume: 29,295,700.0000
+- average_volume_30d: 29,963,883.3333
 
 ## News
 
@@ -162,8 +162,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -2.66% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- イベント後の平均株価反応が -1.65% と弱く、注意が必要です。
 
 Evidence
 
@@ -174,8 +174,8 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 2
+- positive_count: 1
+- negative_count: 1
 - sentiment_net_ratio: 0.0000
 - event_count: 10
 - events_with_price_reaction: 9

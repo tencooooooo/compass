@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Texas Instruments Incorporated
-- Total Score: 52 / 100
+- Total Score: 61 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
+- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -94,11 +94,11 @@ Evidence
 
 ## Valuation
 
-0点
+3点
 
 理由
 
-- PER はセクター内 78.57 パーセンタイル / 母数 15 で、相対的な加点は抑えています。
+- PER はセクター内 71.43 パーセンタイル / 母数 15 で、中位レンジです。
 - Forward PER はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。
 - PEG はセクター内 100.00 パーセンタイル / 母数 15 で、相対的な加点は抑えています。
 - PBR はセクター内 86.67 パーセンタイル / 母数 16 で、相対的な加点は抑えています。
@@ -111,12 +111,12 @@ Evidence
 
 使用データ
 
-- trailing_pe: 34.9922
-- forward_pe: 22.9164
-- peg_ratio: 47.7600
-- price_to_book: 12.8533
+- trailing_pe: 35.7782
+- forward_pe: 23.4312
+- peg_ratio: 48.0800
+- price_to_book: 13.1420
 - sector_peer_count: 16
-- trailing_pe_percentile: 78.5700
+- trailing_pe_percentile: 71.4300
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 80.0000
 - forward_pe_peer_count: 16
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-10点
+13点
 
 理由
 
-- 1M の対SPY超過リターンは -4.04pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは +8.62pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -4.12pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンが +49.45pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.80 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -3.79pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンが +12.31pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは -3.04pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンが +51.47pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.82 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -10.2256
-- 3M: 0.8957
-- 6M: -8.2818
-- 1Y: 53.5579
+- 1M: -10.9616
+- 3M: 5.2298
+- 6M: -7.4735
+- 1Y: 55.1490
 - benchmark: SPY
-- benchmark_returns: {'1M': -6.19, '3M': -7.73, '6M': -4.16, '1Y': 4.11}
-- excess_returns: {'1M': -4.04, '3M': 8.62, '6M': -4.12, '1Y': 49.45}
-- latest_volume: 6,889,100.0000
-- average_volume_30d: 8,662,373.3333
+- benchmark_returns: {'1M': -7.18, '3M': -7.08, '6M': -4.43, '1Y': 3.68}
+- excess_returns: {'1M': -3.79, '3M': 12.31, '6M': -3.04, '1Y': 51.47}
+- latest_volume: 7,147,100.0000
+- average_volume_30d: 8,711,876.6667
 
 ## News
 
-8点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -5.18% と弱く、注意が必要です。
+- イベント後の平均株価反応が 0.02% と中立圏です。
 
 Evidence
 
@@ -177,7 +177,7 @@ Evidence
 - negative_count: 3
 - sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 10
 
 ## Note
 

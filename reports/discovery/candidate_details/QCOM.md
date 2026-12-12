@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-61 / 100
+62 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 11/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで -5.75pt と、市場を小幅に下回っています。
-- 3Mモメンタムは対SPYで -8.30pt と、市場を小幅に下回っています。
-- 6Mモメンタムは対SPYで -20.14pt と弱く、候補評価では注意点です。
-- 1Yモメンタムは対SPYで -15.93pt と弱く、候補評価では注意点です。
+- 1Mモメンタムは対SPYで -4.18pt と、市場を小幅に下回っています。
+- 3Mモメンタムは対SPYで -6.04pt と、市場を小幅に下回っています。
+- 6Mモメンタムは対SPYで -21.24pt と弱く、候補評価では注意点です。
+- 1Yモメンタムは対SPYで -16.44pt と弱く、候補評価では注意点です。
 
 ## Strengths
 
@@ -34,7 +34,6 @@
 ## Watch Points
 
 - 注意材料になり得るニュース表現が 1 件あります。
-- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
 - TechnologyのセクターモメンタムはRisk-Offで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
@@ -48,7 +47,7 @@ Medium
 
 ## Signal Strength
 
-Moderate(シグナル充足率: 62.5%)
+Moderate(シグナル充足率: 63.06%)
 
 ## Evidence
 
@@ -67,20 +66,20 @@ Moderate(シグナル充足率: 62.5%)
 
 ## Metrics
 
-- scoring_total: 62.0
-- signal_earned_points: 61.25
+- scoring_total: 64.0
+- signal_earned_points: 61.8
 - signal_max_points: 98.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 16.0
 - financial_health_score: 18.0
 - valuation_score: 14.0
-- news_score: 11.0
-- momentum: {'1m': -11.943859325226459, '3m': -16.02801952253386, '6m': -24.30259712333404, '1y': -11.822192133632063}
+- news_score: 13.0
+- momentum: {'1m': -11.35850485988145, '3m': -13.12000829904286, '6m': -25.672526026913346, '1y': -12.759211929367712}
 - benchmark: SPY
-- excess_momentum: {'1m': -5.75, '3m': -8.3, '6m': -20.14, '1y': -15.93}
-- positive_news: 8
+- excess_momentum: {'1m': -4.18, '3m': -6.04, '6m': -21.24, '1y': -16.44}
+- positive_news: 1
 - watch_news: 1
 - event_count: 10
-- events_with_reaction: 7
-- sector_average_score: 58.583333333333336
+- events_with_reaction: 5
+- sector_average_score: 61.25

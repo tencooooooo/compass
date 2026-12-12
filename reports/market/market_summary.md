@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -8.62%
+- 市場全体の1Mモメンタム平均: -9.14%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-11T11:06:56+00:00 / NVDA / GuruFocus.com: S&P 500 and Dow Suffer Worst Selloff in Weeks as Inflation Fears Return
-- 2026-12-11T11:00:50+00:00 / TSLA / InvestorsHub: Tesla’s Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote
-- 2026-12-11T11:00:00+00:00 / NVDA / Yahoo Finance: Fed rate hike lands at the worst possible moment for the anxious AI trade
-- 2026-12-11T11:00:00+00:00 / AVGO / Yahoo Finance: Fed rate hike lands at the worst possible moment for the anxious AI trade
-- 2026-12-11T10:58:59+00:00 / NVDA / InvestorsHub: Nvidia Announces New Chip Export Safeguards as US Lawmakers Raise National Security Concerns
+- 2026-12-12T11:22:41+00:00 / MSFT / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- 2026-12-12T11:22:41+00:00 / GOOGL / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- 2026-12-12T11:22:41+00:00 / META / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- 2026-12-12T11:22:41+00:00 / AMZN / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- 2026-12-12T11:18:01+00:00 / NVDA / Motley Fool: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
 
 ### 注目イベント
 
-- 2026-12-10T20:21:45+00:00 / AMAT: Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff (株価反応: -8.92%, 出来高: 9.37M)
-- 2026-12-10T20:10:22+00:00 / AMAT: Applied Materials (AMAT) After Record Results And AI Demand Looks Caught Between Two Value Views (株価反応: -8.92%, 出来高: 9.37M)
-- 2026-12-10T19:10:17+00:00 / AMAT: Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (株価反応: -8.92%, 出来高: 9.37M)
-- 2026-12-10T19:06:48+00:00 / AMAT: NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment (株価反応: -8.92%, 出来高: 9.37M)
-- 2026-12-10T19:05:05+00:00 / AMAT: Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month (株価反応: -8.92%, 出来高: 9.37M)
+- 2026-12-10T20:21:45+00:00 / AMAT: Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff (株価反応: -8.92%, 出来高: 9.40M)
+- 2026-12-10T20:10:22+00:00 / AMAT: Applied Materials (AMAT) After Record Results And AI Demand Looks Caught Between Two Value Views (株価反応: -8.92%, 出来高: 9.40M)
+- 2026-12-10T19:10:17+00:00 / AMAT: Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (株価反応: -8.92%, 出来高: 9.40M)
+- 2026-12-11T20:20:00+00:00 / NOW: ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better 投資判断表現 for 2027? (株価反応: -5.50%, 出来高: 39.42M)
+- 2026-12-11T17:35:53+00:00 / NOW: Docusign vs. SentinelOne: Which Stock Is a Better 投資判断表現 for 2027? (株価反応: -5.50%, 出来高: 39.42M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 59.17 | 16.83 | 11.94 | 0.70% | 60 |
-| Consumer Cyclical | 6 | 53.83 | 81.43 | 9.06 | -4.73% | 60 |
-| Technology | 12 | 58.58 | 30.56 | 10.12 | -15.23% | 120 |
+| Communication Services | 6 | 56.00 | 17.14 | 11.78 | 0.83% | 60 |
+| Consumer Cyclical | 6 | 53.33 | 81.73 | 9.06 | -3.97% | 60 |
+| Technology | 12 | 61.25 | 30.79 | 10.19 | -16.71% | 120 |
 
 ## 市場トレンド
 

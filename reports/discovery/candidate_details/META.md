@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-64 / 100
+68 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +7.43pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +8.01pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +18.59pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで -4.93pt と、市場を小幅に下回っています。
+- 1Mモメンタムは対SPYで +16.49pt と、市場を大きく上回っています。
+- 3Mモメンタムは対SPYで +10.42pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +25.87pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +2.40pt と、市場並み以上です。
 
 ## Strengths
 
@@ -34,7 +34,7 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- 注意材料になり得るニュース表現が 1 件あります。
+- 注意材料になり得るニュース表現が 2 件あります。
 - Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
@@ -48,7 +48,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 68.44%)
+Strong(シグナル充足率: 73.6%)
 
 ## Evidence
 
@@ -68,20 +68,20 @@ Strong(シグナル充足率: 68.44%)
 
 ## Metrics
 
-- scoring_total: 60.0
-- signal_earned_points: 63.65
+- scoring_total: 64.0
+- signal_earned_points: 68.45
 - signal_max_points: 93.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 17.0
 - financial_health_score: 20.0
 - valuation_score: 0.0
-- news_score: 10.0
-- momentum: {'1m': 1.2394973456811387, '3m': 0.28122476188034407, '6m': 14.430060418216417, '1y': -0.8246106059850409}
+- news_score: 8.0
+- momentum: {'1m': 9.315012724029506, '3m': 3.347725908038578, '6m': 21.436386340402954, '1y': 6.082092775422414}
 - benchmark: SPY
-- excess_momentum: {'1m': 7.43, '3m': 8.01, '6m': 18.59, '1y': -4.93}
-- positive_news: 2
-- watch_news: 1
+- excess_momentum: {'1m': 16.49, '3m': 10.42, '6m': 25.87, '1y': 2.4}
+- positive_news: 1
+- watch_news: 2
 - event_count: 10
 - events_with_reaction: 0
-- sector_average_score: 59.166666666666664
+- sector_average_score: 56.0
