@@ -1,32 +1,36 @@
 # Quantum Computing
 
-- Target companies: 1
+- Target companies: 3
 - Average Score: 57.00
-- Average Discovery: N/A
-- Momentum: N/A
+- Average Discovery: 68.00
+- Momentum: -10.96
 - Confidence: Medium
 
 ## Companies
 
-- GOOGL - Alphabet Inc. (Low): Keyword: quantum
+- NOW - ServiceNow, Inc. (Medium): Keyword: quantum; Sector alignment: Technology
+- NVDA - NVIDIA Corporation (Medium): Keyword: quantum; Sector alignment: Technology
+- TXN - Texas Instruments Incorporated (Medium): Keyword: quantum; Sector alignment: Technology
 
 ## Market
 
-- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 61.25, momentum -16.71, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- GOOGL: Google reveals major deadline amid quantum risks
-- GOOGL: Standard Chartered revises Bitcoin price targets on AI threats
-- GOOGL: The US lost 6,000 jobs in November: The Fed will hike anyway
+- NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+- NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+- NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+- NVDA: Anthropic is winning as cracks emerge in the AI boom
+- NOW: ServiceNow AI Use Surges 13-Fold as CFO Backs $30 Billion Revenue Goal
 
 ## Similar Themes
 
-- Healthcare: 0.978 (Shared sectors: Communication Services; Similar average Discovery score; Similar short-term momentum)
-- Robotics: 0.95 (Shared sectors: Communication Services)
-- Space: 0.925 (Shared companies: GOOGL; Shared sectors: Communication Services; Similar short-term momentum)
-- Cloud: 0.876 (Shared companies: GOOGL; Shared sectors: Communication Services)
-- AI: 0.875 (Shared companies: GOOGL; Shared sectors: Communication Services)
+- EV: 1.0 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.993 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.984 (Shared companies: NOW, NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.984 (Shared companies: NOW, NVDA; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 0.975 (Shared companies: TXN; Shared sectors: Technology; Similar average Discovery score)
 
 ## Review Note
 

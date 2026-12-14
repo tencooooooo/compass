@@ -3,158 +3,158 @@
 ## AAPL
 
 - AMD: 1.0 (Same sector: Technology; Similar sector trend context)
-- META: 1.0 (Similar 1M momentum; Similar profit margin range)
+- META: 1.0 (Similar profit margin range)
 - MSFT: 1.0 (Same sector: Technology; Similar sector trend context)
 - TXN: 1.0 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
 - NVDA: 0.999 (Same sector: Technology; Similar sector trend context)
 
 ## ACN
 
-- TJX: 0.622 (Similar 1M momentum; Similar profit margin range)
-- ORLY: 0.553 (Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.533 (Similar 1M momentum; Similar profit margin range)
-- EA: 0.51 (Similar 1M momentum; Similar profit margin range)
-- TSLA: 0.456 (Similar 1M momentum; Similar profit margin range)
+- TJX: 0.802 (Similar profit margin range)
+- SBUX: 0.688 (Similar 1M momentum; Similar profit margin range)
+- ORLY: 0.681 (Similar profit margin range)
+- EA: 0.645 (Similar profit margin range)
+- TSLA: 0.566 (Similar 1M momentum; Similar profit margin range)
 
 ## ADBE
 
-- AVGO: 0.987 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- AMAT: 0.975 (Same sector: Technology; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- NOW: 0.974 (Same sector: Technology; Similar sector trend context)
-- DIS: 0.972 (Feature vector similarity)
-- CRM: 0.971 (Same sector: Technology; Similar sector trend context)
+- AVGO: 0.986 (Same sector: Technology; Similar sector trend context)
+- AMAT: 0.977 (Same sector: Technology; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- CMCSA: 0.975 (Feature vector similarity)
+- NOW: 0.975 (Same sector: Technology; Similar sector trend context)
+- CRM: 0.973 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
 
 ## AMAT
 
-- CRM: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- GOOGL: 0.999 (Similar profit margin range)
+- CRM: 0.999 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- GOOGL: 0.999 (Feature vector similarity)
 - AMZN: 0.997 (Feature vector similarity)
 - QCOM: 0.997 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- NOW: 0.995 (Same sector: Technology; Similar sector trend context)
+- NVDA: 0.996 (Same sector: Technology; Similar sector trend context)
 
 ## AMD
 
 - AAPL: 1.0 (Same sector: Technology; Similar sector trend context)
-- TXN: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
+- TXN: 1.0 (Same sector: Technology; Similar sector trend context)
 - META: 0.999 (Feature vector similarity)
-- MSFT: 0.999 (Same sector: Technology; Similar sector trend context)
+- MSFT: 0.999 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
 - NVDA: 0.999 (Same sector: Technology; Similar sector trend context)
 
 ## AMZN
 
-- GOOGL: 0.999 (Similar 1M momentum)
-- QCOM: 0.999 (Similar 1M momentum)
+- QCOM: 1.0 (Similar 1M momentum)
+- TXN: 0.999 (Similar 1M momentum)
 - AAPL: 0.998 (Similar 1M momentum)
 - AMD: 0.998 (Similar profit margin range)
 - CRM: 0.998 (Similar profit margin range)
 
 ## AVGO
 
-- ADBE: 0.987 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- DIS: 0.96 (Feature vector similarity)
-- NOW: 0.956 (Same sector: Technology; Similar sector trend context)
-- AMAT: 0.947 (Same sector: Technology; Similar sector trend context)
-- CRM: 0.939 (Same sector: Technology; Similar sector trend context)
+- ADBE: 0.986 (Same sector: Technology; Similar sector trend context)
+- CMCSA: 0.974 (Similar 1M momentum)
+- DIS: 0.97 (Similar 1M momentum)
+- AMAT: 0.967 (Same sector: Technology; Similar sector trend context)
+- GOOGL: 0.964 (Similar profit margin range)
 
 ## BKNG
 
-- MU: 0.901 (Similar profit margin range)
-- T: 0.827 (Similar profit margin range)
-- INTC: 0.804 (Similar 1M momentum; Similar profit margin range)
-- VZ: 0.553 (Similar profit margin range)
-- TSLA: 0.543 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- T: 0.931 (Similar 1M momentum; Similar profit margin range)
+- VZ: 0.918 (Similar profit margin range)
+- MU: 0.844 (Similar profit margin range)
+- TSLA: 0.798 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- SBUX: 0.784 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
 
 ## CHTR
 
-- VZ: 0.798 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
-- T: 0.676 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
-- CSCO: 0.579 (Similar profit margin range)
-- SBUX: 0.479 (Similar profit margin range)
-- ORLY: 0.426 (Similar profit margin range)
+- CSCO: 0.814 (Similar profit margin range)
+- TJX: 0.478 (Similar profit margin range)
+- ORLY: 0.468 (Similar profit margin range)
+- ACN: 0.447 (Similar profit margin range)
+- EA: 0.421 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
 
 ## CMCSA
 
-- AVGO: 0.922 (Feature vector similarity)
-- ADBE: 0.904 (Feature vector similarity)
-- ORCL: 0.889 (Similar profit margin range)
-- DIS: 0.872 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
-- NOW: 0.82 (Similar profit margin range)
+- ADBE: 0.975 (Feature vector similarity)
+- AVGO: 0.974 (Similar 1M momentum)
+- DIS: 0.966 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- AMAT: 0.949 (Feature vector similarity)
+- NOW: 0.946 (Similar profit margin range)
 
 ## CRM
 
-- AMAT: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- AMAT: 0.999 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
 - GOOGL: 0.999 (Feature vector similarity)
 - AMZN: 0.998 (Similar profit margin range)
 - QCOM: 0.998 (Same sector: Technology; Similar sector trend context)
-- NVDA: 0.997 (Same sector: Technology; Similar sector trend context)
+- NVDA: 0.996 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
 
 ## CSCO
 
-- SBUX: 0.99 (Similar 1M momentum; Similar profit margin range)
-- EA: 0.981 (Similar 1M momentum; Similar profit margin range)
-- ORLY: 0.98 (Similar profit margin range)
-- TJX: 0.968 (Similar profit margin range)
-- TSLA: 0.944 (Similar 1M momentum; Similar profit margin range)
+- ORLY: 0.859 (Similar profit margin range)
+- EA: 0.841 (Similar profit margin range)
+- TJX: 0.816 (Similar profit margin range)
+- CHTR: 0.814 (Similar profit margin range)
+- VZ: 0.791 (Similar profit margin range)
 
 ## DIS
 
-- AMZN: 0.981 (Similar profit margin range)
-- GOOGL: 0.98 (Same sector: Communication Services; Similar sector trend context)
-- AMAT: 0.979 (Feature vector similarity)
-- CRM: 0.977 (Similar profit margin range)
-- QCOM: 0.976 (Feature vector similarity)
+- AMZN: 0.995 (Similar profit margin range)
+- AMAT: 0.993 (Feature vector similarity)
+- GOOGL: 0.993 (Same sector: Communication Services; Similar sector trend context)
+- QCOM: 0.992 (Feature vector similarity)
+- CRM: 0.991 (Feature vector similarity)
 
 ## EA
 
-- ORLY: 0.999 (Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.997 (Similar 1M momentum; Similar profit margin range)
-- TJX: 0.991 (Similar 1M momentum; Similar profit margin range)
-- CSCO: 0.981 (Similar 1M momentum; Similar profit margin range)
-- TSLA: 0.964 (Similar 1M momentum; Similar profit margin range)
+- ORLY: 0.998 (Similar 1M momentum; Similar profit margin range)
+- SBUX: 0.988 (Similar profit margin range)
+- TJX: 0.974 (Similar 1M momentum; Similar profit margin range)
+- TSLA: 0.949 (Similar profit margin range)
+- VZ: 0.865 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
 
 ## GOOGL
 
-- AMAT: 0.999 (Similar profit margin range)
-- AMZN: 0.999 (Similar 1M momentum)
+- AMAT: 0.999 (Feature vector similarity)
 - CRM: 0.999 (Feature vector similarity)
-- QCOM: 0.999 (Similar 1M momentum; Similar profit margin range)
-- META: 0.997 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- AMZN: 0.998 (Similar 1M momentum)
+- QCOM: 0.998 (Similar 1M momentum)
+- NVDA: 0.997 (Feature vector similarity)
 
 ## HD
 
-- LOW: 0.993 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- TMUS: 0.929 (Similar 1M momentum; Similar profit margin range)
-- NKE: 0.895 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
-- MCD: 0.878 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
-- NFLX: 0.8 (Feature vector similarity)
+- LOW: 0.918 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- CMCSA: 0.872 (Similar profit margin range)
+- ORCL: 0.857 (Feature vector similarity)
+- AVGO: 0.818 (Feature vector similarity)
+- ADBE: 0.804 (Feature vector similarity)
 
 ## INTC
 
-- MU: 0.882 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- BKNG: 0.804 (Similar 1M momentum; Similar profit margin range)
-- T: 0.533 (Similar profit margin range)
-- ORCL: 0.354 (Same sector: Technology; Similar sector trend context)
-- NFLX: 0.305 (Feature vector similarity)
+- MU: 0.817 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- T: 0.725 (Similar profit margin range)
+- BKNG: 0.556 (Similar 1M momentum; Similar profit margin range)
+- VZ: 0.335 (Similar profit margin range)
+- ORCL: 0.315 (Same sector: Technology; Similar sector trend context)
 
 ## LOW
 
-- HD: 0.993 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- TMUS: 0.911 (Similar 1M momentum; Similar profit margin range)
-- MCD: 0.869 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
-- NKE: 0.867 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
-- CMCSA: 0.789 (Similar profit margin range)
+- HD: 0.918 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- NKE: 0.908 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- TMUS: 0.886 (Similar 1M momentum; Similar profit margin range)
+- MCD: 0.862 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
+- NFLX: 0.797 (Similar 1M momentum)
 
 ## MCD
 
-- TMUS: 0.925 (Similar 1M momentum)
-- HD: 0.878 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
-- LOW: 0.869 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
-- NFLX: 0.867 (Similar profit margin range)
-- NKE: 0.821 (Same sector: Consumer Cyclical; Similar sector trend context)
+- NFLX: 0.913 (Similar 1M momentum; Similar profit margin range)
+- TMUS: 0.908 (Feature vector similarity)
+- LOW: 0.862 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum)
+- NKE: 0.842 (Same sector: Consumer Cyclical; Similar sector trend context)
+- ORCL: 0.717 (Similar profit margin range)
 
 ## META
 
-- AAPL: 1.0 (Similar 1M momentum; Similar profit margin range)
+- AAPL: 1.0 (Similar profit margin range)
 - MSFT: 1.0 (Feature vector similarity)
 - TXN: 1.0 (Similar profit margin range)
 - AMD: 0.999 (Feature vector similarity)
@@ -165,125 +165,125 @@
 - AAPL: 1.0 (Same sector: Technology; Similar sector trend context)
 - META: 1.0 (Feature vector similarity)
 - NVDA: 1.0 (Same sector: Technology; Similar sector trend context)
-- TXN: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
-- AMD: 0.999 (Same sector: Technology; Similar sector trend context)
+- TXN: 1.0 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- AMD: 0.999 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
 
 ## MU
 
-- BKNG: 0.901 (Similar profit margin range)
-- INTC: 0.882 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- T: 0.508 (Similar profit margin range)
-- ORCL: 0.415 (Same sector: Technology; Similar sector trend context)
-- NFLX: 0.352 (Feature vector similarity)
+- T: 0.979 (Similar 1M momentum; Similar profit margin range)
+- BKNG: 0.844 (Similar profit margin range)
+- INTC: 0.817 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- VZ: 0.799 (Similar 1M momentum; Similar profit margin range)
+- TSLA: 0.459 (Similar profit margin range)
 
 ## NFLX
 
-- TMUS: 0.931 (Same sector: Communication Services; Similar sector trend context)
-- NKE: 0.925 (Similar 1M momentum)
-- MCD: 0.867 (Similar profit margin range)
-- ORCL: 0.83 (Similar profit margin range)
-- HD: 0.8 (Feature vector similarity)
+- TMUS: 0.966 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum)
+- MCD: 0.913 (Similar 1M momentum; Similar profit margin range)
+- NKE: 0.91 (Feature vector similarity)
+- ORCL: 0.82 (Similar profit margin range)
+- LOW: 0.797 (Similar 1M momentum)
 
 ## NKE
 
-- TMUS: 0.949 (Similar profit margin range)
-- NFLX: 0.925 (Similar 1M momentum)
-- HD: 0.895 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
-- LOW: 0.867 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
-- MCD: 0.821 (Same sector: Consumer Cyclical; Similar sector trend context)
+- TMUS: 0.972 (Similar 1M momentum; Similar profit margin range)
+- NFLX: 0.91 (Feature vector similarity)
+- LOW: 0.908 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- MCD: 0.842 (Same sector: Consumer Cyclical; Similar sector trend context)
+- HD: 0.75 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
 
 ## NOW
 
 - AMAT: 0.995 (Same sector: Technology; Similar sector trend context)
-- CRM: 0.994 (Same sector: Technology; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- GOOGL: 0.99 (Feature vector similarity)
-- AMZN: 0.989 (Similar profit margin range)
-- AMD: 0.987 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- CRM: 0.995 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
+- GOOGL: 0.991 (Feature vector similarity)
+- AMZN: 0.99 (Similar profit margin range)
+- QCOM: 0.989 (Same sector: Technology; Similar sector trend context)
 
 ## NVDA
 
 - MSFT: 1.0 (Same sector: Technology; Similar sector trend context)
+- TXN: 1.0 (Same sector: Technology; Similar sector trend context)
 - AAPL: 0.999 (Same sector: Technology; Similar sector trend context)
 - AMD: 0.999 (Same sector: Technology; Similar sector trend context)
 - META: 0.999 (Feature vector similarity)
-- QCOM: 0.999 (Same sector: Technology; Similar sector trend context)
 
 ## ORCL
 
-- CMCSA: 0.889 (Similar profit margin range)
-- NFLX: 0.83 (Similar profit margin range)
-- AVGO: 0.817 (Same sector: Technology; Similar sector trend context)
-- ADBE: 0.786 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- NKE: 0.739 (Feature vector similarity)
+- HD: 0.857 (Feature vector similarity)
+- NFLX: 0.82 (Similar profit margin range)
+- ADBE: 0.799 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- TMUS: 0.798 (Feature vector similarity)
+- CMCSA: 0.779 (Feature vector similarity)
 
 ## ORLY
 
-- EA: 0.999 (Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.998 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- TJX: 0.996 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- CSCO: 0.98 (Similar profit margin range)
-- TSLA: 0.96 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- EA: 0.998 (Similar 1M momentum; Similar profit margin range)
+- SBUX: 0.984 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- TJX: 0.983 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- TSLA: 0.941 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- CSCO: 0.859 (Similar profit margin range)
 
 ## QCOM
 
+- AMZN: 1.0 (Similar 1M momentum)
 - AAPL: 0.999 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- AMZN: 0.999 (Similar 1M momentum)
-- GOOGL: 0.999 (Similar 1M momentum; Similar profit margin range)
-- META: 0.999 (Similar 1M momentum; Similar profit margin range)
+- AMD: 0.999 (Same sector: Technology; Similar sector trend context)
+- META: 0.999 (Similar profit margin range)
 - MSFT: 0.999 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
 
 ## SBUX
 
-- ORLY: 0.998 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- EA: 0.997 (Similar 1M momentum; Similar profit margin range)
-- TJX: 0.993 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- CSCO: 0.99 (Similar 1M momentum; Similar profit margin range)
-- TSLA: 0.958 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- EA: 0.988 (Similar profit margin range)
+- ORLY: 0.984 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- TJX: 0.975 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- TSLA: 0.943 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- VZ: 0.814 (Similar profit margin range)
 
 ## T
 
-- VZ: 0.889 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- BKNG: 0.827 (Similar profit margin range)
-- CSCO: 0.77 (Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.684 (Similar 1M momentum; Similar profit margin range)
-- CHTR: 0.676 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
+- MU: 0.979 (Similar 1M momentum; Similar profit margin range)
+- BKNG: 0.931 (Similar 1M momentum; Similar profit margin range)
+- VZ: 0.892 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- INTC: 0.725 (Similar profit margin range)
+- TSLA: 0.616 (Similar profit margin range)
 
 ## TJX
 
-- ORLY: 0.996 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.993 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- EA: 0.991 (Similar 1M momentum; Similar profit margin range)
-- CSCO: 0.968 (Similar profit margin range)
-- TSLA: 0.949 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- ORLY: 0.983 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- SBUX: 0.975 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- EA: 0.974 (Similar 1M momentum; Similar profit margin range)
+- TSLA: 0.909 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- CSCO: 0.816 (Similar profit margin range)
 
 ## TMUS
 
-- NKE: 0.949 (Similar profit margin range)
-- NFLX: 0.931 (Same sector: Communication Services; Similar sector trend context)
-- HD: 0.929 (Similar 1M momentum; Similar profit margin range)
-- MCD: 0.925 (Similar 1M momentum)
-- LOW: 0.911 (Similar 1M momentum; Similar profit margin range)
+- NKE: 0.972 (Similar 1M momentum; Similar profit margin range)
+- NFLX: 0.966 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum)
+- MCD: 0.908 (Feature vector similarity)
+- LOW: 0.886 (Similar 1M momentum; Similar profit margin range)
+- ORCL: 0.798 (Feature vector similarity)
 
 ## TSLA
 
-- EA: 0.964 (Similar 1M momentum; Similar profit margin range)
-- ORLY: 0.96 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.958 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- TJX: 0.949 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- CSCO: 0.944 (Similar 1M momentum; Similar profit margin range)
+- EA: 0.949 (Similar profit margin range)
+- SBUX: 0.943 (Same sector: Consumer Cyclical; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- ORLY: 0.941 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- TJX: 0.909 (Same sector: Consumer Cyclical; Similar sector trend context; Similar profit margin range)
+- VZ: 0.847 (Similar profit margin range)
 
 ## TXN
 
 - AAPL: 1.0 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
-- AMD: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
+- AMD: 1.0 (Same sector: Technology; Similar sector trend context)
 - META: 1.0 (Similar profit margin range)
-- MSFT: 1.0 (Same sector: Technology; Similar sector trend context; Similar 1M momentum)
-- NVDA: 0.999 (Same sector: Technology; Similar sector trend context)
+- MSFT: 1.0 (Same sector: Technology; Similar sector trend context; Similar profit margin range)
+- NVDA: 1.0 (Same sector: Technology; Similar sector trend context)
 
 ## VZ
 
-- CSCO: 0.941 (Similar 1M momentum; Similar profit margin range)
-- T: 0.889 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
-- SBUX: 0.885 (Similar 1M momentum; Similar profit margin range)
-- EA: 0.858 (Same sector: Communication Services; Similar sector trend context; Similar profit margin range)
-- ORLY: 0.855 (Similar profit margin range)
+- BKNG: 0.918 (Similar profit margin range)
+- T: 0.892 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- EA: 0.865 (Same sector: Communication Services; Similar sector trend context; Similar 1M momentum; Similar profit margin range)
+- TSLA: 0.847 (Similar profit margin range)
+- ORLY: 0.842 (Similar 1M momentum; Similar profit margin range)

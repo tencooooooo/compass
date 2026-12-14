@@ -1,7 +1,7 @@
 # Healthcare
 
-- Target companies: 4
-- Average Score: 55.33
+- Target companies: 3
+- Average Score: 56.50
 - Average Discovery: N/A
 - Momentum: N/A
 - Confidence: Medium
@@ -10,29 +10,27 @@
 
 - CRM - Salesforce, Inc. (Low): Keyword: healthcare
 - INTC - Intel Corporation (Low): Keyword: healthcare
-- NFLX - Netflix, Inc. (Low): Keyword: patient
 - NOW - ServiceNow, Inc. (Low): Keyword: healthcare
 
 ## Market
 
-- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
-- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 61.25, momentum -16.71, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-- CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
-- CRM: Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations
-- NFLX: No, Netflix Is Not a Value Stock: Its “P/E of 18” Includes the $2.8 Billion Break-Up Fee
-- NFLX: Netflix (NFLX) Suffers a Larger Drop Than the General Market: Key Insights
+- CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+- NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+- CRM: Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off
+- NOW: ServiceNow AI Use Surges 13-Fold as CFO Backs $30 Billion Revenue Goal
+- NOW: ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?
 
 ## Similar Themes
 
-- Robotics: 0.994 (Shared companies: CRM, INTC, NOW; Shared sectors: Communication Services, Technology)
-- Space: 0.984 (Shared sectors: Communication Services, Technology; Similar short-term momentum)
-- Quantum Computing: 0.978 (Shared sectors: Communication Services; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.957 (Shared companies: CRM, INTC, NOW; Shared sectors: Communication Services, Technology)
-- Cloud: 0.957 (Shared companies: CRM, INTC, NOW; Shared sectors: Communication Services, Technology)
+- Robotics: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
+- Fintech: 0.979 (Shared sectors: Technology)
+- Cybersecurity: 0.971 (Shared companies: CRM, NOW; Shared sectors: Technology; Similar short-term momentum)
+- Energy: 0.971 (Shared sectors: Technology; Similar short-term momentum)
+- AI: 0.958 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
 
 ## Review Note
 

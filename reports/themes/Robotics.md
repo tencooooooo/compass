@@ -1,14 +1,13 @@
 # Robotics
 
-- Target companies: 11
-- Average Score: 59.10
-- Average Discovery: 66.00
-- Momentum: -21.67
+- Target companies: 9
+- Average Score: 59.50
+- Average Discovery: 62.33
+- Momentum: -10.40
 - Confidence: Medium
 
 ## Companies
 
-- ADBE - Adobe Inc. (Medium): Keyword: autonomous; Sector alignment: Technology
 - AMAT - Applied Materials, Inc. (Medium): Keyword: automation; Sector alignment: Technology
 - AVGO - Broadcom Inc. (Medium): Keyword: automation; Sector alignment: Technology
 - CRM - Salesforce, Inc. (Medium): Keyword: autonomous; Sector alignment: Technology
@@ -17,30 +16,28 @@
 - NVDA - NVIDIA Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - ORCL - Oracle Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - QCOM - QUALCOMM Incorporated (Medium): Keyword: robotics; Sector alignment: Technology
-- TMUS - T-Mobile US, Inc. (Medium): Keyword: robotics; Keyword: autonomous
-- TSLA - Tesla, Inc. (Medium): Keyword: robot; Sector alignment: Consumer Cyclical
+- TSLA - Tesla, Inc. (Medium): Keyword: robotics; Sector alignment: Consumer Cyclical
 
 ## Market
 
-- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
-- Consumer Cyclical: score 56.50, momentum -0.53, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 53.33, momentum -3.97, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 61.25, momentum -16.71, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-- NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
-- CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
-- NVDA: Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?
-- ADBE: Is Adobe (ADBE) Becoming A Bigger Force In AI Retail Analytics?
+- NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+- NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+- CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+- NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+- AVGO: “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power
 
 ## Similar Themes
 
-- Space: 0.997 (Shared companies: TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology)
-- Healthcare: 0.994 (Shared companies: CRM, INTC, NOW; Shared sectors: Communication Services, Technology)
-- AI: 0.983 (Shared companies: ADBE, AMAT, AVGO, CRM, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
-- Cloud: 0.983 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
-- Cybersecurity: 0.98 (Shared companies: ADBE, AVGO, NOW, NVDA, QCOM; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- Healthcare: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
+- Fintech: 0.993 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.989 (Shared companies: AVGO, CRM, NOW, ORCL; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Energy: 0.988 (Shared companies: AVGO, ORCL, TSLA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- AI: 0.98 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

@@ -1,46 +1,47 @@
 # Cybersecurity
 
 - Target companies: 12
-- Average Score: 59.22
-- Average Discovery: 65.33
-- Momentum: -16.70
-- Confidence: Medium
+- Average Score: 58.33
+- Average Discovery: 65.00
+- Momentum: -3.67
+- Confidence: High
 
 ## Companies
 
 - ACN - Accenture plc (Medium): Keyword: cybersecurity; Sector alignment: Technology
-- ADBE - Adobe Inc. (Medium): Keyword: security; Sector alignment: Technology
 - AVGO - Broadcom Inc. (High): Keyword: cybersecurity; Keyword: security; Keyword: identity; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: cybersecurity; Sector alignment: Technology
 - CSCO - Cisco Systems, Inc. (Medium): Keyword: security; Keyword: identity; Sector alignment: Technology
+- DIS - The Walt Disney Company (Low): Keyword: threat
 - GOOGL - Alphabet Inc. (Low): Keyword: cybersecurity
-- META - Meta Platforms, Inc. (Low): Keyword: threat
+- MCD - McDonald's Corporation (Low): Keyword: security
 - MSFT - Microsoft Corporation (Medium): Keyword: security; Sector alignment: Technology
-- NOW - ServiceNow, Inc. (Medium): Keyword: security; Sector alignment: Technology
-- NVDA - NVIDIA Corporation (Medium): Keyword: security; Keyword: threat; Sector alignment: Technology
-- QCOM - QUALCOMM Incorporated (Medium): Keyword: threat; Sector alignment: Technology
-- TMUS - T-Mobile US, Inc. (Low): Keyword: threat
+- NOW - ServiceNow, Inc. (High): Keyword: cybersecurity; Keyword: security; Keyword: identity; Sector alignment: Technology
+- ORCL - Oracle Corporation (Medium): Keyword: security; Sector alignment: Technology
+- TXN - Texas Instruments Incorporated (Medium): Keyword: security; Sector alignment: Technology
 - VZ - Verizon Communications Inc. (Low): Keyword: security
 
 ## Market
 
-- Communication Services: score 58.67, momentum -0.08, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
-- Technology: score 61.08, momentum -13.75, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 56.00, momentum 0.83, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 53.33, momentum -3.97, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 61.25, momentum -16.71, trend {'momentum': 'Risk-Off', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- META: CoreWeave borrows like a blue chip as its bonds trade like junk
-- GOOGL: Google reveals major deadline amid quantum risks
-- NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
-- META: Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion
-- GOOGL: Standard Chartered revises Bitcoin price targets on AI threats
+- GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- MSFT: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+- GOOGL: Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem
+- GOOGL: 2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027
+- CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
 
 ## Similar Themes
 
-- AI: 1.0 (Shared companies: ACN, ADBE, AVGO, CSCO, GOOGL; Shared sectors: Communication Services, Technology; Similar average Discovery score)
-- Cloud: 1.0 (Shared companies: ACN, AVGO, CSCO, GOOGL, MSFT; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 1.0 (Shared companies: AVGO, GOOGL, META, MSFT, NVDA; Shared sectors: Communication Services, Technology; Similar average Discovery score)
-- Energy: 0.992 (Shared companies: ACN, AVGO; Shared sectors: Technology)
-- Space: 0.992 (Shared companies: GOOGL, TMUS; Shared sectors: Communication Services, Technology)
+- Energy: 1.0 (Shared companies: ACN, AVGO, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, DIS; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Fintech: 0.999 (Shared companies: ACN, MCD; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Semiconductor: 0.994 (Shared companies: AVGO, CRM, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
 
 ## Review Note
 

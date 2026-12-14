@@ -4,16 +4,16 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## AI
 
-- Target companies: 25
-- Average Score: 60.29
-- Average Discovery: 68.70
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, DIS, AMAT
+- Target companies: 24
+- Average Score: 59.05
+- Average Discovery: 65.30
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: AMD, META, TXN
 - Confidence: High
 - Major news:
-  - META: CoreWeave borrows like a blue chip as its bonds trade like junk
-  - CMCSA: This High Dividend Stock is Picked by Billionaire Ray Dalio: Should You Buy?
-  - CRM: 5 Worst Dow Jones Stocks to Buy Right Now
+  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
 
 ## Biotechnology
 
@@ -26,126 +26,130 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## Cloud
 
-- Target companies: 18
-- Average Score: 60.50
-- Average Discovery: 68.29
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, AMAT, AAPL
+- Target companies: 17
+- Average Score: 59.92
+- Average Discovery: 65.17
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: AMD, META, MSFT
 - Confidence: High
 - Major news:
-  - CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-  - GOOGL: Google reveals major deadline amid quantum risks
-  - AAPL: Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.
+  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
 
 ## Cybersecurity
 
 - Target companies: 12
-- Average Score: 59.22
-- Average Discovery: 65.33
-- Market status: Communication Services Weak, Technology Risk-Off
-- Representative companies: META, MSFT, NVDA
-- Confidence: Medium
+- Average Score: 58.33
+- Average Discovery: 65.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: TXN, MSFT, DIS
+- Confidence: High
 - Major news:
-  - META: CoreWeave borrows like a blue chip as its bonds trade like junk
-  - GOOGL: Google reveals major deadline amid quantum risks
-  - NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
+  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - MSFT: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - GOOGL: Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem
 
 ## EV
 
 - Target companies: 4
-- Average Score: 60.33
+- Average Score: 58.00
 - Average Discovery: 68.00
 - Market status: Consumer Cyclical Weak, Technology Risk-Off
 - Representative companies: TXN, NVDA, TSLA
 - Confidence: Medium
 - Major news:
-  - NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
-  - NVDA: Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?
-  - NVDA: Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees
+  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
 
 ## Energy
 
-- Target companies: 5
-- Average Score: 59.33
-- Average Discovery: 76.00
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, AVGO, TSLA
+- Target companies: 9
+- Average Score: 57.00
+- Average Discovery: 64.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: TXN, AMZN, AVGO
 - Confidence: Medium
 - Major news:
-  - AVGO: Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs
-  - AVGO: Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market
-  - AVGO: Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.
+  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - AVGO: “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power
+  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
 
 ## Fintech
 
-- Target companies: 1
-- Average Score: N/A
-- Average Discovery: N/A
-- Market status: Technology Risk-Off
-- Representative companies: ACN
+- Target companies: 5
+- Average Score: 56.00
+- Average Discovery: 64.00
+- Market status: Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: ADBE, NVDA, HD
 - Confidence: Medium
+- Major news:
+  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+  - HD: Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot
 
 ## Healthcare
 
-- Target companies: 4
-- Average Score: 55.33
+- Target companies: 3
+- Average Score: 56.50
 - Average Discovery: N/A
-- Market status: Communication Services Weak, Technology Risk-Off
-- Representative companies: CRM, NOW, NFLX
+- Market status: Technology Risk-Off
+- Representative companies: CRM, NOW, INTC
 - Confidence: Medium
 - Major news:
-  - CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-  - CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
-  - CRM: Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations
+  - CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+  - NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+  - CRM: Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off
 
 ## Quantum Computing
 
-- Target companies: 1
+- Target companies: 3
 - Average Score: 57.00
-- Average Discovery: N/A
-- Market status: Communication Services Weak
-- Representative companies: GOOGL
+- Average Discovery: 68.00
+- Market status: Technology Risk-Off
+- Representative companies: TXN, NVDA, NOW
 - Confidence: Medium
 - Major news:
-  - GOOGL: Google reveals major deadline amid quantum risks
-  - GOOGL: Standard Chartered revises Bitcoin price targets on AI threats
-  - GOOGL: The US lost 6,000 jobs in November: The Fed will hike anyway
+  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+  - NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
 
 ## Robotics
 
-- Target companies: 11
-- Average Score: 59.10
-- Average Discovery: 66.00
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: AMAT, NVDA, ADBE
+- Target companies: 9
+- Average Score: 59.50
+- Average Discovery: 62.33
+- Market status: Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: AMAT, QCOM, AVGO
 - Confidence: Medium
 - Major news:
-  - CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-  - NVDA: Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony
-  - CRM: Salesforce’s Revenue Grew 13%, but Its Stock Is Down 30% This Year. One CNBC Trader Is Buying
+  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+  - CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
 
 ## Semiconductor
 
-- Target companies: 20
-- Average Score: 61.06
-- Average Discovery: 68.70
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, DIS, AMAT
+- Target companies: 14
+- Average Score: 58.83
+- Average Discovery: 65.50
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
+- Representative companies: AMD, META, TXN
 - Confidence: High
 - Major news:
-  - META: CoreWeave borrows like a blue chip as its bonds trade like junk
-  - CRM: 5 Worst Dow Jones Stocks to Buy Right Now
-  - GOOGL: Google reveals major deadline amid quantum risks
+  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
 
 ## Space
 
-- Target companies: 7
-- Average Score: 57.57
-- Average Discovery: 73.00
-- Market status: Communication Services Weak, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: DIS, AAPL, GOOGL
+- Target companies: 4
+- Average Score: 51.75
+- Average Discovery: 65.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak
+- Representative companies: DIS, TSLA, LOW
 - Confidence: Medium
 - Major news:
-  - CMCSA: This High Dividend Stock is Picked by Billionaire Ray Dalio: Should You Buy?
-  - NKE: 5 Worst Dow Jones Stocks to Buy Right Now
-  - GOOGL: Google reveals major deadline amid quantum risks
+  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
+  - LOW: Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot
+  - TSLA: Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’

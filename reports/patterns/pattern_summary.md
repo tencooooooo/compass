@@ -6,7 +6,7 @@
 - Sector patterns: 3
 - Market patterns: 2
 - Event patterns: 1
-- Discovery history snapshots: 108
+- Discovery history snapshots: 113
 - Time Machine reports: 0
 - Learning history entries: 1
 
@@ -17,8 +17,8 @@ Validation history is still limited. Patterns are candidates for human review, n
 ## Pattern Groups
 
 ### Success Patterns
-- High R&D intensity: Medium confidence
 - Positive EPS and FCF: Medium confidence
+- Sector tailwind: Low confidence
 
 ### Failure Patterns
 - News-heavy but weak momentum: Low confidence
