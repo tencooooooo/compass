@@ -2,36 +2,36 @@
 
 ## Communication Services
 
-- Evaluated: 955
-- Completed: 419
-- Pending: 536
-- Success Rate: 43.44%
-- Average Return: -1.20%
-- Win Rate: 43.44%
-- Alpha vs Benchmark: -1.17%
+- Evaluated: 1005
+- Completed: 450
+- Pending: 555
+- Success Rate: 46.00%
+- Average Return: -1.03%
+- Win Rate: 46.00%
+- Alpha vs Benchmark: -0.69%
 - Unique Tickers: 5 (completed: 5)
-- Equal-Weight Alpha: -3.02%
+- Equal-Weight Alpha: -2.14%
 
 ## Consumer Cyclical
 
-- Evaluated: 400
-- Completed: 154
-- Pending: 246
-- Success Rate: 33.77%
-- Average Return: -1.87%
-- Win Rate: 33.77%
-- Alpha vs Benchmark: -1.75%
+- Evaluated: 425
+- Completed: 171
+- Pending: 254
+- Success Rate: 30.99%
+- Average Return: -2.12%
+- Win Rate: 30.99%
+- Alpha vs Benchmark: -1.58%
 - Unique Tickers: 4 (completed: 4)
-- Equal-Weight Alpha: -2.24%
+- Equal-Weight Alpha: -1.85%
 
 ## Technology
 
-- Evaluated: 3440
-- Completed: 1475
-- Pending: 1965
-- Success Rate: 52.54%
-- Average Return: -0.22%
-- Win Rate: 52.54%
-- Alpha vs Benchmark: 0.24%
+- Evaluated: 3625
+- Completed: 1586
+- Pending: 2039
+- Success Rate: 49.87%
+- Average Return: -1.05%
+- Win Rate: 49.87%
+- Alpha vs Benchmark: -0.29%
 - Unique Tickers: 12 (completed: 12)
-- Equal-Weight Alpha: -1.43%
+- Equal-Weight Alpha: -2.03%
