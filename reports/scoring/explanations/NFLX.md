@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 57 / 100
+- Total Score: 50 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 17.8873
-- forward_pe: 16.4661
+- trailing_pe: 16.8107
+- forward_pe: 15.4798
 - peg_ratio: 0.6700
-- price_to_book: 8.6778
+- price_to_book: 8.1555
 - sector_peer_count: 10
 - trailing_pe_percentile: 66.6700
 - trailing_pe_peer_count: 10
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-7点
+4点
 
 理由
 
-- 1M の対SPY超過リターンは +3.07pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -15.87pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -18.53pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -36.93pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.57 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは +1.58pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -16.17pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -19.10pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -41.83pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.25 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -4.1060
-- 3M: -22.9457
-- 6M: -22.9649
-- 1Y: -33.2434
+- 1M: -6.3418
+- 3M: -23.8207
+- 6M: -26.0562
+- 1Y: -38.8501
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.18, '3M': -7.08, '6M': -4.43, '1Y': 3.68}
-- excess_returns: {'1M': 3.07, '3M': -15.87, '6M': -18.53, '1Y': -36.93}
-- latest_volume: 60,746,100.0000
-- average_volume_30d: 38,703,726.6667
+- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
+- excess_returns: {'1M': 1.58, '3M': -16.17, '6M': -19.1, '1Y': -41.83}
+- latest_volume: 9,382,119.0000
+- average_volume_30d: 37,476,473.9667
 
 ## News
 
-13点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が 3.17% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が -2.02% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 1
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 2
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 5
+- events_with_price_reaction: 10
 
 ## Note
 

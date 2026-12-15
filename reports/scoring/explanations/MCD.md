@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: McDonald's Corporation
-- Total Score: 46 / 100
+- Total Score: 50 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 46 点を獲得し、シグナル充足率は 46.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -101,7 +101,7 @@ Evidence
 - PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
 - Forward PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PEG はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
-- PBR は -583.91 で、指標がマイナスのため加点対象外です。
+- PBR は -585.76 で、指標がマイナスのため加点対象外です。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.4509
-- forward_pe: 20.8014
-- peg_ratio: 4.1200
-- price_to_book: -583.9095
+- trailing_pe: 22.5221
+- forward_pe: 20.8604
+- peg_ratio: 4.1800
+- price_to_book: -585.7613
 - sector_peer_count: 10
 - trailing_pe_percentile: 44.4400
 - trailing_pe_peer_count: 10
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-13点
+12点
 
 理由
 
-- 1M の対SPY超過リターンが +11.16pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +18.06pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +5.48pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -9.86pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +13.33pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +22.99pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +7.23pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -10.70pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.19 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 3.9887
-- 3M: 10.9794
-- 6M: 1.0470
-- 1Y: -6.1725
+- 1M: 5.4040
+- 3M: 15.3312
+- 6M: 0.2691
+- 1Y: -7.7145
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.18, '3M': -7.08, '6M': -4.43, '1Y': 3.68}
-- excess_returns: {'1M': 11.16, '3M': 18.06, '6M': 5.48, '1Y': -9.86}
-- latest_volume: 3,828,200.0000
-- average_volume_30d: 5,080,730.0000
+- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
+- excess_returns: {'1M': 13.33, '3M': 22.99, '6M': 7.23, '1Y': -10.7}
+- latest_volume: 914,588.0000
+- average_volume_30d: 4,846,512.9333
 
 ## News
 
-7点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベント後の平均株価反応が 0.26% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
+- イベント後の平均株価反応が -0.30% と中立圏です。
 
 Evidence
 
@@ -173,9 +173,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 1
-- sentiment_net_ratio: -1.0000
+- positive_count: 3
+- negative_count: 2
+- sentiment_net_ratio: 0.2000
 - event_count: 10
 - events_with_price_reaction: 10
 

@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 57.958333333333336
-- 1M市場モメンタム平均: -9.141327749243896
+- 市場平均スコア: 57.916666666666664
+- 1M市場モメンタム平均: -9.490770626914045
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,26 +15,28 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
+| AVGO | Broadcom Inc. | Technology | 74 | Watch Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 74 | Watch Candidate | Medium | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 71 | Watch Candidate | Medium | Strong |
 | AMD | Advanced Micro Devices, Inc. | Technology | 70 | Watch Candidate | Medium | Strong |
 | TXN | Texas Instruments Incorporated | Technology | 68 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 68 | Watch Candidate | Medium | Strong |
 | MSFT | Microsoft Corporation | Technology | 67 | Watch Candidate | Medium | Strong |
-| AMAT | Applied Materials, Inc. | Technology | 65 | Watch Candidate | Medium | Strong |
-| DIS | The Walt Disney Company | Communication Services | 65 | Watch Candidate | Medium | Strong |
-| ADBE | Adobe Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 64 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 62 | Watch Candidate | Medium | Moderate |
-| AVGO | Broadcom Inc. | Technology | 60 | Watch Candidate | Medium | Moderate |
+| DIS | The Walt Disney Company | Communication Services | 66 | Watch Candidate | Medium | Strong |
+| TSLA | Tesla, Inc. | Consumer Cyclical | 62 | Watch Candidate | Medium | Moderate |
+| CRM | Salesforce, Inc. | Technology | 61 | Watch Candidate | Medium | Moderate |
+| CMCSA | Comcast Corporation | Communication Services | 61 | Watch Candidate | Medium | Moderate |
+| AAPL | Apple Inc. | Technology | 60 | Watch Candidate | Medium | Moderate |
+| NVDA | NVIDIA Corporation | Technology | 60 | Watch Candidate | Medium | Moderate |
 
 ## Top Candidate
 
-AMD
+AVGO
 
 理由
 
 - Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
-- Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 14/20 で、材料の量と市場関心を候補評価に反映しています。
+- Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
+- Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 

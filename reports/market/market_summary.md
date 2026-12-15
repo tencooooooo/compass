@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -9.14%
+- 市場全体の1Mモメンタム平均: -9.49%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-12T11:22:41+00:00 / MSFT / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-- 2026-12-12T11:22:41+00:00 / GOOGL / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-- 2026-12-12T11:22:41+00:00 / META / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-- 2026-12-12T11:22:41+00:00 / AMZN / TIKR: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-- 2026-12-12T11:18:01+00:00 / NVDA / Motley Fool: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
+- 2026-12-15T15:45:33+00:00 / MSFT / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
+- 2026-12-15T15:45:33+00:00 / AVGO / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
+- 2026-12-15T15:45:33+00:00 / ORCL / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
+- 2026-12-15T15:45:33+00:00 / GOOGL / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
+- 2026-12-15T15:45:33+00:00 / META / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
 
 ### 注目イベント
 
-- 2026-12-10T20:21:45+00:00 / AMAT: Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff (株価反応: -8.92%, 出来高: 9.40M)
-- 2026-12-10T20:10:22+00:00 / AMAT: Applied Materials (AMAT) After Record Results And AI Demand Looks Caught Between Two Value Views (株価反応: -8.92%, 出来高: 9.40M)
-- 2026-12-10T19:10:17+00:00 / AMAT: Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (株価反応: -8.92%, 出来高: 9.40M)
-- 2026-12-11T20:20:00+00:00 / NOW: ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better 投資判断表現 for 2027? (株価反応: -5.50%, 出来高: 39.42M)
-- 2026-12-11T17:35:53+00:00 / NOW: Docusign vs. SentinelOne: Which Stock Is a Better 投資判断表現 for 2027? (株価反応: -5.50%, 出来高: 39.42M)
+- 2026-12-15T15:45:33+00:00 / ORCL: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T15:42:00+00:00 / ORCL: RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T15:38:19+00:00 / ORCL: OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T15:35:00+00:00 / ORCL: Cybersecurity Is Defying the Tech 投資判断表現-Off: 3 Ways to Play It in 2027 (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T15:28:15+00:00 / ORCL: Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites (株価反応: 9.37%, 出来高: 43.99M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 56.00 | 17.14 | 11.78 | 0.83% | 60 |
-| Consumer Cyclical | 6 | 53.33 | 81.73 | 9.06 | -3.97% | 60 |
-| Technology | 12 | 61.25 | 30.79 | 10.19 | -16.71% | 120 |
+| Communication Services | 6 | 57.83 | 16.72 | 11.85 | -0.69% | 60 |
+| Consumer Cyclical | 6 | 54.17 | 85.11 | 9.09 | -3.41% | 60 |
+| Technology | 12 | 59.83 | 30.44 | 10.10 | -16.93% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Positive | High | Good |
+| Communication Services | Weak | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
 | Technology | Risk-Off | High | Good |
 
 ## 市場心理
 
-市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 1/3 です。
+市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 0/3 です。
 
 参照Knowledge: market_psychology.md
 

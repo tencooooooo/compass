@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Comcast Corporation
-- Total Score: 59 / 100
+- Total Score: 62 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 8.3481
-- forward_pe: 7.4716
-- peg_ratio: 27.0500
-- price_to_book: 1.0119
+- trailing_pe: 8.2516
+- forward_pe: 7.3860
+- peg_ratio: 25.8600
+- price_to_book: 1.0002
 - sector_peer_count: 10
 - trailing_pe_percentile: 0
 - trailing_pe_peer_count: 10
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-18点
+16点
 
 理由
 
-- 1M の対SPY超過リターンが +12.61pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +14.75pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +15.27pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +3.84pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.98 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +11.60pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +19.29pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +20.45pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +4.70pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.18 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: 5.4356
-- 3M: 7.6771
-- 6M: 10.8370
-- 1Y: 7.5235
+- 1M: 3.6765
+- 3M: 11.6328
+- 6M: 13.4886
+- 1Y: 7.6877
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.18, '3M': -7.08, '6M': -4.43, '1Y': 3.68}
-- excess_returns: {'1M': 12.61, '3M': 14.75, '6M': 15.27, '1Y': 3.84}
-- latest_volume: 29,295,700.0000
-- average_volume_30d: 29,963,883.3333
+- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
+- excess_returns: {'1M': 11.6, '3M': 19.29, '6M': 20.45, '1Y': 4.7}
+- latest_volume: 5,158,931.0000
+- average_volume_30d: 28,210,627.7000
 
 ## News
 
-8点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -1.65% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- イベント後の平均株価反応が -0.56% と中立圏です。
 
 Evidence
 
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
+- positive_count: 3
 - negative_count: 1
-- sentiment_net_ratio: 0.0000
+- sentiment_net_ratio: 0.5000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 10
 
 ## Note
 
