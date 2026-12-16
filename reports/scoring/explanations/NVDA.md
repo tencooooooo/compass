@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 64 / 100
+- Total Score: 63 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.0150
-- forward_pe: 7.2895
+- trailing_pe: 12.8056
+- forward_pe: 7.1722
 - peg_ratio: 0.1400
-- price_to_book: 10.9339
+- price_to_book: 10.7580
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -152,16 +152,16 @@ Evidence
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': -17.47, '3M': -35.54, '6M': -34.4, '1Y': -33.4}
 - latest_volume: 99,109,576.0000
-- average_volume_30d: 328,800,049.2000
+- average_volume_30d: 328,850,785.8667
 
 ## News
 
-9点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベント後の平均株価反応が -1.87% と弱く、注意が必要です。
 
 Evidence
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
+- positive_count: 1
 - negative_count: 1
-- sentiment_net_ratio: 0.3300
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 2
 
 ## Note
 

@@ -2,7 +2,7 @@
   "project": "Compass",
   "engine": "Explainable Scoring Engine",
   "version": "v1.0-alpha",
-  "generated_at": "2026-12-15T10:53:07.687914-05:00",
+  "generated_at": "2026-12-16T04:40:59.435615-05:00",
   "max_score": 100,
   "category_max_score": 20,
   "failed_tickers": [],
@@ -10,24 +10,25 @@
     {
       "ticker": "AAPL",
       "company_name": "Apple Inc.",
-      "total_score": 49,
+      "total_score": 53,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 95.0,
+        "completeness_score": 90.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 1 件です。",
+          "欠損または計算不可の項目数は 2 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 49.0,
+        "signal_rate": 53.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 49 点を獲得し、シグナル充足率は 49.0% です。",
+          "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -114,10 +115,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 36.61025,
-            "forward_pe": 31.094475,
+            "trailing_pe": 36.48998,
+            "forward_pe": 30.992325,
             "peg_ratio": 3.75,
-            "price_to_book": 42.62414,
+            "price_to_book": 42.48412,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 78.57,
             "trailing_pe_peer_count": 15,
@@ -163,30 +164,32 @@
               "1Y": 15.62
             },
             "latest_volume": 9207280.0,
-            "average_volume_30d": 43838786.0
+            "average_volume_30d": 43841306.0
           }
         },
         "News": {
-          "score": 7,
+          "score": 11,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
-            "イベント後の平均株価反応が -1.13% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 2,
-            "sentiment_net_ratio": -0.33,
+            "positive_count": 3,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -202,25 +205,26 @@
     {
       "ticker": "MSFT",
       "company_name": "Microsoft Corporation",
-      "total_score": 66,
+      "total_score": 62,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 95.0,
+        "completeness_score": 90.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 1 件です。",
+          "欠損または計算不可の項目数は 2 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
-        "level": "Strong",
-        "signal_rate": 66.0,
+        "level": "Moderate",
+        "signal_rate": 62.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 66 点を獲得し、シグナル充足率は 66.0% です。",
-          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
+          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -306,10 +310,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 22.343424,
-            "forward_pe": 17.687334,
+            "trailing_pe": 22.039665,
+            "forward_pe": 17.446877,
             "peg_ratio": 1.36,
-            "price_to_book": 6.7575884,
+            "price_to_book": 6.6657195,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 50.0,
             "trailing_pe_peer_count": 15,
@@ -355,30 +359,32 @@
               "1Y": -12.74
             },
             "latest_volume": 6154642.0,
-            "average_volume_30d": 27481311.4
+            "average_volume_30d": 27483278.066666666
           }
         },
         "News": {
-          "score": 13,
+          "score": 9,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。",
-            "イベント後の平均株価反応が -0.25% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.6,
+            "positive_count": 2,
+            "negative_count": 2,
+            "sentiment_net_ratio": 0.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -394,7 +400,7 @@
     {
       "ticker": "NVDA",
       "company_name": "NVIDIA Corporation",
-      "total_score": 64,
+      "total_score": 63,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -408,10 +414,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 64.0,
+        "signal_rate": 63.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。",
+          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -498,10 +504,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 13.015037,
-            "forward_pe": 7.2895474,
+            "trailing_pe": 12.805585,
+            "forward_pe": 7.1722364,
             "peg_ratio": 0.14,
-            "price_to_book": 10.933947,
+            "price_to_book": 10.757986,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 21.43,
             "trailing_pe_peer_count": 15,
@@ -532,7 +538,7 @@
             "1M": -25.389078154610562,
             "3M": -43.19593883328125,
             "6M": -41.352952940340714,
-            "1Y": -30.414687977458687,
+            "1Y": -30.414694068037896,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -547,15 +553,15 @@
               "1Y": -33.4
             },
             "latest_volume": 99109576.0,
-            "average_volume_30d": 328800049.2
+            "average_volume_30d": 328850785.8666667
           }
         },
         "News": {
-          "score": 9,
+          "score": 8,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
             "イベント後の平均株価反応が -1.87% と弱く、注意が必要です。"
           ],
           "evidence": [
@@ -566,11 +572,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
+            "positive_count": 1,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.33,
+            "sentiment_net_ratio": 0.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 2
           }
         }
       },
@@ -586,7 +592,7 @@
     {
       "ticker": "AMD",
       "company_name": "Advanced Micro Devices, Inc.",
-      "total_score": 62,
+      "total_score": 61,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -600,10 +606,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 62.0,
+        "signal_rate": 61.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
+          "データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -691,10 +697,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 87.49359,
-            "forward_pe": 23.211742,
+            "trailing_pe": 88.844025,
+            "forward_pe": 23.570007,
             "peg_ratio": 11.54,
-            "price_to_book": 9.819189,
+            "price_to_book": 9.970744,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 100,
             "trailing_pe_peer_count": 15,
@@ -740,15 +746,15 @@
               "1Y": 91.53
             },
             "latest_volume": 6886344.0,
-            "average_volume_30d": 38897848.13333333
+            "average_volume_30d": 38901288.13333333
           }
         },
         "News": {
-          "score": 15,
+          "score": 14,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 1 件(純比率 +0.78)で、センチメントは 7.1 点です。",
             "イベント後の平均株価反応が 0.37% と中立圏です。"
           ],
           "evidence": [
@@ -759,11 +765,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
-            "negative_count": 0,
-            "sentiment_net_ratio": 1.0,
+            "positive_count": 8,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.78,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 5
           }
         }
       },
@@ -779,7 +785,7 @@
     {
       "ticker": "AVGO",
       "company_name": "Broadcom Inc.",
-      "total_score": 67,
+      "total_score": 71,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -793,10 +799,10 @@
       },
       "signal_strength": {
         "level": "Strong",
-        "signal_rate": 67.0,
+        "signal_rate": 71.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。",
+          "データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。",
           "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -884,10 +890,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 37.89366,
-            "forward_pe": 11.496377,
+            "trailing_pe": 37.588615,
+            "forward_pe": 11.403831,
             "peg_ratio": 0.85,
-            "price_to_book": 14.988105,
+            "price_to_book": 14.867449,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 85.71,
             "trailing_pe_peer_count": 15,
@@ -933,15 +939,15 @@
               "1Y": -4.1
             },
             "latest_volume": 6695405.0,
-            "average_volume_30d": 31989176.833333332
+            "average_volume_30d": 31991816.833333332
           }
         },
         "News": {
-          "score": 12,
+          "score": 16,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 6 件、悪材料 1 件(純比率 +0.71)で、センチメントは 6.8 点です。",
             "イベント後の平均株価反応が 1.49% とプラスです。"
           ],
           "evidence": [
@@ -952,11 +958,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
-            "negative_count": 3,
-            "sentiment_net_ratio": -0.2,
+            "positive_count": 6,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.71,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 3
           }
         }
       },
@@ -972,7 +978,7 @@
     {
       "ticker": "ORCL",
       "company_name": "Oracle Corporation",
-      "total_score": 64,
+      "total_score": 65,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -985,12 +991,12 @@
         ]
       },
       "signal_strength": {
-        "level": "Moderate",
-        "signal_rate": 64.0,
+        "level": "Strong",
+        "signal_rate": 65.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。",
-          "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
+          "データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。",
+          "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
       "scores": {
@@ -998,10 +1004,10 @@
           "score": 17,
           "max_score": 20,
           "reasons": [
-            "revenue_growth(直近4四半期平均) は 19.41% で、+15%以上の成長です。",
-            "eps_growth(直近4四半期平均) は 41.98% で、+30%以上の高成長です。",
+            "revenue_growth(直近4四半期平均) は 25.76% で、+15%以上の成長です。",
+            "eps_growth(直近4四半期平均) は 36.28% で、+30%以上の高成長です。",
             "revenue_growth は直近四半期が前四半期より +7.95pt 高く、成長の加速がみられます。",
-            "eps_growth は直近四半期が前四半期より +29.95pt 高く、成長の加速がみられます。",
+            "eps_growth は直近四半期が前四半期より -79.22pt 低く、成長の減速に注意が必要です。",
             "純利益 がプラスで確認できるため加点しています。",
             "営業利益 がプラスで確認できるため加点しています。",
             "研究開発費が確認でき、将来成長への投資が続いています。",
@@ -1016,25 +1022,25 @@
           ],
           "metrics": {
             "total_revenue": null,
-            "eps": 5.86,
+            "eps": 6.44,
             "net_income": 17087000000.0,
             "operating_income": 22444000000.0,
             "research_and_development": 10272000000.0,
-            "revenue_yoy_growth": 29.61,
-            "eps_yoy_growth": 54.46,
-            "revenue_yoy_growth_avg": 19.41,
-            "eps_yoy_growth_avg": 41.98,
+            "revenue_yoy_growth": 37.56,
+            "eps_yoy_growth": -24.76,
+            "revenue_yoy_growth_avg": 25.76,
+            "eps_yoy_growth_avg": 36.28,
             "revenue_growth_quarters": [
+              "2026-Q4",
               "2026-Q3",
               "2026-Q1",
-              "2025-Q4",
-              "2025-Q3"
+              "2025-Q4"
             ],
             "eps_growth_quarters": [
+              "2026-Q4",
               "2026-Q3",
               "2026-Q1",
-              "2025-Q4",
-              "2025-Q3"
+              "2025-Q4"
             ]
           }
         },
@@ -1077,10 +1083,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 18.345562,
-            "forward_pe": 9.867234,
+            "trailing_pe": 16.819876,
+            "forward_pe": 9.973823,
             "peg_ratio": 1.52,
-            "price_to_book": 4.041693,
+            "price_to_book": 4.0723333,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 42.86,
             "trailing_pe_peer_count": 15,
@@ -1110,7 +1116,7 @@
           "metrics": {
             "1M": -13.968888990330115,
             "3M": -24.393098435720457,
-            "6M": -42.327086782637544,
+            "6M": -42.32708207628975,
             "1Y": -42.473617469443845,
             "benchmark": "SPY",
             "benchmark_returns": {
@@ -1126,15 +1132,15 @@
               "1Y": -45.46
             },
             "latest_volume": 43994705.0,
-            "average_volume_30d": 37866783.5
+            "average_volume_30d": 37910803.5
           }
         },
         "News": {
-          "score": 14,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 3 件(純比率 +0.14)で、センチメントは 4.6 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 2 件(純比率 +0.56)で、センチメントは 6.2 点です。",
             "イベント後の平均株価反応が 9.37% とプラスです。"
           ],
           "evidence": [
@@ -1145,11 +1151,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
-            "negative_count": 3,
-            "sentiment_net_ratio": 0.14,
+            "positive_count": 7,
+            "negative_count": 2,
+            "sentiment_net_ratio": 0.56,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 2
           }
         }
       },
@@ -1269,10 +1275,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 14.420677,
-            "forward_pe": 10.049876,
+            "trailing_pe": 14.358289,
+            "forward_pe": 10.006397,
             "peg_ratio": 0.33,
-            "price_to_book": 3.1441288,
+            "price_to_book": 3.1305263,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 28.57,
             "trailing_pe_peer_count": 15,
@@ -1303,7 +1309,7 @@
             "1M": -25.69317029086263,
             "3M": -35.27788842755946,
             "6M": 0.2750393105726654,
-            "1Y": -37.74818425807736,
+            "1Y": -37.748169645801724,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -1326,7 +1332,7 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
             "イベント後の平均株価反応が -1.60% と弱く、注意が必要です。"
           ],
           "evidence": [
@@ -1337,11 +1343,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
+            "positive_count": 5,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 8
           }
         }
       },
@@ -1460,10 +1466,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 10.851396,
-            "forward_pe": 6.4356494,
+            "trailing_pe": 10.844006,
+            "forward_pe": 6.431267,
             "peg_ratio": 0.88,
-            "price_to_book": 6.3090315,
+            "price_to_book": 6.304735,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 7.14,
             "trailing_pe_peer_count": 15,
@@ -1517,8 +1523,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 1 件(純比率 +0.75)で、センチメントは 7.0 点です。",
-            "イベント後の平均株価反応が -1.97% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 1 件(純比率 +0.78)で、センチメントは 7.1 点です。",
+            "イベント後の平均株価反応が -1.79% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -1528,9 +1534,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 7,
+            "positive_count": 8,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.75,
+            "sentiment_net_ratio": 0.78,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -1652,10 +1658,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 11.633072,
-            "forward_pe": 12.166651,
+            "trailing_pe": 11.494488,
+            "forward_pe": 12.02171,
             "peg_ratio": 1.16,
-            "price_to_book": 5.209634,
+            "price_to_book": 5.147572,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 14.29,
             "trailing_pe_peer_count": 15,
@@ -1686,7 +1692,7 @@
             "1M": -13.833916177078809,
             "3M": -19.60038284089191,
             "6M": -30.200655823332717,
-            "1Y": -15.343407331785974,
+            "1Y": -15.343422130586932,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -1701,7 +1707,7 @@
               "1Y": -18.33
             },
             "latest_volume": 1247559.0,
-            "average_volume_30d": 13100911.966666667
+            "average_volume_30d": 13101305.3
           }
         },
         "News": {
@@ -1710,7 +1716,7 @@
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
             "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が -3.40% と弱く、注意が必要です。"
+            "イベント後の平均株価反応が -2.53% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -1724,7 +1730,7 @@
             "negative_count": 2,
             "sentiment_net_ratio": 0.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 8
           }
         }
       },
@@ -1740,7 +1746,7 @@
     {
       "ticker": "TXN",
       "company_name": "Texas Instruments Incorporated",
-      "total_score": 59,
+      "total_score": 57,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -1754,10 +1760,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 59.0,
+        "signal_rate": 57.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。",
+          "データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -1783,7 +1789,7 @@
           ],
           "metrics": {
             "total_revenue": null,
-            "eps": 7.71,
+            "eps": 7.63,
             "net_income": 5001000000.0,
             "operating_income": 6140000000.0,
             "research_and_development": 2083000000.0,
@@ -1844,10 +1850,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 34.09079,
-            "forward_pe": 22.326077,
+            "trailing_pe": 33.950195,
+            "forward_pe": 22.0033,
             "peg_ratio": 45.59,
-            "price_to_book": 12.522153,
+            "price_to_book": 12.341115,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 71.43,
             "trailing_pe_peer_count": 15,
@@ -1878,7 +1884,7 @@
             "1M": -13.425562894003185,
             "3M": 1.3246123861152048,
             "6M": -13.161092781486552,
-            "1Y": 49.68550846722678,
+            "1Y": 49.685521474557085,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -1897,12 +1903,12 @@
           }
         },
         "News": {
-          "score": 12,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。",
-            "イベント後の平均株価反応が 0.05% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
+            "イベント後の平均株価反応が -0.82% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -1912,11 +1918,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
-            "negative_count": 2,
-            "sentiment_net_ratio": 0.33,
+            "positive_count": 2,
+            "negative_count": 3,
+            "sentiment_net_ratio": -0.2,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -2027,7 +2033,7 @@
             "PER はセクター内 92.86 パーセンタイル / 母数 15 で、相対的な加点は抑えています。",
             "Forward PER はセクター内 60.00 パーセンタイル / 母数 16 で、中位レンジです。",
             "PEG はセクター内 42.86 パーセンタイル / 母数 15 で、中位レンジです。",
-            "PBR はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。",
+            "PBR はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -2036,10 +2042,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 55.395683,
-            "forward_pe": 16.02434,
+            "trailing_pe": 55.589928,
+            "forward_pe": 16.080528,
             "peg_ratio": 1.25,
-            "price_to_book": 6.1023936,
+            "price_to_book": 6.123791,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 92.86,
             "trailing_pe_peer_count": 15,
@@ -2047,7 +2053,7 @@
             "forward_pe_peer_count": 16,
             "peg_ratio_percentile": 42.86,
             "peg_ratio_peer_count": 15,
-            "price_to_book_percentile": 33.33,
+            "price_to_book_percentile": 40.0,
             "price_to_book_peer_count": 16
           }
         },
@@ -2085,7 +2091,7 @@
               "1Y": -58.45
             },
             "latest_volume": 3966381.0,
-            "average_volume_30d": 17453002.7
+            "average_volume_30d": 17453656.033333335
           }
         },
         "News": {
@@ -2093,7 +2099,7 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 6 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
             "イベント後の平均株価反応が -1.21% と弱く、注意が必要です。"
           ],
           "evidence": [
@@ -2104,11 +2110,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 6,
+            "positive_count": 7,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -2124,7 +2130,7 @@
     {
       "ticker": "AMAT",
       "company_name": "Applied Materials, Inc.",
-      "total_score": 58,
+      "total_score": 60,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -2138,10 +2144,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 58.0,
+        "signal_rate": 60.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。",
+          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2229,10 +2235,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 23.242474,
-            "forward_pe": 11.782121,
+            "trailing_pe": 22.9897,
+            "forward_pe": 11.653984,
             "peg_ratio": 1.62,
-            "price_to_book": 8.876112,
+            "price_to_book": 8.77958,
             "sector_peer_count": 16,
             "trailing_pe_percentile": 57.14,
             "trailing_pe_peer_count": 15,
@@ -2263,7 +2269,7 @@
             "1M": -20.590392236443968,
             "3M": -29.170252146781312,
             "6M": -48.167601484566354,
-            "1Y": 13.908099212201877,
+            "1Y": 13.90808573338428,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -2282,12 +2288,12 @@
           }
         },
         "News": {
-          "score": 5,
+          "score": 7,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 5 件(純比率 -0.67)で、センチメントは 1.3 点です。",
-            "イベント後の平均株価反応が -2.33% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。",
+            "イベント後の平均株価反応が -1.54% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -2297,11 +2303,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 5,
-            "sentiment_net_ratio": -0.67,
+            "positive_count": 3,
+            "negative_count": 4,
+            "sentiment_net_ratio": -0.14,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 8
           }
         }
       },
@@ -2317,24 +2323,25 @@
     {
       "ticker": "GOOGL",
       "company_name": "Alphabet Inc.",
-      "total_score": 55,
+      "total_score": 54,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 90.0,
+        "completeness_score": 85.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 2 件です。",
+          "欠損または計算不可の項目数は 3 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 55.0,
+        "signal_rate": 54.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。",
+          "データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2423,10 +2430,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 13.878851,
-            "forward_pe": 17.250387,
+            "trailing_pe": 13.711227,
+            "forward_pe": 17.042044,
             "peg_ratio": 0.47,
-            "price_to_book": 4.9543304,
+            "price_to_book": 4.8944936,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 33.33,
             "trailing_pe_peer_count": 10,
@@ -2472,30 +2479,32 @@
               "1Y": -16.74
             },
             "latest_volume": 5419985.0,
-            "average_volume_30d": 36381332.833333336
+            "average_volume_30d": 36384032.833333336
           }
         },
         "News": {
-          "score": 11,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が -0.21% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "positive_count": 4,
+            "negative_count": 2,
+            "sentiment_net_ratio": 0.33,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -2511,24 +2520,25 @@
     {
       "ticker": "META",
       "company_name": "Meta Platforms, Inc.",
-      "total_score": 64,
+      "total_score": 62,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 95.0,
+        "completeness_score": 90.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 1 件です。",
+          "欠損または計算不可の項目数は 2 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 64.0,
+        "signal_rate": 62.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。",
+          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2615,10 +2625,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 22.856874,
-            "forward_pe": 18.840637,
+            "trailing_pe": 22.440123,
+            "forward_pe": 18.497112,
             "peg_ratio": 1.41,
-            "price_to_book": 6.2865143,
+            "price_to_book": 6.1718917,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 77.78,
             "trailing_pe_peer_count": 10,
@@ -2649,7 +2659,7 @@
             "1M": 4.633513868748488,
             "3M": -0.2015907913936602,
             "6M": 11.952918654946169,
-            "1Y": 4.574494591416305,
+            "1Y": 4.574504540141672,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -2664,30 +2674,32 @@
               "1Y": 1.59
             },
             "latest_volume": 3951872.0,
-            "average_volume_30d": 15803259.066666666
+            "average_volume_30d": 15803939.066666666
           }
         },
         "News": {
-          "score": 13,
+          "score": 11,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が 1.20% とプラスです。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
+            "positive_count": 3,
             "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "sentiment_net_ratio": 0.5,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -2703,7 +2715,7 @@
     {
       "ticker": "NFLX",
       "company_name": "Netflix, Inc.",
-      "total_score": 50,
+      "total_score": 48,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -2717,10 +2729,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 50.0,
+        "signal_rate": 48.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。",
+          "データが確認できた 100 点満点のうち 48 点を獲得し、シグナル充足率は 48.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -2807,10 +2819,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 16.810694,
-            "forward_pe": 15.479832,
+            "trailing_pe": 16.927746,
+            "forward_pe": 15.587617,
             "peg_ratio": 0.67,
-            "price_to_book": 8.155497,
+            "price_to_book": 8.212283,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 66.67,
             "trailing_pe_peer_count": 10,
@@ -2856,15 +2868,15 @@
               "1Y": -41.83
             },
             "latest_volume": 9382119.0,
-            "average_volume_30d": 37476473.96666667
+            "average_volume_30d": 37478677.3
           }
         },
         "News": {
-          "score": 9,
+          "score": 7,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
             "イベント後の平均株価反応が -2.02% と弱く、注意が必要です。"
           ],
           "evidence": [
@@ -2875,11 +2887,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 4,
+            "positive_count": 1,
             "negative_count": 2,
-            "sentiment_net_ratio": 0.33,
+            "sentiment_net_ratio": -0.33,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 6
           }
         }
       },
@@ -2895,7 +2907,7 @@
     {
       "ticker": "DIS",
       "company_name": "The Walt Disney Company",
-      "total_score": 63,
+      "total_score": 61,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -2909,10 +2921,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 63.0,
+        "signal_rate": 61.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。",
+          "データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3000,10 +3012,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 23.333923,
-            "forward_pe": 15.307263,
+            "trailing_pe": 23.040852,
+            "forward_pe": 15.1150055,
             "peg_ratio": 0.61,
-            "price_to_book": 2.0423489,
+            "price_to_book": 2.0166972,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 88.89,
             "trailing_pe_peer_count": 10,
@@ -3034,7 +3046,7 @@
             "1M": 10.48331511650009,
             "3M": 22.854476088632776,
             "6M": 30.775244350114058,
-            "1Y": 19.485046203763712,
+            "1Y": 19.485037917037477,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -3053,12 +3065,12 @@
           }
         },
         "News": {
-          "score": 13,
+          "score": 11,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
-            "イベント後の平均株価反応が -0.28% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。",
+            "イベント後の平均株価反応が -0.58% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3069,10 +3081,10 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 3,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.5,
+            "negative_count": 3,
+            "sentiment_net_ratio": 0.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 8
           }
         }
       },
@@ -3088,7 +3100,7 @@
     {
       "ticker": "CMCSA",
       "company_name": "Comcast Corporation",
-      "total_score": 62,
+      "total_score": 61,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -3102,10 +3114,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 62.0,
+        "signal_rate": 61.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。",
+          "データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3193,10 +3205,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 8.251582,
-            "forward_pe": 7.3859744,
+            "trailing_pe": 8.161392,
+            "forward_pe": 7.300076,
             "peg_ratio": 25.86,
-            "price_to_book": 1.0001535,
+            "price_to_book": 0.9892218,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 0,
             "trailing_pe_peer_count": 10,
@@ -3227,7 +3239,7 @@
             "1M": 3.676467578181205,
             "3M": 11.632811399955497,
             "6M": 13.48859425708073,
-            "1Y": 7.687712804670775,
+            "1Y": 7.687704325145692,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -3246,12 +3258,12 @@
           }
         },
         "News": {
-          "score": 13,
+          "score": 12,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。",
-            "イベント後の平均株価反応が -0.56% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
+            "イベント後の平均株価反応が -0.37% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3262,8 +3274,8 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 3,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.5,
+            "negative_count": 2,
+            "sentiment_net_ratio": 0.2,
             "event_count": 10,
             "events_with_price_reaction": 10
           }
@@ -3281,7 +3293,7 @@
     {
       "ticker": "TMUS",
       "company_name": "T-Mobile US, Inc.",
-      "total_score": 53,
+      "total_score": 54,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -3295,10 +3307,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 53.0,
+        "signal_rate": 54.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
+          "データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3386,10 +3398,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 15.200096,
-            "forward_pe": 11.082044,
+            "trailing_pe": 15.029894,
+            "forward_pe": 10.9579525,
             "peg_ratio": 0.49,
-            "price_to_book": 2.9752915,
+            "price_to_book": 2.9419758,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 55.56,
             "trailing_pe_peer_count": 10,
@@ -3420,7 +3432,7 @@
             "1M": -6.598935203239146,
             "3M": -9.942635039467453,
             "6M": -13.402455252691928,
-            "1Y": -17.355348627041614,
+            "1Y": -17.35535523891365,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -3439,12 +3451,12 @@
           }
         },
         "News": {
-          "score": 14,
+          "score": 15,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。",
-            "イベント後の平均株価反応が -0.20% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -0.11% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -3455,10 +3467,10 @@
           "metrics": {
             "news_count": 10,
             "positive_count": 5,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.67,
+            "negative_count": 0,
+            "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -3474,24 +3486,25 @@
     {
       "ticker": "AMZN",
       "company_name": "Amazon.com, Inc.",
-      "total_score": 72,
+      "total_score": 74,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 90.0,
+        "completeness_score": 85.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 2 件です。",
+          "欠損または計算不可の項目数は 3 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Strong",
-        "signal_rate": 72.0,
+        "signal_rate": 74.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 72 点を獲得し、シグナル充足率は 72.0% です。",
+          "データが確認できた 100 点満点のうち 74 点を獲得し、シグナル充足率は 74.0% です。",
           "シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3519,7 +3532,7 @@
           ],
           "metrics": {
             "total_revenue": null,
-            "eps": 12.57,
+            "eps": 12.37,
             "net_income": 77670000000.0,
             "operating_income": 79975000000.0,
             "research_and_development": null,
@@ -3580,10 +3593,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 20.238663,
-            "forward_pe": 23.272514,
+            "trailing_pe": 20.280518,
+            "forward_pe": 22.94959,
             "peg_ratio": 0.55,
-            "price_to_book": 4.4822664,
+            "price_to_book": 4.4200716,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 33.33,
             "trailing_pe_peer_count": 10,
@@ -3629,30 +3642,32 @@
               "1Y": 9.58
             },
             "latest_volume": 8731800.0,
-            "average_volume_30d": 44213130.0
+            "average_volume_30d": 44216380.0
           }
         },
         "News": {
-          "score": 11,
+          "score": 13,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。",
-            "イベント後の平均株価反応が 0.52% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
-            "negative_count": 1,
-            "sentiment_net_ratio": 0.0,
+            "positive_count": 4,
+            "negative_count": 0,
+            "sentiment_net_ratio": 1.0,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -3668,24 +3683,25 @@
     {
       "ticker": "TSLA",
       "company_name": "Tesla, Inc.",
-      "total_score": 60,
+      "total_score": 53,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
-        "completeness_score": 95.0,
+        "completeness_score": 90.0,
         "reasons": [
           "利用可能な主要データ領域は5領域中 5 領域です。",
-          "欠損または計算不可の項目数は 1 件です。",
+          "欠損または計算不可の項目数は 2 件です。",
           "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+          "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
           "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
         ]
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 60.0,
+        "signal_rate": 53.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。",
+          "データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -3773,10 +3789,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 409.81668,
-            "forward_pe": 170.36337,
+            "trailing_pe": 406.86667,
+            "forward_pe": 169.13704,
             "peg_ratio": 35.74,
-            "price_to_book": 16.328802,
+            "price_to_book": 16.211264,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 100,
             "trailing_pe_peer_count": 10,
@@ -3822,30 +3838,32 @@
               "1Y": -22.58
             },
             "latest_volume": 14613156.0,
-            "average_volume_30d": 35692755.2
+            "average_volume_30d": 35695488.53333333
           }
         },
         "News": {
-          "score": 17,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が 1.78% とプラスです。"
+            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。",
+            "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
           ],
           "evidence": [
             "News",
             "Events",
             "Knowledge"
           ],
-          "missing_data": [],
+          "missing_data": [
+            "event_price_reaction"
+          ],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
-            "negative_count": 0,
-            "sentiment_net_ratio": 1.0,
+            "positive_count": 2,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.33,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 0
           }
         }
       },
@@ -3965,10 +3983,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 23.253126,
-            "forward_pe": 21.375387,
+            "trailing_pe": 22.940279,
+            "forward_pe": 21.087803,
             "peg_ratio": 239.93,
-            "price_to_book": 18.428453,
+            "price_to_book": 18.180517,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 55.56,
             "trailing_pe_peer_count": 10,
@@ -3999,7 +4017,7 @@
             "1M": -3.3356320700911506,
             "3M": 11.435513106751943,
             "6M": 0.7276607569283878,
-            "1Y": -4.246688501883733,
+            "1Y": -4.246705213974544,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -4022,8 +4040,8 @@
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
-            "イベント後の平均株価反応が -1.76% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。",
+            "イベント後の平均株価反応が -1.63% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -4033,7 +4051,7 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 2,
+            "positive_count": 4,
             "negative_count": 0,
             "sentiment_net_ratio": 1.0,
             "event_count": 10,
@@ -4053,7 +4071,7 @@
     {
       "ticker": "MCD",
       "company_name": "McDonald's Corporation",
-      "total_score": 50,
+      "total_score": 51,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -4067,10 +4085,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 50.0,
+        "signal_rate": 51.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。",
+          "データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -4096,7 +4114,7 @@
           ],
           "metrics": {
             "total_revenue": null,
-            "eps": 12.64,
+            "eps": 12.43,
             "net_income": 8563000000.0,
             "operating_income": 12394000000.0,
             "research_and_development": null,
@@ -4148,7 +4166,7 @@
             "PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
             "Forward PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PEG はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。",
-            "PBR は -585.76 で、指標がマイナスのため加点対象外です。",
+            "PBR は -581.71 で、指標がマイナスのため加点対象外です。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -4157,10 +4175,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 22.52215,
-            "forward_pe": 20.860353,
+            "trailing_pe": 22.744165,
+            "forward_pe": 20.72549,
             "peg_ratio": 4.18,
-            "price_to_book": -585.7613,
+            "price_to_book": -581.7078,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 44.44,
             "trailing_pe_peer_count": 10,
@@ -4210,12 +4228,12 @@
           }
         },
         "News": {
-          "score": 12,
+          "score": 13,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
-            "イベント後の平均株価反応が -0.30% と中立圏です。"
+            "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。",
+            "イベント後の平均株価反応が -0.99% と中立圏です。"
           ],
           "evidence": [
             "News",
@@ -4225,11 +4243,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
+            "positive_count": 5,
             "negative_count": 2,
-            "sentiment_net_ratio": 0.2,
+            "sentiment_net_ratio": 0.43,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -4245,7 +4263,7 @@
     {
       "ticker": "NKE",
       "company_name": "NIKE, Inc.",
-      "total_score": 48,
+      "total_score": 50,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -4259,10 +4277,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 48.0,
+        "signal_rate": 50.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 48 点を獲得し、シグナル充足率は 48.0% です。",
+          "データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -4338,7 +4356,7 @@
           "score": 13,
           "max_score": 20,
           "reasons": [
-            "PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
+            "PER はセクター内 0.00 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "Forward PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
             "PEG はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。",
             "PBR はセクター内 0.00 パーセンタイル / 母数 5 で、相対的に割安寄りです。",
@@ -4350,12 +4368,12 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 16.317932,
-            "forward_pe": 24.772678,
+            "trailing_pe": 16.25,
+            "forward_pe": 24.66955,
             "peg_ratio": 5.72,
-            "price_to_book": 3.3071516,
+            "price_to_book": 3.293384,
             "sector_peer_count": 10,
-            "trailing_pe_percentile": 11.11,
+            "trailing_pe_percentile": 0,
             "trailing_pe_peer_count": 10,
             "forward_pe_percentile": 77.78,
             "forward_pe_peer_count": 10,
@@ -4384,7 +4402,7 @@
             "1M": -9.639259516923913,
             "3M": -4.057999770312887,
             "6M": -22.97469319881991,
-            "1Y": -47.7768572882229,
+            "1Y": -47.77685115760412,
             "benchmark": "SPY",
             "benchmark_returns": {
               "1M": -7.92,
@@ -4403,12 +4421,12 @@
           }
         },
         "News": {
-          "score": 7,
+          "score": 9,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。",
-            "イベント後の平均株価反応が -1.41% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
+            "イベント後の平均株価反応が -1.68% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -4418,11 +4436,11 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 1,
+            "positive_count": 3,
             "negative_count": 2,
-            "sentiment_net_ratio": -0.33,
+            "sentiment_net_ratio": 0.2,
             "event_count": 10,
-            "events_with_price_reaction": 10
+            "events_with_price_reaction": 9
           }
         }
       },
@@ -4438,7 +4456,7 @@
     {
       "ticker": "LOW",
       "company_name": "Lowe's Companies, Inc.",
-      "total_score": 45,
+      "total_score": 46,
       "max_score": 100,
       "confidence": {
         "level": "Medium",
@@ -4452,10 +4470,10 @@
       },
       "signal_strength": {
         "level": "Moderate",
-        "signal_rate": 45.0,
+        "signal_rate": 46.0,
         "evaluated_max_score": 100,
         "reasons": [
-          "データが確認できた 100 点満点のうち 45 点を獲得し、シグナル充足率は 45.0% です。",
+          "データが確認できた 100 点満点のうち 46 点を獲得し、シグナル充足率は 46.0% です。",
           "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
         ]
       },
@@ -4533,7 +4551,7 @@
             "PER はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "Forward PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。",
             "PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。",
-            "PBR は -19.35 で、指標がマイナスのため加点対象外です。",
+            "PBR は -18.98 で、指標がマイナスのため加点対象外です。",
             "バリュエーションは割安判断ではなく、追加調査のための相対評価です。"
           ],
           "evidence": [
@@ -4542,10 +4560,10 @@
           ],
           "missing_data": [],
           "metrics": {
-            "trailing_pe": 18.53943,
-            "forward_pe": 17.51684,
+            "trailing_pe": 18.182886,
+            "forward_pe": 17.179962,
             "peg_ratio": 29.85,
-            "price_to_book": -19.34775,
+            "price_to_book": -18.975662,
             "sector_peer_count": 10,
             "trailing_pe_percentile": 22.22,
             "trailing_pe_peer_count": 10,
@@ -4595,12 +4613,12 @@
           }
         },
         "News": {
-          "score": 9,
+          "score": 10,
           "max_score": 20,
           "reasons": [
             "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-            "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。",
-            "イベント後の平均株価反応が -1.58% と弱く、注意が必要です。"
+            "ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。",
+            "イベント後の平均株価反応が -1.63% と弱く、注意が必要です。"
           ],
           "evidence": [
             "News",
@@ -4610,9 +4628,9 @@
           "missing_data": [],
           "metrics": {
             "news_count": 10,
-            "positive_count": 3,
-            "negative_count": 2,
-            "sentiment_net_ratio": 0.2,
+            "positive_count": 4,
+            "negative_count": 1,
+            "sentiment_net_ratio": 0.6,
             "event_count": 10,
             "events_with_price_reaction": 10
           }

@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 64 / 100
+- Total Score: 65 / 100
 - Confidence: Medium
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ Medium
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -36,10 +36,10 @@ Moderate
 
 理由
 
-- revenue_growth(直近4四半期平均) は 19.41% で、+15%以上の成長です。
-- eps_growth(直近4四半期平均) は 41.98% で、+30%以上の高成長です。
+- revenue_growth(直近4四半期平均) は 25.76% で、+15%以上の成長です。
+- eps_growth(直近4四半期平均) は 36.28% で、+30%以上の高成長です。
 - revenue_growth は直近四半期が前四半期より +7.95pt 高く、成長の加速がみられます。
-- eps_growth は直近四半期が前四半期より +29.95pt 高く、成長の加速がみられます。
+- eps_growth は直近四半期が前四半期より -79.22pt 低く、成長の減速に注意が必要です。
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
@@ -53,16 +53,16 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 5.8600
+- eps: 6.4400
 - net_income: 17,087,000,000.0000
 - operating_income: 22,444,000,000.0000
 - research_and_development: 10,272,000,000.0000
-- revenue_yoy_growth: 29.6100
-- eps_yoy_growth: 54.4600
-- revenue_yoy_growth_avg: 19.4100
-- eps_yoy_growth_avg: 41.9800
-- revenue_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
-- eps_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
+- revenue_yoy_growth: 37.5600
+- eps_yoy_growth: -24.7600
+- revenue_yoy_growth_avg: 25.7600
+- eps_yoy_growth_avg: 36.2800
+- revenue_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q1', '2025-Q4']
+- eps_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q1', '2025-Q4']
 
 欠損・計算不可
 
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 18.3456
-- forward_pe: 9.8672
+- trailing_pe: 16.8199
+- forward_pe: 9.9738
 - peg_ratio: 1.5200
-- price_to_book: 4.0417
+- price_to_book: 4.0723
 - sector_peer_count: 16
 - trailing_pe_percentile: 42.8600
 - trailing_pe_peer_count: 15
@@ -153,16 +153,16 @@ Evidence
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': -6.05, '3M': -16.74, '6M': -35.37, '1Y': -45.46}
 - latest_volume: 43,994,705.0000
-- average_volume_30d: 37,866,783.5000
+- average_volume_30d: 37,910,803.5000
 
 ## News
 
-14点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 3 件(純比率 +0.14)で、センチメントは 4.6 点です。
+- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 2 件(純比率 +0.56)で、センチメントは 6.2 点です。
 - イベント後の平均株価反応が 9.37% とプラスです。
 
 Evidence
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 3
-- sentiment_net_ratio: 0.1400
+- positive_count: 7
+- negative_count: 2
+- sentiment_net_ratio: 0.5600
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 2
 
 ## Note
 

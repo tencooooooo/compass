@@ -4,11 +4,11 @@
 
 ## Overview
 
-- 生成日時: 2026-12-15T10:53:09.393498-05:00
+- 生成日時: 2026-12-16T04:41:01.074822-05:00
 - 対象期間: 1w, 1m, 3m, 6m, 1y
-- 検証対象数: 5170
+- 検証対象数: 5230
 - 期間完了済み: 2277
-- 期間未完了: 2893
+- 期間未完了: 2953
 - ベンチマーク: SPY
 - 平均騰落率(期間完了分): -1.40%
 - ユニーク銘柄数(期間完了分): 21
@@ -21,7 +21,7 @@
 - Good: 228
 - Neutral: 240
 - Poor: 1055
-- Pending(期間未完了): 2893
+- Pending(期間未完了): 2953
 
 ## Validation Table
 
@@ -295,7 +295,7 @@
 | GOOGL | 1m | 73 | -0.38% | -3.22% | -6.31% | -1.58% | Poor | Yes | High | N/A |
 | GOOGL | 1w | 73 | -1.23% | -1.10% | -4.38% | -3.17% | Poor | Yes | High | N/A |
 | GOOGL | 1y | 73 | -25.77% | -18.40% | -34.57% | -24.74% | Neutral | No | High | N/A |
-| GOOGL | 3m | 73 | -2.28% | -5.93% | -3.25% | -3.29% | Poor | Yes | High | N/A |
+| GOOGL | 3m | 73 | -2.27% | -5.93% | -3.25% | -3.29% | Poor | Yes | High | N/A |
 | GOOGL | 6m | 73 | -25.77% | -18.40% | -34.57% | -24.74% | Neutral | No | High | N/A |
 | META | 1m | 66 | -5.79% | -8.63% | -12.32% | -6.98% | Poor | Yes | High | N/A |
 | META | 1w | 66 | 5.24% | 5.37% | 2.81% | 3.30% | Excellent | Yes | High | N/A |
@@ -1157,7 +1157,7 @@
 | NVDA | 1y | 74 | -44.64% | -35.38% | -30.86% | -27.26% | Neutral | No | High | Strong |
 | NVDA | 3m | 74 | -28.86% | -25.52% | -24.16% | -17.73% | Poor | Yes | High | Strong |
 | NVDA | 6m | 74 | -44.64% | -35.38% | -30.86% | -27.26% | Neutral | No | High | Strong |
-| QCOM | 1m | 66 | 18.45% | 19.08% | 14.53% | 17.13% | Excellent | Yes | High | Strong |
+| QCOM | 1m | 66 | 18.44% | 19.08% | 14.53% | 17.13% | Excellent | Yes | High | Strong |
 | QCOM | 1w | 66 | 0.23% | 0.43% | 0.57% | 2.32% | Neutral | Yes | High | Strong |
 | QCOM | 1y | 66 | -6.72% | 2.54% | 9.59% | 10.66% | Neutral | No | High | Strong |
 | QCOM | 3m | 66 | 5.77% | 9.12% | 12.78% | 16.91% | Excellent | Yes | High | Strong |
@@ -5197,6 +5197,66 @@
 | TXN | 1y | 68 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
 | TXN | 3m | 68 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
 | TXN | 6m | 68 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AAPL | 1m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AAPL | 1w | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AAPL | 1y | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AAPL | 3m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AAPL | 6m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMAT | 1m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| AMAT | 1w | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| AMAT | 1y | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| AMAT | 3m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| AMAT | 6m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| AMD | 1m | 71 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMD | 1w | 71 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMD | 1y | 71 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMD | 3m | 71 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMD | 6m | 71 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMZN | 1m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMZN | 1w | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMZN | 1y | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMZN | 3m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AMZN | 6m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AVGO | 1m | 78 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AVGO | 1w | 78 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AVGO | 1y | 78 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AVGO | 3m | 78 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| AVGO | 6m | 78 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| CMCSA | 1m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CMCSA | 1w | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CMCSA | 1y | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CMCSA | 3m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CMCSA | 6m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CRM | 1m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CRM | 1w | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CRM | 1y | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CRM | 3m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| CRM | 6m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| DIS | 1m | 66 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| DIS | 1w | 66 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| DIS | 1y | 66 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| DIS | 3m | 66 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| DIS | 6m | 66 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| META | 1m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| META | 1w | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| META | 1y | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| META | 3m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| META | 6m | 69 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Strong |
+| MSFT | 1m | 60 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| MSFT | 1w | 60 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| MSFT | 1y | 60 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| MSFT | 3m | 60 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| MSFT | 6m | 60 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| ORCL | 1m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| ORCL | 1w | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| ORCL | 1y | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| ORCL | 3m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| ORCL | 6m | 61 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| TXN | 1m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| TXN | 1w | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| TXN | 1y | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| TXN | 3m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
+| TXN | 6m | 62 | 0.00% | 0.00% | 0.00% | 0.00% | Neutral | No | Medium | Moderate |
 
 ## 良かった特徴
 

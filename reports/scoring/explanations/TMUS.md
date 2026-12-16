@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: T-Mobile US, Inc.
-- Total Score: 53 / 100
+- Total Score: 54 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
+- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 15.2001
-- forward_pe: 11.0820
+- trailing_pe: 15.0299
+- forward_pe: 10.9580
 - peg_ratio: 0.4900
-- price_to_book: 2.9753
+- price_to_book: 2.9420
 - sector_peer_count: 10
 - trailing_pe_percentile: 55.5600
 - trailing_pe_peer_count: 10
@@ -148,7 +148,7 @@ Evidence
 - 1M: -6.5989
 - 3M: -9.9426
 - 6M: -13.4025
-- 1Y: -17.3553
+- 1Y: -17.3554
 - benchmark: SPY
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': 1.32, '3M': -2.29, '6M': -6.45, '1Y': -20.34}
@@ -157,13 +157,13 @@ Evidence
 
 ## News
 
-14点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
-- イベント後の平均株価反応が -0.20% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.11% と中立圏です。
 
 Evidence
 
@@ -175,10 +175,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 5
-- negative_count: 1
-- sentiment_net_ratio: 0.6700
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

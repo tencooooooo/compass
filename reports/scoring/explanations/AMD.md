@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 62 / 100
+- Total Score: 61 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 87.4936
-- forward_pe: 23.2117
+- trailing_pe: 88.8440
+- forward_pe: 23.5700
 - peg_ratio: 11.5400
-- price_to_book: 9.8192
+- price_to_book: 9.9707
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -153,16 +153,16 @@ Evidence
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': -15.31, '3M': -12.34, '6M': -12.22, '1Y': 91.53}
 - latest_volume: 6,886,344.0000
-- average_volume_30d: 38,897,848.1333
+- average_volume_30d: 38,901,288.1333
 
 ## News
 
-15点
+14点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 1 件(純比率 +0.78)で、センチメントは 7.1 点です。
 - イベント後の平均株価反応が 0.37% と中立圏です。
 
 Evidence
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 8
+- negative_count: 1
+- sentiment_net_ratio: 0.7800
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 5
 
 ## Note
 

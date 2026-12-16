@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-15T15:45:33+00:00 / MSFT / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
-- 2026-12-15T15:45:33+00:00 / AVGO / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
-- 2026-12-15T15:45:33+00:00 / ORCL / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
-- 2026-12-15T15:45:33+00:00 / GOOGL / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
-- 2026-12-15T15:45:33+00:00 / META / Reuters: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up
+- 2026-12-16T09:36:40+00:00 / NVDA / Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises
+- 2026-12-16T09:30:02+00:00 / NVDA / Motley Fool: Should You 投資判断表現 AI Stocks for 2027? 1 Reason For and 1 Reason Against
+- 2026-12-16T09:26:01+00:00 / AVGO / Motley Fool: Why Broadcom Is a Top AI Stock for 2027
+- 2026-12-16T09:07:51+00:00 / AMZN / Retail Insight Network: Amazon expands 30-minute delivery service to 300 US locations
+- 2026-12-16T09:07:02+00:00 / MSFT / Motley Fool: Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.
 
 ### 注目イベント
 
-- 2026-12-15T15:45:33+00:00 / ORCL: S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up (株価反応: 9.37%, 出来高: 43.99M)
-- 2026-12-15T15:42:00+00:00 / ORCL: RedStone Tests Quantum-Resistant Data Feeds for BlackRock’s BUIDL Fund (株価反応: 9.37%, 出来高: 43.99M)
-- 2026-12-15T15:38:19+00:00 / ORCL: OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia (株価反応: 9.37%, 出来高: 43.99M)
-- 2026-12-15T15:35:00+00:00 / ORCL: Cybersecurity Is Defying the Tech 投資判断表現-Off: 3 Ways to Play It in 2027 (株価反応: 9.37%, 出来高: 43.99M)
-- 2026-12-15T15:28:15+00:00 / ORCL: Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T14:16:49+00:00 / ORCL: Chip stocks attempt comeback as Oracle earnings beat lifts AI trade (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-15T09:30:33+00:00 / ORCL: Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets (株価反応: 9.37%, 出来高: 43.99M)
+- 2026-12-14T19:58:38+00:00 / TXN: Citi’s top semiconductor stock picks for 2027 (株価反応: -5.08%, 出来高: 6.76M)
+- 2026-12-14T14:50:00+00:00 / TXN: Ideal Power appoints former onsemi CEO Keith Jackson to board (株価反応: -5.08%, 出来高: 6.76M)
+- 2026-12-14T14:21:02+00:00 / TXN: 1 Reason Texas Instruments Stock Could Outperform in 2027 (株価反応: -5.08%, 出来高: 6.76M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 57.83 | 16.72 | 11.85 | -0.69% | 60 |
-| Consumer Cyclical | 6 | 54.17 | 85.11 | 9.09 | -3.41% | 60 |
-| Technology | 12 | 59.83 | 30.44 | 10.10 | -16.93% | 120 |
+| Communication Services | 6 | 56.67 | 16.55 | 11.85 | -0.69% | 60 |
+| Consumer Cyclical | 6 | 54.00 | 84.54 | 9.02 | -3.41% | 60 |
+| Technology | 12 | 60.08 | 30.32 | 10.14 | -16.93% | 120 |
 
 ## 市場トレンド
 

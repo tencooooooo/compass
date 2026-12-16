@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 11.6331
-- forward_pe: 12.1667
+- trailing_pe: 11.4945
+- forward_pe: 12.0217
 - peg_ratio: 1.1600
-- price_to_book: 5.2096
+- price_to_book: 5.1476
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
@@ -152,7 +152,7 @@ Evidence
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': -5.91, '3M': -11.95, '6M': -23.24, '1Y': -18.33}
 - latest_volume: 1,247,559.0000
-- average_volume_30d: 13,100,911.9667
+- average_volume_30d: 13,101,305.3000
 
 ## News
 
@@ -162,7 +162,7 @@ Evidence
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -3.40% と弱く、注意が必要です。
+- イベント後の平均株価反応が -2.53% と弱く、注意が必要です。
 
 Evidence
 
@@ -177,7 +177,7 @@ Evidence
 - negative_count: 2
 - sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 8
 
 ## Note
 

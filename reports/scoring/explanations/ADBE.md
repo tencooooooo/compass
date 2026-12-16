@@ -110,10 +110,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 10.8514
-- forward_pe: 6.4356
+- trailing_pe: 10.8440
+- forward_pe: 6.4313
 - peg_ratio: 0.8800
-- price_to_book: 6.3090
+- price_to_book: 6.3047
 - sector_peer_count: 16
 - trailing_pe_percentile: 7.1400
 - trailing_pe_peer_count: 15
@@ -160,8 +160,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 1 件(純比率 +0.75)で、センチメントは 7.0 点です。
-- イベント後の平均株価反応が -1.97% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 1 件(純比率 +0.78)で、センチメントは 7.1 点です。
+- イベント後の平均株価反応が -1.79% と弱く、注意が必要です。
 
 Evidence
 
@@ -172,9 +172,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 7
+- positive_count: 8
 - negative_count: 1
-- sentiment_net_ratio: 0.7500
+- sentiment_net_ratio: 0.7800
 - event_count: 10
 - events_with_price_reaction: 10
 

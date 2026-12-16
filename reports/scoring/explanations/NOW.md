@@ -101,7 +101,7 @@ Evidence
 - PER はセクター内 92.86 パーセンタイル / 母数 15 で、相対的な加点は抑えています。
 - Forward PER はセクター内 60.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 42.86 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 33.33 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 55.3957
-- forward_pe: 16.0243
+- trailing_pe: 55.5899
+- forward_pe: 16.0805
 - peg_ratio: 1.2500
-- price_to_book: 6.1024
+- price_to_book: 6.1238
 - sector_peer_count: 16
 - trailing_pe_percentile: 92.8600
 - trailing_pe_peer_count: 15
@@ -122,7 +122,7 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 42.8600
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 33.3300
+- price_to_book_percentile: 40.0000
 - price_to_book_peer_count: 16
 
 ## Momentum
@@ -152,7 +152,7 @@ Evidence
 - benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
 - excess_returns: {'1M': -16.72, '3M': -37.24, '6M': -17.0, '1Y': -58.45}
 - latest_volume: 3,966,381.0000
-- average_volume_30d: 17,453,002.7000
+- average_volume_30d: 17,453,656.0333
 
 ## News
 
@@ -161,7 +161,7 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 6 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
 - イベント後の平均株価反応が -1.21% と弱く、注意が必要です。
 
 Evidence
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 6
+- positive_count: 7
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 9
 
 ## Note
 

@@ -4,10 +4,10 @@
 
 ## Overview
 
-- 生成日時: 2026-12-15T10:53:57.401785-05:00
-- Validation件数: 5170
+- 生成日時: 2026-12-16T04:41:46.973900-05:00
+- Validation件数: 5230
 - 完了済みValidation: 2277
-- 未完了Validation: 2893
+- 未完了Validation: 2953
 - 成功率: 43.13%
 - 失敗率: 46.33%
 - Result Counts(期間完了分): {'Excellent': 754, 'Poor': 1055, 'Neutral': 240, 'Good': 228}
@@ -18,7 +18,7 @@
 | --- | --- | --- | --- | --- |
 | Excellent | 754 | 754 | 100.00% | 0.00% |
 | Good | 228 | 228 | 100.00% | 0.00% |
-| Neutral | 3133 | 240 | 0.00% | 0.00% |
+| Neutral | 3193 | 240 | 0.00% | 0.00% |
 | Poor | 1055 | 1055 | 0.00% | 100.00% |
 
 ## Score Accuracy
@@ -26,8 +26,8 @@
 | Score Bucket | Total | Completed | Result Counts |
 | --- | --- | --- | --- |
 | High Score (75+) | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
-| Mid Score (60-74) | 3075 | 1334 | {'Excellent': 464, 'Good': 133, 'Neutral': 145, 'Poor': 592, 'Unknown': 0, 'Pending': 1741} |
-| Low Score (<60) | 2095 | 943 | {'Excellent': 290, 'Good': 95, 'Neutral': 95, 'Poor': 463, 'Unknown': 0, 'Pending': 1152} |
+| Mid Score (60-74) | 3325 | 1430 | {'Excellent': 486, 'Good': 137, 'Neutral': 147, 'Poor': 660, 'Unknown': 0, 'Pending': 1895} |
+| Low Score (<60) | 1905 | 847 | {'Excellent': 268, 'Good': 91, 'Neutral': 93, 'Poor': 395, 'Unknown': 0, 'Pending': 1058} |
 | Unknown | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
 
 ## Confidence Accuracy
@@ -35,7 +35,7 @@
 | Confidence | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
 | High | 2785 | 1347 | 48.70% | 42.61% | 117 |
-| Medium | 2385 | 930 | 35.05% | 51.72% | 123 |
+| Medium | 2445 | 930 | 35.05% | 51.72% | 123 |
 
 ## Signal Strength Accuracy
 
@@ -43,23 +43,23 @@ Confidence(データ充足度)と分離したシグナル強度別の成績で�
 
 | Signal Strength | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
-| Strong | 3845 | 1660 | 41.27% | 48.01% | 178 |
-| Moderate | 865 | 341 | 45.75% | 43.99% | 35 |
+| Strong | 3875 | 1660 | 41.27% | 48.01% | 178 |
+| Moderate | 895 | 341 | 45.75% | 43.99% | 35 |
 | Unknown | 460 | 276 | 51.09% | 39.13% | 27 |
 
 ## Sector Accuracy
 
 | Sector | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
-| Communication Services | 1030 | 464 | 42.24% | 47.20% | 49 |
-| Consumer Cyclical | 445 | 174 | 31.03% | 50.00% | 33 |
-| Technology | 3695 | 1639 | 44.66% | 45.70% | 158 |
+| Communication Services | 1045 | 464 | 42.24% | 47.20% | 49 |
+| Consumer Cyclical | 450 | 174 | 31.03% | 50.00% | 33 |
+| Technology | 3735 | 1639 | 44.66% | 45.70% | 158 |
 
 ## Event Accuracy
 
 | Event Bucket | Total | Completed | Result Counts |
 | --- | --- | --- | --- |
-| Has Events | 5170 | 2277 | {'Excellent': 754, 'Good': 228, 'Neutral': 240, 'Poor': 1055, 'Unknown': 0, 'Pending': 2893} |
+| Has Events | 5230 | 2277 | {'Excellent': 754, 'Good': 228, 'Neutral': 240, 'Poor': 1055, 'Unknown': 0, 'Pending': 2953} |
 | No Events | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
 
 ## Success Patterns
