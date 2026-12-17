@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Microsoft Corporation
-- Total Score: 62 / 100
+- Total Score: 66 / 100
 - Confidence: Medium
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -24,12 +24,12 @@ Medium
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 66 点を獲得し、シグナル充足率は 66.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.0397
-- forward_pe: 17.4469
+- trailing_pe: 22.0402
+- forward_pe: 17.4300
 - peg_ratio: 1.3600
-- price_to_book: 6.6657
+- price_to_book: 6.6659
 - sector_peer_count: 16
 - trailing_pe_percentile: 50.0000
 - trailing_pe_peer_count: 15
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-6点
+8点
 
 理由
 
-- 1M の対SPY超過リターンは -10.17pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -4.82pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンが +16.12pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -12.74pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.22 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -10.52pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -5.25pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンが +15.40pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -13.11pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.10 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,24 +145,24 @@ Evidence
 
 使用データ
 
-- 1M: -18.0886
-- 3M: -12.4786
-- 6M: 9.1652
-- 1Y: -9.7570
+- 1M: -19.2380
+- 3M: -13.7068
+- 6M: 7.6333
+- 1Y: -11.0234
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': -10.17, '3M': -4.82, '6M': 16.12, '1Y': -12.74}
-- latest_volume: 6,154,642.0000
-- average_volume_30d: 27,483,278.0667
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': -10.52, '3M': -5.25, '6M': 15.4, '1Y': -13.11}
+- latest_volume: 31,118,000.0000
+- average_volume_30d: 28,315,390.0000
 
 ## News
 
-9点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -174,9 +174,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 2
-- sentiment_net_ratio: 0.0000
+- positive_count: 3
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
 - events_with_price_reaction: 0
 

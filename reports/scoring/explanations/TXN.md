@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Texas Instruments Incorporated
-- Total Score: 57 / 100
+- Total Score: 54 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 33.9502
-- forward_pe: 22.0033
+- trailing_pe: 35.8139
+- forward_pe: 23.2112
 - peg_ratio: 45.5900
-- price_to_book: 12.3411
+- price_to_book: 13.0186
 - sector_peer_count: 16
 - trailing_pe_percentile: 71.4300
 - trailing_pe_peer_count: 15
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -5.50pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは +8.98pt で、市場並み以上です。
-- 6M の対SPY超過リターンは -6.20pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンが +46.70pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.11 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -5.95pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +8.32pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -6.65pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンが +45.43pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -13.4256
-- 3M: 1.3246
-- 6M: -13.1611
-- 1Y: 49.6855
+- 1M: -14.6772
+- 3M: -0.1403
+- 6M: -14.4166
+- 1Y: 47.5214
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': -5.5, '3M': 8.98, '6M': -6.2, '1Y': 46.7}
-- latest_volume: 922,811.0000
-- average_volume_30d: 8,165,473.7000
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': -5.95, '3M': 8.32, '6M': -6.65, '1Y': 45.43}
+- latest_volume: 6,246,100.0000
+- average_volume_30d: 8,342,916.6667
 
 ## News
 
-10点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
-- イベント後の平均株価反応が -0.82% と中立圏です。
+- イベント後の平均株価反応が -1.74% と弱く、注意が必要です。
 
 Evidence
 
@@ -177,7 +177,7 @@ Evidence
 - negative_count: 3
 - sentiment_net_ratio: -0.2000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 8
 
 ## Note
 

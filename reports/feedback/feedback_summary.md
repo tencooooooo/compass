@@ -4,7 +4,7 @@
 
 ## Overview
 
-- 生成日時: 2026-12-16T04:41:46.973900-05:00
+- 生成日時: 2026-12-16T21:01:32.391380-05:00
 - Validation件数: 5230
 - 完了済みValidation: 2277
 - 未完了Validation: 2953
@@ -26,8 +26,8 @@
 | Score Bucket | Total | Completed | Result Counts |
 | --- | --- | --- | --- |
 | High Score (75+) | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
-| Mid Score (60-74) | 3325 | 1430 | {'Excellent': 486, 'Good': 137, 'Neutral': 147, 'Poor': 660, 'Unknown': 0, 'Pending': 1895} |
-| Low Score (<60) | 1905 | 847 | {'Excellent': 268, 'Good': 91, 'Neutral': 93, 'Poor': 395, 'Unknown': 0, 'Pending': 1058} |
+| Mid Score (60-74) | 2230 | 924 | {'Excellent': 245, 'Good': 83, 'Neutral': 106, 'Poor': 490, 'Unknown': 0, 'Pending': 1306} |
+| Low Score (<60) | 3000 | 1353 | {'Excellent': 509, 'Good': 145, 'Neutral': 134, 'Poor': 565, 'Unknown': 0, 'Pending': 1647} |
 | Unknown | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
 
 ## Confidence Accuracy

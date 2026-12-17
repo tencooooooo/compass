@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Tesla, Inc.
-- Total Score: 53 / 100
+- Total Score: 55 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
+- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -113,10 +113,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 406.8667
-- forward_pe: 169.1370
+- trailing_pe: 403.9556
+- forward_pe: 167.9269
 - peg_ratio: 35.7400
-- price_to_book: 16.2113
+- price_to_book: 16.0953
 - sector_peer_count: 10
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 10
@@ -129,15 +129,15 @@ Evidence
 
 ## Momentum
 
-9点
+11点
 
 理由
 
-- 1M の対SPY超過リターンは +2.49pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +10.71pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは -1.85pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -22.58pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.41 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +2.56pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +10.72pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは -1.74pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -22.30pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.86 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -146,15 +146,15 @@ Evidence
 
 使用データ
 
-- 1M: -5.4354
-- 3M: 3.0524
-- 6M: -8.8099
-- 1Y: -19.5987
+- 1M: -6.1606
+- 3M: 2.2621
+- 6M: -9.5092
+- 1Y: -20.2153
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': 2.49, '3M': 10.71, '6M': -1.85, '1Y': -22.58}
-- latest_volume: 14,613,156.0000
-- average_volume_30d: 35,695,488.5333
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': 2.56, '3M': 10.72, '6M': -1.74, '1Y': -22.3}
+- latest_volume: 31,219,600.0000
+- average_volume_30d: 36,249,036.6667
 
 ## News
 

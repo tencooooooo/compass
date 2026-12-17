@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 57.708333333333336
-- 1M市場モメンタム平均: -9.490770626914045
+- 市場平均スコア: 56.666666666666664
+- 1M市場モメンタム平均: -10.261030542292685
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,18 +15,15 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| AVGO | Broadcom Inc. | Technology | 78 | Primary Candidate | Medium | Strong |
-| AMD | Advanced Micro Devices, Inc. | Technology | 71 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 69 | Watch Candidate | Medium | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 69 | Watch Candidate | Medium | Strong |
-| DIS | The Walt Disney Company | Communication Services | 66 | Watch Candidate | Medium | Strong |
-| CRM | Salesforce, Inc. | Technology | 62 | Watch Candidate | Medium | Moderate |
-| TXN | Texas Instruments Incorporated | Technology | 62 | Watch Candidate | Medium | Moderate |
-| AAPL | Apple Inc. | Technology | 61 | Watch Candidate | Medium | Strong |
-| ORCL | Oracle Corporation | Technology | 61 | Watch Candidate | Medium | Moderate |
-| AMAT | Applied Materials, Inc. | Technology | 61 | Watch Candidate | Medium | Moderate |
-| CMCSA | Comcast Corporation | Communication Services | 61 | Watch Candidate | Medium | Moderate |
-| MSFT | Microsoft Corporation | Technology | 60 | Watch Candidate | Medium | Moderate |
+| AVGO | Broadcom Inc. | Technology | 68 | Watch Candidate | Medium | Strong |
+| AMAT | Applied Materials, Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 63 | Watch Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 63 | Watch Candidate | Medium | Moderate |
+| DIS | The Walt Disney Company | Communication Services | 62 | Watch Candidate | Medium | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 61 | Watch Candidate | Medium | Moderate |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 61 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 60 | Watch Candidate | Medium | Moderate |
+| CMCSA | Comcast Corporation | Communication Services | 60 | Watch Candidate | Medium | Moderate |
 
 ## Top Candidate
 
@@ -36,7 +33,7 @@ AVGO
 
 - Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 16/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 

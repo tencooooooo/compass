@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -9.49%
+- 市場全体の1Mモメンタム平均: -10.26%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-16T09:36:40+00:00 / NVDA / Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises
-- 2026-12-16T09:30:02+00:00 / NVDA / Motley Fool: Should You 投資判断表現 AI Stocks for 2027? 1 Reason For and 1 Reason Against
-- 2026-12-16T09:26:01+00:00 / AVGO / Motley Fool: Why Broadcom Is a Top AI Stock for 2027
-- 2026-12-16T09:07:51+00:00 / AMZN / Retail Insight Network: Amazon expands 30-minute delivery service to 300 US locations
-- 2026-12-16T09:07:02+00:00 / MSFT / Motley Fool: Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.
+- 2026-12-17T01:55:04+00:00 / TSLA / Investor's Business Daily: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys
+- 2026-12-17T01:37:00+00:00 / AVGO / TheStreet: UBS has strong words for Broadcom stock market investors
+- 2026-12-17T01:21:36+00:00 / GOOGL / Bisnow: Google Locks In 519K SF In San Francisco Financial District Office Complex
+- 2026-12-17T01:05:00+00:00 / AAPL / BeInCrypto: BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600
+- 2026-12-17T01:03:00+00:00 / AAPL / TheStreet: iPhone 18 shoppers have a Jan. 8 problem with Apple
 
 ### 注目イベント
 
-- 2026-12-15T14:16:49+00:00 / ORCL: Chip stocks attempt comeback as Oracle earnings beat lifts AI trade (株価反応: 9.37%, 出来高: 43.99M)
-- 2026-12-15T09:30:33+00:00 / ORCL: Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets (株価反応: 9.37%, 出来高: 43.99M)
 - 2026-12-14T19:58:38+00:00 / TXN: Citi’s top semiconductor stock picks for 2027 (株価反応: -5.08%, 出来高: 6.76M)
 - 2026-12-14T14:50:00+00:00 / TXN: Ideal Power appoints former onsemi CEO Keith Jackson to board (株価反応: -5.08%, 出来高: 6.76M)
 - 2026-12-14T14:21:02+00:00 / TXN: 1 Reason Texas Instruments Stock Could Outperform in 2027 (株価反応: -5.08%, 出来高: 6.76M)
+- 2026-12-14T19:31:24+00:00 / META: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow (株価反応: -4.03%, 出来高: 16.39M)
+- 2026-12-15T18:49:00+00:00 / LOW: A DIY Boom Ahead? (株価反応: -3.70%, 出来高: 3.49M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 56.67 | 16.55 | 11.85 | -0.69% | 60 |
-| Consumer Cyclical | 6 | 54.00 | 84.54 | 9.02 | -3.41% | 60 |
-| Technology | 12 | 60.08 | 30.32 | 10.14 | -16.93% | 120 |
+| Communication Services | 6 | 55.33 | 16.79 | 11.78 | -1.74% | 60 |
+| Consumer Cyclical | 6 | 52.83 | 84.05 | 8.95 | -4.48% | 60 |
+| Technology | 12 | 59.25 | 31.56 | 10.03 | -17.41% | 120 |
 
 ## 市場トレンド
 

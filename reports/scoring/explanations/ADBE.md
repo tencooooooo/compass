@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Adobe Inc.
-- Total Score: 57 / 100
+- Total Score: 60 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -51,7 +52,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 18.2700
+- eps: 17.6600
 - net_income: 7,130,000,000.0000
 - operating_income: 8,706,000,000.0000
 - research_and_development: 4,294,000,000.0000
@@ -100,7 +101,7 @@ Evidence
 - PER はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
 - PEG はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -110,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 10.8440
-- forward_pe: 6.4313
+- trailing_pe: 11.3975
+- forward_pe: 6.5338
 - peg_ratio: 0.8800
-- price_to_book: 6.3047
+- price_to_book: 6.4053
 - sector_peer_count: 16
 - trailing_pe_percentile: 7.1400
 - trailing_pe_peer_count: 15
@@ -121,20 +122,20 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 28.5700
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 46.6700
+- price_to_book_percentile: 40.0000
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-4点
+8点
 
 理由
 
-- 1M の対SPY超過リターンは -10.52pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -13.20pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +2.58pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -47.36pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.45 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -9.77pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -12.45pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +3.33pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -46.50pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.44 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -143,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -18.4404
-- 3M: -20.8563
-- 6M: -4.3725
-- 1Y: -44.3776
+- 1M: -18.4960
+- 3M: -20.9102
+- 6M: -4.4376
+- 1Y: -44.4155
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': -10.52, '3M': -13.2, '6M': 2.58, '1Y': -47.36}
-- latest_volume: 2,122,034.0000
-- average_volume_30d: 4,748,671.1333
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': -9.77, '3M': -12.45, '6M': 3.33, '1Y': -46.5}
+- latest_volume: 7,071,800.0000
+- average_volume_30d: 4,913,663.3333
 
 ## News
 
-11点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 1 件(純比率 +0.78)で、センチメントは 7.1 点です。
-- イベント後の平均株価反応が -1.79% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -172,11 +173,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 8
-- negative_count: 1
-- sentiment_net_ratio: 0.7800
+- positive_count: 3
+- negative_count: 2
+- sentiment_net_ratio: 0.2000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-78 / 100
+68 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 16/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +9.73pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +11.91pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +1.06pt と、市場並み以上です。
-- 1Yモメンタムは対SPYで -4.10pt と、市場を小幅に下回っています。
+- 1Mモメンタムは対SPYで +9.57pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +11.72pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +0.98pt と、市場並み以上です。
+- 1Yモメンタムは対SPYで -4.14pt と、市場を小幅に下回っています。
 
 ## Strengths
 
@@ -34,6 +34,7 @@
 ## Watch Points
 
 - 注意材料になり得るニュース表現が 1 件あります。
+- Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
 - TechnologyのセクターモメンタムはRisk-Offで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
@@ -47,7 +48,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 79.54%)
+Strong(シグナル充足率: 73.17%)
 
 ## Evidence
 
@@ -63,23 +64,24 @@ Strong(シグナル充足率: 79.54%)
 ## Missing Data
 
 - total_revenue
+- event_price_reaction
 
 ## Metrics
 
-- scoring_total: 71.0
-- signal_earned_points: 77.95
-- signal_max_points: 98.0
+- scoring_total: 67.0
+- signal_earned_points: 68.05
+- signal_max_points: 93.0
 - weak_signals: []
 - scoring_signal_strength: Strong
 - growth_score: 19.0
 - financial_health_score: 17.0
 - valuation_score: 8.0
-- news_score: 16.0
-- momentum: {'1m': 1.8126214951528579, '3m': 4.251217239181139, '6m': -5.8948433705559005, '1y': -1.1121930719202129}
+- news_score: 10.0
+- momentum: {'1m': 0.8472385114746301, '3m': 3.262711593491236, '6m': -6.787152074365032, '1y': -2.049834720506863}
 - benchmark: SPY
-- excess_momentum: {'1m': 9.73, '3m': 11.91, '6m': 1.06, '1y': -4.1}
-- positive_news: 6
+- excess_momentum: {'1m': 9.57, '3m': 11.72, '6m': 0.98, '1y': -4.14}
+- positive_news: 2
 - watch_news: 1
 - event_count: 10
-- events_with_reaction: 3
-- sector_average_score: 60.083333333333336
+- events_with_reaction: 0
+- sector_average_score: 59.25

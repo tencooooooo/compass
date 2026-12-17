@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 64 / 100
+- Total Score: 62 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -94,12 +95,12 @@ Evidence
 
 ## Valuation
 
-16点
+18点
 
 理由
 
 - PER はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
-- Forward PER はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。
+- Forward PER はセクター内 20.00 パーセンタイル / 母数 16 で、相対的に割安寄りです。
 - PEG はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - PBR はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -111,14 +112,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.3583
-- forward_pe: 10.0064
+- trailing_pe: 13.9724
+- forward_pe: 9.7374
 - peg_ratio: 0.3300
-- price_to_book: 3.1305
+- price_to_book: 3.0464
 - sector_peer_count: 16
 - trailing_pe_percentile: 28.5700
 - trailing_pe_peer_count: 15
-- forward_pe_percentile: 26.6700
+- forward_pe_percentile: 20.0000
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 14.2900
 - peg_ratio_peer_count: 15
@@ -127,15 +128,15 @@ Evidence
 
 ## Momentum
 
-4点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは -17.77pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -27.62pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +7.23pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -40.73pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.25 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -17.32pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -27.13pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +7.56pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -40.13pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.18 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -25.6932
-- 3M: -35.2779
-- 6M: 0.2750
-- 1Y: -37.7482
+- 1M: -26.0466
+- 3M: -35.5858
+- 6M: -0.2020
+- 1Y: -38.0443
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': -17.77, '3M': -27.62, '6M': 7.23, '1Y': -40.73}
-- latest_volume: 2,109,159.0000
-- average_volume_30d: 8,299,978.6333
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': -17.32, '3M': -27.13, '6M': 7.56, '1Y': -40.13}
+- latest_volume: 10,069,200.0000
+- average_volume_30d: 8,565,313.3333
 
 ## News
 
-12点
+6点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -1.60% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 5 件(純比率 -0.67)で、センチメントは 1.3 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -173,11 +174,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 1
+- negative_count: 5
+- sentiment_net_ratio: -0.6700
 - event_count: 10
-- events_with_price_reaction: 8
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 48 / 100
+- Total Score: 52 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 48 点を獲得し、シグナル充足率は 48.0% です。
+- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -52,7 +53,7 @@ Evidence
 使用データ
 
 - total_revenue: N/A
-- eps: 3.4600
+- eps: 3.4100
 - net_income: 10,981,201,000.0000
 - operating_income: 13,326,603,000.0000
 - research_and_development: 3,391,390,000.0000
@@ -111,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.9277
-- forward_pe: 15.5876
+- trailing_pe: 17.4780
+- forward_pe: 15.8617
 - peg_ratio: 0.6700
-- price_to_book: 8.2123
+- price_to_book: 8.3567
 - sector_peer_count: 10
 - trailing_pe_percentile: 66.6700
 - trailing_pe_peer_count: 10
@@ -127,15 +128,15 @@ Evidence
 
 ## Momentum
 
-4点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは +1.58pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -16.17pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -19.10pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -41.83pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.25 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +2.96pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -14.89pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -17.83pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -40.56pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.07 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -6.3418
-- 3M: -23.8207
-- 6M: -26.0562
-- 1Y: -38.8501
+- 1M: -5.7603
+- 3M: -23.3477
+- 6M: -25.5971
+- 1Y: -38.4704
 - benchmark: SPY
-- benchmark_returns: {'1M': -7.92, '3M': -7.65, '6M': -6.96, '1Y': 2.98}
-- excess_returns: {'1M': 1.58, '3M': -16.17, '6M': -19.1, '1Y': -41.83}
-- latest_volume: 9,382,119.0000
-- average_volume_30d: 37,478,677.3000
+- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
+- excess_returns: {'1M': 2.96, '3M': -14.89, '6M': -17.83, '1Y': -40.56}
+- latest_volume: 41,227,500.0000
+- average_volume_30d: 38,540,190.0000
 
 ## News
 
-7点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベント後の平均株価反応が -2.02% と弱く、注意が必要です。
+- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -173,11 +174,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 2
-- sentiment_net_ratio: -0.3300
+- positive_count: 0
+- negative_count: 0
+- sentiment_net_ratio: N/A
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 
