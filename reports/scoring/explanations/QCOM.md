@@ -5,35 +5,34 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 60 / 100
-- Confidence: Medium
-- Signal Strength: Moderate
+- Total Score: 69 / 100
+- Confidence: High
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 69 点を獲得し、シグナル充足率は 69.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-16点
+17点
 
 理由
 
@@ -43,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -52,8 +51,8 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 12.7000
+- total_revenue: 43,120,000,000.0000
+- eps: 12.8100
 - net_income: 13,628,000,000.0000
 - operating_income: 8,658,000,000.0000
 - research_and_development: 10,207,000,000.0000
@@ -63,10 +62,6 @@ Evidence
 - eps_yoy_growth_avg: 44.3600
 - revenue_growth_quarters: ['2026-Q2', '2026-Q1', '2025-Q4', '2025-Q2']
 - eps_growth_quarters: ['2026-Q2', '2026-Q1', '2025-Q4', '2025-Q2']
-
-欠損・計算不可
-
-- total_revenue
 
 ## Financial Health
 
@@ -100,8 +95,8 @@ Evidence
 理由
 
 - PER はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
-- Forward PER はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。
-- PEG はセクター内 35.71 パーセンタイル / 母数 15 で、中位レンジです。
+- Forward PER はセクター内 53.33 パーセンタイル / 母数 16 で、中位レンジです。
+- PEG はセクター内 42.86 パーセンタイル / 母数 15 で、中位レンジです。
 - PBR はセクター内 26.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -112,31 +107,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.3787
-- forward_pe: 12.9465
-- peg_ratio: 1.1600
-- price_to_book: 5.5436
+- trailing_pe: 13.2291
+- forward_pe: 13.8359
+- peg_ratio: 1.2300
+- price_to_book: 5.9244
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
-- forward_pe_percentile: 46.6700
+- forward_pe_percentile: 53.3300
 - forward_pe_peer_count: 16
-- peg_ratio_percentile: 35.7100
+- peg_ratio_percentile: 42.8600
 - peg_ratio_peer_count: 15
 - price_to_book_percentile: 26.6700
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-2点
+5点
 
 理由
 
-- 1M の対SPY超過リターンは -6.17pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -12.13pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -23.29pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -18.47pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.59 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -0.27pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -7.74pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -19.80pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -13.80pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.09 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -14.8892
-- 3M: -20.5850
-- 6M: -31.0555
-- 1Y: -16.3802
+- 1M: -6.1933
+- 3M: -16.2297
+- 6M: -25.3682
+- 1Y: -10.4348
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': -6.17, '3M': -12.13, '6M': -23.29, '1Y': -18.47}
-- latest_volume: 7,829,200.0000
-- average_volume_30d: 13,320,693.3333
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': -0.27, '3M': -7.74, '6M': -19.8, '1Y': -13.8}
+- latest_volume: 14,605,100.0000
+- average_volume_30d: 13,426,020.0000
 
 ## News
 
-10点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- イベント後の平均株価反応が 7.69% とプラスです。
 
 Evidence
 
@@ -175,14 +170,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 3
-- negative_count: 2
-- sentiment_net_ratio: 0.2000
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 5
 
 ## Note
 

@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 4 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -32,7 +33,7 @@ Moderate
 
 ## Growth
 
-16点
+8点
 
 理由
 
@@ -40,10 +41,10 @@ Moderate
 - eps_growth(直近4四半期平均) は 39.93% で、+30%以上の高成長です。
 - revenue_growth は直近四半期が前四半期より +13.42pt 高く、成長の加速がみられます。
 - eps_growth は直近四半期が前四半期より +9.33pt 高く、成長の加速がみられます。
-- 純利益 がプラスで確認できるため加点しています。
-- 営業利益 がプラスで確認できるため加点しています。
-- 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 純利益 が取得できないため、この項目は加点していません。
+- 営業利益 が取得できないため、この項目は加点していません。
+- 研究開発費が取得できないため、R&D項目は加点していません。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -52,11 +53,11 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 12.3200
-- net_income: 6,998,000,000.0000
-- operating_income: 8,470,000,000.0000
-- research_and_development: 3,570,000,000.0000
+- total_revenue: 34,446,000,000.0000
+- eps: 12.7100
+- net_income: N/A
+- operating_income: N/A
+- research_and_development: N/A
 - revenue_yoy_growth: 24.8300
 - eps_yoy_growth: 42.7900
 - revenue_yoy_growth_avg: 10.4500
@@ -66,7 +67,9 @@ Evidence
 
 欠損・計算不可
 
-- total_revenue
+- 純利益
+- 営業利益
+- research_and_development
 
 ## Financial Health
 
@@ -101,7 +104,7 @@ Evidence
 
 - PER はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。
 - Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
-- PEG はセクター内 64.29 パーセンタイル / 母数 15 で、中位レンジです。
+- PEG はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。
 - PBR はセクター内 66.67 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -112,31 +115,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.7484
-- forward_pe: 12.2473
-- peg_ratio: 1.6200
-- price_to_book: 9.2265
+- trailing_pe: 25.8772
+- forward_pe: 13.1177
+- peg_ratio: 1.6600
+- price_to_book: 9.8823
 - sector_peer_count: 16
 - trailing_pe_percentile: 57.1400
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 40.0000
 - forward_pe_peer_count: 16
-- peg_ratio_percentile: 64.2900
+- peg_ratio_percentile: 57.1400
 - peg_ratio_peer_count: 15
 - price_to_book_percentile: 66.6700
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-5点
+8点
 
 理由
 
-- 1M の対SPY超過リターンは -12.85pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -21.59pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -41.04pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンが +10.41pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.68 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -6.90pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -18.36pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -42.87pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンが +13.92pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.97 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,25 +148,25 @@ Evidence
 
 使用データ
 
-- 1M: -21.5743
-- 3M: -30.0479
-- 6M: -48.8098
-- 1Y: 12.4967
+- 1M: -12.8167
+- 3M: -26.8425
+- 6M: -48.4440
+- 1Y: 17.2916
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': -12.85, '3M': -21.59, '6M': -41.04, '1Y': 10.41}
-- latest_volume: 5,660,600.0000
-- average_volume_30d: 8,298,516.6667
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': -6.9, '3M': -18.36, '6M': -42.87, '1Y': 13.92}
+- latest_volume: 8,131,500.0000
+- average_volume_30d: 8,383,243.3333
 
 ## News
 
-8点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 4 件(純比率 +0.11)で、センチメントは 4.4 点です。
-- イベント後の平均株価反応が -2.40% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -175,10 +178,14 @@ Evidence
 
 - news_count: 10
 - positive_count: 5
-- negative_count: 4
-- sentiment_net_ratio: 0.1100
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

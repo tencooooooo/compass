@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 56.666666666666664
-- 1M市場モメンタム平均: -10.261030542292685
+- 市場平均スコア: 60.583333333333336
+- 1M市場モメンタム平均: -7.306977562787552
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,27 +15,30 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| AVGO | Broadcom Inc. | Technology | 68 | Watch Candidate | Medium | Strong |
-| AMAT | Applied Materials, Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 63 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 63 | Watch Candidate | Medium | Moderate |
-| DIS | The Walt Disney Company | Communication Services | 62 | Watch Candidate | Medium | Strong |
-| TXN | Texas Instruments Incorporated | Technology | 61 | Watch Candidate | Medium | Moderate |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 61 | Watch Candidate | Medium | Strong |
-| AAPL | Apple Inc. | Technology | 60 | Watch Candidate | Medium | Moderate |
-| CMCSA | Comcast Corporation | Communication Services | 60 | Watch Candidate | Medium | Moderate |
+| META | Meta Platforms, Inc. | Communication Services | 76 | Primary Candidate | Medium | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 72 | Watch Candidate | Medium | Strong |
+| QCOM | QUALCOMM Incorporated | Technology | 68 | Watch Candidate | High | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 68 | Watch Candidate | Medium | Strong |
+| AMD | Advanced Micro Devices, Inc. | Technology | 67 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 66 | Watch Candidate | Medium | Strong |
+| ADBE | Adobe Inc. | Technology | 65 | Watch Candidate | High | Strong |
+| DIS | The Walt Disney Company | Communication Services | 65 | Watch Candidate | Medium | Strong |
+| CRM | Salesforce, Inc. | Technology | 64 | Watch Candidate | High | Moderate |
+| AVGO | Broadcom Inc. | Technology | 63 | Watch Candidate | Medium | Strong |
+| NFLX | Netflix, Inc. | Communication Services | 62 | Watch Candidate | High | Moderate |
 
 ## Top Candidate
 
-AVGO
+META
 
 理由
 
-- Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
-- Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
+- Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。
+- Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。
+- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
+- 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
-- 研究開発費が確認でき、将来成長への投資シグナルがあります。
 
 Confidence
 

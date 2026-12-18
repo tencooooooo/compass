@@ -5,35 +5,34 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 62 / 100
-- Confidence: Medium
-- Signal Strength: Moderate
+- Total Score: 69 / 100
+- Confidence: High
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 69 点を獲得し、シグナル充足率は 69.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-16点
+17点
 
 理由
 
@@ -43,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -52,8 +51,8 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 11.2200
+- total_revenue: 41,525,000,000.0000
+- eps: 7.8500
 - net_income: 7,457,000,000.0000
 - operating_income: 8,917,000,000.0000
 - research_and_development: 5,993,000,000.0000
@@ -63,10 +62,6 @@ Evidence
 - eps_yoy_growth_avg: 55.6200
 - revenue_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
 - eps_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q2', '2025-Q4']
-
-欠損・計算不可
-
-- total_revenue
 
 ## Financial Health
 
@@ -95,11 +90,11 @@ Evidence
 
 ## Valuation
 
-18点
+20点
 
 理由
 
-- PER はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
+- PER はセクター内 21.43 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - Forward PER はセクター内 20.00 パーセンタイル / 母数 16 で、相対的に割安寄りです。
 - PEG はセクター内 14.29 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - PBR はセクター内 6.67 パーセンタイル / 母数 16 で、相対的に割安寄りです。
@@ -112,12 +107,12 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.9724
-- forward_pe: 9.7374
-- peg_ratio: 0.3300
-- price_to_book: 3.0464
+- trailing_pe: 14.1925
+- forward_pe: 9.8909
+- peg_ratio: 0.3200
+- price_to_book: 3.0944
 - sector_peer_count: 16
-- trailing_pe_percentile: 28.5700
+- trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 20.0000
 - forward_pe_peer_count: 16
@@ -128,15 +123,15 @@ Evidence
 
 ## Momentum
 
-6点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは -17.32pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -27.13pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +7.56pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -40.13pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.18 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -21.11pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -26.96pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +6.88pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -41.27pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.71 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -145,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -26.0466
-- 3M: -35.5858
-- 6M: -0.2020
-- 1Y: -38.0443
+- 1M: -27.0260
+- 3M: -35.4457
+- 6M: 1.3068
+- 1Y: -37.8978
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': -17.32, '3M': -27.13, '6M': 7.56, '1Y': -40.13}
-- latest_volume: 10,069,200.0000
-- average_volume_30d: 8,565,313.3333
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': -21.11, '3M': -26.96, '6M': 6.88, '1Y': -41.27}
+- latest_volume: 15,089,800.0000
+- average_volume_30d: 8,844,840.0000
 
 ## News
 
-6点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 5 件(純比率 -0.67)で、センチメントは 1.3 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が -2.69% と弱く、注意が必要です。
 
 Evidence
 
@@ -174,15 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 5
-- sentiment_net_ratio: -0.6700
+- positive_count: 2
+- negative_count: 1
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 2
 
 ## Note
 

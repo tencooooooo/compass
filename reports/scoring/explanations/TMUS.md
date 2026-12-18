@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: T-Mobile US, Inc.
-- Total Score: 51 / 100
+- Total Score: 53 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,7 +17,7 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
+- 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
@@ -27,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。
+- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-8点
+10点
 
 理由
 
@@ -42,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が取得できないため、R&D項目は加点していません。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -51,8 +51,8 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 10.1500
+- total_revenue: 88,309,000,000.0000
+- eps: 9.7500
 - net_income: 10,992,000,000.0000
 - operating_income: 18,557,000,000.0000
 - research_and_development: N/A
@@ -66,7 +66,6 @@ Evidence
 欠損・計算不可
 
 - research_and_development
-- total_revenue
 
 ## Financial Health
 
@@ -112,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 15.1793
-- forward_pe: 10.7191
-- peg_ratio: 0.4900
-- price_to_book: 2.9082
+- trailing_pe: 15.4167
+- forward_pe: 10.8867
+- peg_ratio: 0.4800
+- price_to_book: 2.9537
 - sector_peer_count: 10
 - trailing_pe_percentile: 44.4400
 - trailing_pe_peer_count: 10
@@ -128,15 +127,15 @@ Evidence
 
 ## Momentum
 
-6点
+8点
 
 理由
 
-- 1M の対SPY超過リターンは +1.08pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -2.49pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -6.61pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -20.37pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -2.82pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +1.70pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -8.36pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -23.00pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.05 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,24 +144,24 @@ Evidence
 
 使用データ
 
-- 1M: -7.6448
-- 3M: -10.9510
-- 6M: -14.3721
-- 1Y: -18.2808
+- 1M: -8.7377
+- 3M: -6.7858
+- 6M: -13.9316
+- 1Y: -19.6311
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': 1.08, '3M': -2.49, '6M': -6.61, '1Y': -20.37}
-- latest_volume: 3,820,500.0000
-- average_volume_30d: 5,099,146.6667
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': -2.82, '3M': 1.7, '6M': -8.36, '1Y': -23.0}
+- latest_volume: 5,352,800.0000
+- average_volume_30d: 5,089,090.0000
 
 ## News
 
-12点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
 - イベント後の平均株価反応が -1.16% と弱く、注意が必要です。
 
 Evidence
@@ -174,9 +173,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 3
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
 - events_with_price_reaction: 7
 

@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -10.26%
+- 市場全体の1Mモメンタム平均: -7.31%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-17T01:55:04+00:00 / TSLA / Investor's Business Daily: Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys
-- 2026-12-17T01:37:00+00:00 / AVGO / TheStreet: UBS has strong words for Broadcom stock market investors
-- 2026-12-17T01:21:36+00:00 / GOOGL / Bisnow: Google Locks In 519K SF In San Francisco Financial District Office Complex
-- 2026-12-17T01:05:00+00:00 / AAPL / BeInCrypto: BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600
-- 2026-12-17T01:03:00+00:00 / AAPL / TheStreet: iPhone 18 shoppers have a Jan. 8 problem with Apple
+- 2026-12-18T00:56:39+00:00 / AVGO / Investor's Business Daily: Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings
+- 2026-12-18T00:39:38+00:00 / ORCL / Motley Fool: One Mistaken Assumption Could Signal an Opportunity in Oracle Stock
+- 2026-12-18T00:29:22+00:00 / AMD / Stocktwits: Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
+- 2026-12-18T00:29:22+00:00 / GOOGL / Stocktwits: Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
+- 2026-12-18T00:27:39+00:00 / NKE / Stocktwits: NKE Stock Drops After-Hours: ‘We Are Not Where We Want To Be,’ Says CFO After Q2 Earnings Disappoint
 
 ### 注目イベント
 
-- 2026-12-14T19:58:38+00:00 / TXN: Citi’s top semiconductor stock picks for 2027 (株価反応: -5.08%, 出来高: 6.76M)
-- 2026-12-14T14:50:00+00:00 / TXN: Ideal Power appoints former onsemi CEO Keith Jackson to board (株価反応: -5.08%, 出来高: 6.76M)
-- 2026-12-14T14:21:02+00:00 / TXN: 1 Reason Texas Instruments Stock Could Outperform in 2027 (株価反応: -5.08%, 出来高: 6.76M)
-- 2026-12-14T19:31:24+00:00 / META: December outages: From Principal Financial to Meta, a running list as AI hacking fears grow (株価反応: -4.03%, 出来高: 16.39M)
-- 2026-12-15T18:49:00+00:00 / LOW: A DIY Boom Ahead? (株価反応: -3.70%, 出来高: 3.49M)
+- 2026-12-16T20:44:30+00:00 / QCOM: Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028 (株価反応: 7.69%, 出来高: 14.61M)
+- 2026-12-16T18:06:48+00:00 / QCOM: Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming (株価反応: 7.69%, 出来高: 14.61M)
+- 2026-12-16T17:51:19+00:00 / QCOM: Sandisk Can Tune “What’s Coming Out of the Fab,” Says Its CEO. A Consumer Slump Won’t Strand Its Wafers (株価反応: 7.69%, 出来高: 14.61M)
+- 2026-12-16T15:17:20+00:00 / QCOM: Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook (株価反応: 7.69%, 出来高: 14.61M)
+- 2026-12-16T14:58:00+00:00 / QCOM: Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business? (株価反応: 7.69%, 出来高: 14.61M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 55.33 | 16.79 | 11.78 | -1.74% | 60 |
-| Consumer Cyclical | 6 | 52.83 | 84.05 | 8.95 | -4.48% | 60 |
-| Technology | 12 | 59.25 | 31.56 | 10.03 | -17.41% | 120 |
+| Communication Services | 6 | 62.50 | 17.01 | 11.81 | -0.23% | 60 |
+| Consumer Cyclical | 6 | 56.00 | 86.36 | 9.06 | -4.18% | 60 |
+| Technology | 12 | 61.92 | 33.65 | 10.11 | -12.41% | 120 |
 
 ## 市場トレンド
 

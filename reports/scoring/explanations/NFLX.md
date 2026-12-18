@@ -5,21 +5,20 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 52 / 100
-- Confidence: Medium
+- Total Score: 63 / 100
+- Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,12 +27,12 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-12点
+14点
 
 理由
 
@@ -43,7 +42,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 売上がプラスで確認できます。
 
 Evidence
 
@@ -52,8 +51,8 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 3.4100
+- total_revenue: 45,183,036,000.0000
+- eps: 2.5800
 - net_income: 10,981,201,000.0000
 - operating_income: 13,326,603,000.0000
 - research_and_development: 3,391,390,000.0000
@@ -63,10 +62,6 @@ Evidence
 - eps_yoy_growth_avg: 13.9700
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
-
-欠損・計算不可
-
-- total_revenue
 
 ## Financial Health
 
@@ -112,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 17.4780
-- forward_pe: 15.8617
+- trailing_pe: 17.4798
+- forward_pe: 16.0959
 - peg_ratio: 0.6700
-- price_to_book: 8.3567
+- price_to_book: 8.4801
 - sector_peer_count: 10
 - trailing_pe_percentile: 66.6700
 - trailing_pe_peer_count: 10
@@ -128,15 +123,15 @@ Evidence
 
 ## Momentum
 
-6点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは +2.96pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -14.89pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -17.83pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -40.56pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.07 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +4.03pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -12.37pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -16.99pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -39.81pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.34 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -145,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -5.7603
-- 3M: -23.3477
-- 6M: -25.5971
-- 1Y: -38.4704
+- 1M: -1.8930
+- 3M: -20.8604
+- 6M: -22.5572
+- 1Y: -36.4402
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': 2.96, '3M': -14.89, '6M': -17.83, '1Y': -40.56}
-- latest_volume: 41,227,500.0000
-- average_volume_30d: 38,540,190.0000
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': 4.03, '3M': -12.37, '6M': -16.99, '1Y': -39.81}
+- latest_volume: 52,333,700.0000
+- average_volume_30d: 39,062,673.3333
 
 ## News
 
-9点
+17点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 1.76% とプラスです。
 
 Evidence
 
@@ -174,15 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
+- positive_count: 3
 - negative_count: 0
-- sentiment_net_ratio: N/A
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 1
 
 ## Note
 

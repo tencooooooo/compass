@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 55 / 100
+- Total Score: 69 / 100
 - Confidence: Medium
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -19,20 +19,21 @@ Medium
 - 利用可能な主要データ領域は5領域中 5 領域です。
 - 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 69 点を獲得し、シグナル充足率は 69.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
-17点
+20点
 
 理由
 
@@ -42,7 +43,7 @@ Moderate
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が確認でき、将来成長への投資が続いています。
-- 売上規模データが取得できないため、規模項目は加点していません。
+- 売上規模が大きく、事業規模の強さが確認できます。
 
 Evidence
 
@@ -51,8 +52,8 @@ Evidence
 
 使用データ
 
-- total_revenue: N/A
-- eps: 29.3100
+- total_revenue: 200,966,000,000.0000
+- eps: 23.9800
 - net_income: 60,458,000,000.0000
 - operating_income: 83,276,000,000.0000
 - research_and_development: 57,372,000,000.0000
@@ -62,10 +63,6 @@ Evidence
 - eps_yoy_growth_avg: 57.7700
 - revenue_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
 - eps_growth_quarters: ['2026-Q3', '2026-Q2', '2026-Q1', '2025-Q3']
-
-欠損・計算不可
-
-- total_revenue
 
 ## Financial Health
 
@@ -111,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.1290
-- forward_pe: 19.0649
-- peg_ratio: 1.4100
-- price_to_book: 6.3613
+- trailing_pe: 24.0123
+- forward_pe: 19.7930
+- peg_ratio: 1.4500
+- price_to_book: 6.6043
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -127,15 +124,15 @@ Evidence
 
 ## Momentum
 
-14点
+16点
 
 理由
 
-- 1M の対SPY超過リターンが +11.30pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは +6.29pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +17.52pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +0.43pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.74 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +14.22pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは +8.00pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +25.20pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +1.68pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.83 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -144,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: 2.5764
-- 3M: -2.1636
-- 6M: 9.7519
-- 1Y: 2.5186
+- 1M: 8.3042
+- 3M: -0.4905
+- 6M: 19.6243
+- 1Y: 5.0447
 - benchmark: SPY
-- benchmark_returns: {'1M': -8.72, '3M': -8.46, '6M': -7.77, '1Y': 2.09}
-- excess_returns: {'1M': 11.3, '3M': 6.29, '6M': 17.52, '1Y': 0.43}
-- latest_volume: 11,932,600.0000
-- average_volume_30d: 16,069,963.3333
+- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
+- excess_returns: {'1M': 14.22, '3M': 8.0, '6M': 25.2, '1Y': 1.68}
+- latest_volume: 13,283,000.0000
+- average_volume_30d: 16,055,020.0000
 
 ## News
 
-4点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベント後の平均株価反応が -4.03% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -173,11 +170,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 1
-- sentiment_net_ratio: -1.0000
+- positive_count: 3
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 
