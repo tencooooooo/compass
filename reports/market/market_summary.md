@@ -6,9 +6,9 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -7.31%
-- ニュース件数: 240
-- Event数: 240
+- 市場全体の1Mモメンタム平均: -0.94%
+- ニュース件数: 239
+- Event数: 239
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
 
 ### セクター構成
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-18T00:56:39+00:00 / AVGO / Investor's Business Daily: Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings
-- 2026-12-18T00:39:38+00:00 / ORCL / Motley Fool: One Mistaken Assumption Could Signal an Opportunity in Oracle Stock
-- 2026-12-18T00:29:22+00:00 / AMD / Stocktwits: Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
-- 2026-12-18T00:29:22+00:00 / GOOGL / Stocktwits: Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus
-- 2026-12-18T00:27:39+00:00 / NKE / Stocktwits: NKE Stock Drops After-Hours: ‘We Are Not Where We Want To Be,’ Says CFO After Q2 Earnings Disappoint
+- 2026-12-19T00:53:01+00:00 / NVDA / Motley Fool: If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today
+- 2026-12-19T00:34:06+00:00 / AAPL / 24/7 Wall St.: Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment
+- 2026-12-19T00:25:47+00:00 / NVDA / Simply Wall St.: Does AI Server Demand Change The Bull Case For Dell (DELL)?
+- 2026-12-19T00:20:03+00:00 / NVDA / Motley Fool: Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.
+- 2026-12-19T00:08:33+00:00 / NKE / TIKR: Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn’t Cheap
 
 ### 注目イベント
 
-- 2026-12-16T20:44:30+00:00 / QCOM: Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028 (株価反応: 7.69%, 出来高: 14.61M)
-- 2026-12-16T18:06:48+00:00 / QCOM: Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming (株価反応: 7.69%, 出来高: 14.61M)
-- 2026-12-16T17:51:19+00:00 / QCOM: Sandisk Can Tune “What’s Coming Out of the Fab,” Says Its CEO. A Consumer Slump Won’t Strand Its Wafers (株価反応: 7.69%, 出来高: 14.61M)
-- 2026-12-16T15:17:20+00:00 / QCOM: Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook (株価反応: 7.69%, 出来高: 14.61M)
-- 2026-12-16T14:58:00+00:00 / QCOM: Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business? (株価反応: 7.69%, 出来高: 14.61M)
+- 2026-12-18T18:46:44+00:00 / NKE: How Nike lost its edge — and its customers (株価反応: -6.65%, 出来高: 73.44M)
+- 2026-12-18T18:07:15+00:00 / NKE: Analyst says Nike has a major problem: 'Big is the enemy of cool' (株価反応: -6.65%, 出来高: 73.44M)
+- 2026-12-18T15:33:05+00:00 / NKE: Nike's core problem: 'Big is the enemy of cool' (株価反応: -6.65%, 出来高: 73.44M)
+- 2026-12-18T15:20:36+00:00 / NKE: Nike's downward spiral continues with no end insight (株価反応: -6.65%, 出来高: 73.44M)
+- 2026-12-18T15:08:40+00:00 / NKE: Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? (株価反応: -6.65%, 出来高: 73.44M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 62.50 | 17.01 | 11.81 | -0.23% | 60 |
-| Consumer Cyclical | 6 | 56.00 | 86.36 | 9.06 | -4.18% | 60 |
-| Technology | 12 | 61.92 | 33.65 | 10.11 | -12.41% | 120 |
+| Communication Services | 6 | 65.17 | 17.41 | 11.81 | 5.29% | 59 |
+| Consumer Cyclical | 6 | 58.17 | 89.61 | 9.03 | -1.58% | 60 |
+| Technology | 12 | 67.67 | 34.08 | 10.11 | -3.74% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Weak | High | Good |
+| Communication Services | Positive | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
-| Technology | Risk-Off | High | Good |
+| Technology | Weak | High | Good |
 
 ## 市場心理
 
-市場はややリスクオフ寄りと考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 0/3 です。
+市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
 
 参照Knowledge: market_psychology.md
 

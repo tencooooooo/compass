@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Home Depot, Inc.
-- Total Score: 55 / 100
+- Total Score: 53 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
+- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -110,10 +110,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.1656
-- forward_pe: 21.0470
-- peg_ratio: 232.1000
-- price_to_book: 18.1679
+- trailing_pe: 23.3123
+- forward_pe: 21.1803
+- peg_ratio: 233.2100
+- price_to_book: 18.2829
 - sector_peer_count: 10
 - trailing_pe_percentile: 55.5600
 - trailing_pe_peer_count: 10
@@ -126,15 +126,15 @@ Evidence
 
 ## Momentum
 
-14点
+12点
 
 理由
 
-- 1M の対SPY超過リターンは +1.08pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +17.81pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +7.30pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -8.72pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 1.50 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは -0.58pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンが +18.47pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +5.17pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -13.74pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.74 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -143,15 +143,15 @@ Evidence
 
 使用データ
 
-- 1M: -4.8366
-- 3M: 9.3195
-- 6M: 1.7282
-- 1Y: -5.3525
+- 1M: -0.9636
+- 3M: 12.5123
+- 6M: 3.1323
+- 1Y: -4.2337
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': 1.08, '3M': 17.81, '6M': 7.3, '1Y': -8.72}
-- latest_volume: 7,577,400.0000
-- average_volume_30d: 5,056,276.6667
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': -0.58, '3M': 18.47, '6M': 5.17, '1Y': -13.74}
+- latest_volume: 8,613,698.0000
+- average_volume_30d: 4,954,783.2667
 
 ## News
 
@@ -160,8 +160,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
-- イベント後の平均株価反応が -0.54% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- イベント後の平均株価反応が 0.62% と中立圏です。
 
 Evidence
 
@@ -172,11 +172,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 3
-- sentiment_net_ratio: -0.2000
+- positive_count: 1
+- negative_count: 2
+- sentiment_net_ratio: -0.3300
 - event_count: 10
-- events_with_price_reaction: 3
+- events_with_price_reaction: 10
 
 ## Note
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Amazon.com, Inc.
-- Total Score: 76 / 100
+- Total Score: 81 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 76 点を獲得し、シグナル充足率は 76.0% です。
+- データが確認できた 100 点満点のうち 81 点を獲得し、シグナル充足率は 81.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -100,7 +100,7 @@ Evidence
 理由
 
 - PER はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。
-- Forward PER はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
+- Forward PER はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
 - PEG はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PBR はセクター内 25.00 パーセンタイル / 母数 5 で、相対的に割安寄りです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
@@ -112,14 +112,14 @@ Evidence
 
 使用データ
 
-- trailing_pe: 20.6388
-- forward_pe: 23.7327
-- peg_ratio: 0.5500
-- price_to_book: 4.5709
+- trailing_pe: 21.3727
+- forward_pe: 24.1855
+- peg_ratio: 0.5700
+- price_to_book: 4.6581
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
-- forward_pe_percentile: 44.4400
+- forward_pe_percentile: 66.6700
 - forward_pe_peer_count: 10
 - peg_ratio_percentile: 11.1100
 - peg_ratio_peer_count: 10
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-15点
+14点
 
 理由
 
-- 1M の対SPY超過リターンは +3.03pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +8.13pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +10.96pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +9.10pt で、市場並み以上です。
-- 直近出来高が30日平均の 1.09 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -0.87pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +8.26pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +15.61pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +9.97pt で、市場並み以上です。
+- 直近出来高が30日平均の 2.03 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -145,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -2.8943
-- 3M: -0.3583
-- 6M: 5.3853
-- 1Y: 12.4697
+- 1M: -1.2549
+- 3M: 2.2944
+- 6M: 13.5702
+- 1Y: 19.4830
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': 3.03, '3M': 8.13, '6M': 10.96, '1Y': 9.1}
-- latest_volume: 49,620,500.0000
-- average_volume_30d: 45,565,220.0000
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': -0.87, '3M': 8.26, '6M': 15.61, '1Y': 9.97}
+- latest_volume: 89,533,887.0000
+- average_volume_30d: 44,172,229.5667
 
 ## News
 
-11点
+17点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
-- イベント後の平均株価反応が -0.23% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 1.91% とプラスです。
 
 Evidence
 
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
+- positive_count: 3
 - negative_count: 0
-- sentiment_net_ratio: N/A
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 5
 
 ## Note
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Applied Materials, Inc.
-- Total Score: 61 / 100
+- Total Score: 64 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,9 +17,8 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 4 件です。
+- 欠損または計算不可の項目数は 3 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -105,7 +104,7 @@ Evidence
 - PER はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。
 - Forward PER はセクター内 40.00 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 57.14 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 66.67 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 60.00 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -115,10 +114,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 25.8772
-- forward_pe: 13.1177
-- peg_ratio: 1.6600
-- price_to_book: 9.8823
+- trailing_pe: 26.0111
+- forward_pe: 13.2388
+- peg_ratio: 1.7800
+- price_to_book: 9.9334
 - sector_peer_count: 16
 - trailing_pe_percentile: 57.1400
 - trailing_pe_peer_count: 15
@@ -126,20 +125,20 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 57.1400
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 66.6700
+- price_to_book_percentile: 60.0000
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-8点
+9点
 
 理由
 
-- 1M の対SPY超過リターンは -6.90pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -18.36pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -42.87pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンが +13.92pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.97 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -6.30pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -23.22pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -46.55pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンが +23.38pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 1.87 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -148,25 +147,25 @@ Evidence
 
 使用データ
 
-- 1M: -12.8167
-- 3M: -26.8425
-- 6M: -48.4440
-- 1Y: 17.2916
+- 1M: -6.6833
+- 3M: -29.1843
+- 6M: -48.5916
+- 1Y: 32.8901
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': -6.9, '3M': -18.36, '6M': -42.87, '1Y': 13.92}
-- latest_volume: 8,131,500.0000
-- average_volume_30d: 8,383,243.3333
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': -6.3, '3M': -23.22, '6M': -46.55, '1Y': 23.38}
+- latest_volume: 15,658,593.0000
+- average_volume_30d: 8,354,119.7667
 
 ## News
 
-13点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 0.52% と中立圏です。
 
 Evidence
 
@@ -177,15 +176,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
+- positive_count: 2
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 9
 
 ## Note
 

@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 62 / 100
+- Total Score: 67 / 100
 - Confidence: Medium
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -17,19 +17,18 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
+- 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -101,7 +100,7 @@ Evidence
 
 - PER はセクター内 33.33 パーセンタイル / 母数 10 で、中位レンジです。
 - Forward PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
-- PEG はセクター内 0.00 パーセンタイル / 母数 10 で、相対的に割安寄りです。
+- PEG はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PBR はセクター内 66.67 パーセンタイル / 母数 10 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -112,31 +111,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.6172
-- forward_pe: 18.1681
-- peg_ratio: 0.4700
-- price_to_book: 5.2179
+- trailing_pe: 14.7514
+- forward_pe: 18.3349
+- peg_ratio: 0.4900
+- price_to_book: 5.2658
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
 - forward_pe_percentile: 77.7800
 - forward_pe_peer_count: 10
-- peg_ratio_percentile: 0
+- peg_ratio_percentile: 11.1100
 - peg_ratio_peer_count: 10
 - price_to_book_percentile: 66.6700
 - price_to_book_peer_count: 10
 
 ## Momentum
 
-4点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは -0.25pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -14.87pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -21.21pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -16.83pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.93 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +0.48pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -14.40pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -17.06pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -14.05pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.56 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -145,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -6.1733
-- 3M: -23.3567
-- 6M: -26.7775
-- 1Y: -13.4634
+- 1M: 0.0949
+- 3M: -20.3572
+- 6M: -19.1004
+- 1Y: -4.5370
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': -0.25, '3M': -14.87, '6M': -21.21, '1Y': -16.83}
-- latest_volume: 34,436,600.0000
-- average_volume_30d: 37,183,800.0000
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': 0.48, '3M': -14.4, '6M': -17.06, '1Y': -14.05}
+- latest_volume: 57,428,400.0000
+- average_volume_30d: 36,814,283.3333
 
 ## News
 
-13点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- イベント後の平均株価反応が 0.92% と中立圏です。
 
 Evidence
 
@@ -178,11 +177,7 @@ Evidence
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 2
 
 ## Note
 

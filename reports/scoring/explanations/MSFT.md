@@ -5,21 +5,20 @@
 ## Summary
 
 - Company: Microsoft Corporation
-- Total Score: 67 / 100
-- Confidence: Medium
+- Total Score: 76 / 100
+- Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。
+- データが確認できた 100 点満点のうち 76 点を獲得し、シグナル充足率は 76.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -98,7 +97,7 @@ Evidence
 - PER はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。
 - Forward PER はセクター内 66.67 パーセンタイル / 母数 16 で、中位レンジです。
 - PEG はセクター内 50.00 パーセンタイル / 母数 15 で、中位レンジです。
-- PBR はセクター内 46.67 パーセンタイル / 母数 16 で、中位レンジです。
+- PBR はセクター内 53.33 パーセンタイル / 母数 16 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -108,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.9228
-- forward_pe: 18.1279
-- peg_ratio: 1.3400
-- price_to_book: 6.9328
+- trailing_pe: 23.5986
+- forward_pe: 18.6624
+- peg_ratio: 1.3900
+- price_to_book: 7.1372
 - sector_peer_count: 16
 - trailing_pe_percentile: 50.0000
 - trailing_pe_peer_count: 15
@@ -119,20 +118,20 @@ Evidence
 - forward_pe_peer_count: 16
 - peg_ratio_percentile: 50.0000
 - peg_ratio_peer_count: 15
-- price_to_book_percentile: 46.6700
+- price_to_book_percentile: 53.3300
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-8点
+9点
 
 理由
 
-- 1M の対SPY超過リターンは -12.40pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -6.51pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンが +17.45pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -13.69pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.09 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -10.49pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -3.72pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンが +25.60pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -13.76pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 2.16 倍で、市場関心の高まりが確認できます。
 
 Evidence
 
@@ -141,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -18.3178
-- 3M: -14.9963
-- 6M: 11.8741
-- 1Y: -10.3260
+- 1M: -10.8730
+- 3M: -9.6861
+- 6M: 23.5575
+- 1Y: -4.2473
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': -12.4, '3M': -6.51, '6M': 17.45, '1Y': -13.69}
-- latest_volume: 31,134,600.0000
-- average_volume_30d: 28,686,203.3333
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': -10.49, '3M': -3.72, '6M': 25.6, '1Y': -13.76}
+- latest_volume: 62,141,773.0000
+- average_volume_30d: 28,835,282.4333
 
 ## News
 
-9点
+17点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 2.95% とプラスです。
 
 Evidence
 
@@ -170,15 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 1
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 4
 
 ## Note
 

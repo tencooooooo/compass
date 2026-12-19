@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 58 / 100
+- Total Score: 68 / 100
 - Confidence: Medium
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -17,19 +17,18 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
+- 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 68 点を獲得し、シグナル充足率は 68.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -101,7 +100,7 @@ Evidence
 
 - PER はセクター内 28.57 パーセンタイル / 母数 15 で、中位レンジです。
 - Forward PER はセクター内 13.33 パーセンタイル / 母数 16 で、相対的に割安寄りです。
-- PEG はセクター内 0.00 パーセンタイル / 母数 15 で、相対的に割安寄りです。
+- PEG はセクター内 7.14 パーセンタイル / 母数 15 で、相対的に割安寄りです。
 - PBR はセクター内 80.00 パーセンタイル / 母数 16 で、相対的な加点は抑えています。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -112,31 +111,31 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.7981
-- forward_pe: 8.2882
-- peg_ratio: 0.1400
-- price_to_book: 12.4319
+- trailing_pe: 15.1686
+- forward_pe: 8.4957
+- peg_ratio: 0.1500
+- price_to_book: 12.7432
 - sector_peer_count: 16
 - trailing_pe_percentile: 28.5700
 - trailing_pe_peer_count: 15
 - forward_pe_percentile: 13.3300
 - forward_pe_peer_count: 16
-- peg_ratio_percentile: 0
+- peg_ratio_percentile: 7.1400
 - peg_ratio_peer_count: 15
 - price_to_book_percentile: 80.0000
 - price_to_book_peer_count: 16
 
 ## Momentum
 
-3点
+4点
 
 理由
 
-- 1M の対SPY超過リターンは -15.00pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -35.22pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -34.03pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -33.16pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.91 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -5.92pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -31.83pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -30.09pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -26.57pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.06 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -145,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -20.9190
-- 3M: -43.7052
-- 6M: -39.5968
-- 1Y: -29.7941
+- 1M: -6.3025
+- 3M: -37.7932
+- 6M: -32.1332
+- 1Y: -17.0605
 - benchmark: SPY
-- benchmark_returns: {'1M': -5.92, '3M': -8.49, '6M': -5.57, '1Y': 3.37}
-- excess_returns: {'1M': -15.0, '3M': -35.22, '6M': -34.03, '1Y': -33.16}
-- latest_volume: 312,834,900.0000
-- average_volume_30d: 343,042,583.3333
+- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
+- excess_returns: {'1M': -5.92, '3M': -31.83, '6M': -30.09, '1Y': -26.57}
+- latest_volume: 375,444,553.0000
+- average_volume_30d: 353,415,395.1000
 
 ## News
 
-8点
+17点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 2.50% とプラスです。
 
 Evidence
 
@@ -174,15 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 2
-- sentiment_net_ratio: -0.3300
+- positive_count: 2
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 6
 
 ## Note
 
