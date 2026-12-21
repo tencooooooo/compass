@@ -2,18 +2,18 @@
 
 Performance Evaluation is Compass's scorecard. It measures outcomes without changing Feedback, Learning, Knowledge, or Scoring.
 
-- Evaluation date: 2026-12-14
-- Signals: 1011
-- Evaluation rows: 5055
-- Completed rows: 2207
-- Pending rows: 2848
-- Discovery Success Rate: 47.62%
-- Average Return: -1.13%
-- Median Return: -0.50%
-- Win Rate: 47.62%
-- Loss Rate: 52.33%
-- Alpha vs Benchmark: -0.47%
-- Worst Return: -43.45%
+- Evaluation date: 2026-12-21
+- Signals: 1061
+- Evaluation rows: 5305
+- Completed rows: 2369
+- Pending rows: 2936
+- Discovery Success Rate: 46.31%
+- Average Return: -1.62%
+- Median Return: -0.76%
+- Win Rate: 46.31%
+- Loss Rate: 53.65%
+- Alpha vs Benchmark: -0.68%
+- Worst Return: -45.04%
 
 ## Ticker Equal Weight (pseudo-replication adjusted)
 
@@ -21,9 +21,9 @@ Row-level averages overweight tickers that are re-discovered day after day. The 
 
 - Unique Tickers: 21
 - Completed Tickers: 21
-- Equal-Weight Average Return: -2.67%
-- Equal-Weight Alpha: -2.02%
-- Equal-Weight Win Rate: 38.10%
+- Equal-Weight Average Return: -2.99%
+- Equal-Weight Alpha: -2.09%
+- Equal-Weight Win Rate: 28.57%
 
 ## Note
 
