@@ -2,6 +2,13 @@
 
 Pattern candidates require human review before Knowledge updates.
 
+## High R&D intensity
+
+- Confidence: Medium
+- Evidence: Companies with R&D/revenue >= 8%.
+- Companies: AAPL, ADBE, AMD, CRM, GOOGL, META, MSFT, NOW, NVDA, ORCL, QCOM, TXN
+- Knowledge update: candidate only
+
 ## Positive EPS and FCF
 
 - Confidence: Medium

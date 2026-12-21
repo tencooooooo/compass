@@ -2,8 +2,8 @@
 
 Strategy Evaluation is a research simulation. It is not trading, portfolio management, or investment advice.
 
-- Evaluation date: 2026-12-14
-- Signal date: 2026-12-12
+- Evaluation date: 2026-12-21
+- Signal date: 2026-12-18
 - Initial capital: 100000 USD
 - Strategies: 9
 
@@ -27,24 +27,6 @@ Strategy Evaluation is a research simulation. It is not trading, portfolio manag
 
 ## High Confidence Only
 
-- Selected positions: 0
-- Total Return: 0.00%
-- CAGR: 0.00%
-- Win Rate: N/A
-- Sharpe Ratio: N/A
-- Max Drawdown: 0.00%
-
-## Strong Signal Only
-
-- Selected positions: 8
-- Total Return: 0.00%
-- CAGR: 0.00%
-- Win Rate: 0.00%
-- Sharpe Ratio: N/A
-- Max Drawdown: 0.00%
-
-## AI Theme
-
 - Selected positions: 10
 - Total Return: 0.00%
 - CAGR: 0.00%
@@ -52,9 +34,27 @@ Strategy Evaluation is a research simulation. It is not trading, portfolio manag
 - Sharpe Ratio: N/A
 - Max Drawdown: 0.00%
 
+## Strong Signal Only
+
+- Selected positions: 14
+- Total Return: -0.00%
+- CAGR: 0.00%
+- Win Rate: 0.00%
+- Sharpe Ratio: N/A
+- Max Drawdown: 0.00%
+
+## AI Theme
+
+- Selected positions: 14
+- Total Return: -0.00%
+- CAGR: 0.00%
+- Win Rate: 0.00%
+- Sharpe Ratio: N/A
+- Max Drawdown: 0.00%
+
 ## Semiconductor Theme
 
-- Selected positions: 6
+- Selected positions: 11
 - Total Return: -0.00%
 - CAGR: 0.00%
 - Win Rate: 0.00%
@@ -81,7 +81,7 @@ Strategy Evaluation is a research simulation. It is not trading, portfolio manag
 
 ## Composite Strategy
 
-- Selected positions: 1
+- Selected positions: 8
 - Total Return: 0.00%
 - CAGR: 0.00%
 - Win Rate: 0.00%

@@ -6,7 +6,7 @@ Pattern candidates require human review before Knowledge updates.
 
 - Confidence: Low
 - Evidence: High news volume with negative 1M momentum may indicate temporary attention.
-- Companies: AAPL, ADBE, AMAT, AMD, AMZN, CRM, GOOGL, HD, LOW, MSFT, NFLX, NKE, NOW, NVDA, ORCL, QCOM, TMUS, TSLA, TXN
+- Companies: AAPL, ADBE, AMAT, CRM, HD, LOW, MSFT, NKE, NOW, NVDA, TMUS
 - Knowledge update: candidate only
 
 ## Elevated valuation

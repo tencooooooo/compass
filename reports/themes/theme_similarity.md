@@ -2,96 +2,96 @@
 
 ## AI
 
-- Cloud: 1.0 (Shared companies: AAPL, ACN, AMD, AMZN, AVGO; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, DIS; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Energy: 0.998 (Shared companies: ACN, AMZN, AVGO, NKE, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.998 (Shared companies: AAPL, AMAT, AMD, AVGO, CRM; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Fintech: 0.995 (Shared companies: ACN, ADBE, MCD, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 1.0 (Shared companies: ACN, AMD, AMZN, AVGO, CRM; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, META; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 1.0 (Shared companies: AMD, AVGO, GOOGL, INTC, LOW; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.999 (Shared companies: ACN, ADBE, AVGO, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Robotics: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Biotechnology
 
-- AI: 0.0 (Theme metric similarity)
-- Cloud: 0.0 (Theme metric similarity)
+- AI: 0.0 (Similar short-term momentum)
+- Cloud: 0.0 (Similar short-term momentum)
 - Cybersecurity: 0.0 (Similar short-term momentum)
-- EV: 0.0 (Theme metric similarity)
+- EV: 0.0 (Similar short-term momentum)
 - Energy: 0.0 (Similar short-term momentum)
 
 ## Cloud
 
-- AI: 1.0 (Shared companies: AAPL, ACN, AMD, AMZN, AVGO; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Energy: 0.998 (Shared companies: ACN, AMZN, AVGO, ORCL, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.998 (Shared companies: AAPL, AMD, AVGO, CRM, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Fintech: 0.995 (Shared companies: ACN, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 1.0 (Shared companies: ACN, AMD, AMZN, AVGO, CRM; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 1.0 (Shared companies: AAPL, AMD, AVGO, GOOGL, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.999 (Shared companies: ACN, AVGO, CSCO, GOOGL, MSFT; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Robotics: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Cybersecurity
 
-- Energy: 1.0 (Shared companies: ACN, AVGO, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, DIS; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.999 (Shared companies: ACN, AVGO, CRM, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Fintech: 0.999 (Shared companies: ACN, MCD; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Semiconductor: 0.994 (Shared companies: AVGO, CRM, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- AI: 0.999 (Shared companies: ACN, ADBE, AVGO, CSCO, GOOGL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.999 (Shared companies: ACN, AVGO, CSCO, GOOGL, MSFT; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Robotics: 0.999 (Shared companies: AVGO, NOW, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.998 (Shared companies: AVGO, GOOGL, MSFT, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 0.997 (Shared companies: ACN, AVGO, GOOGL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
 
 ## EV
 
-- Quantum Computing: 1.0 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.993 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.984 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.984 (Shared companies: NVDA, TSLA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.974 (Shared companies: TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Fintech: 0.997 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
+- Energy: 0.987 (Shared companies: NVDA, ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.984 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.982 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.982 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Energy
 
-- Cybersecurity: 1.0 (Shared companies: ACN, AVGO, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Fintech: 0.999 (Shared companies: ACN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- AI: 0.998 (Shared companies: ACN, AMZN, AVGO, NKE, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.998 (Shared companies: ACN, AMZN, AVGO, ORCL, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.993 (Shared companies: AVGO, NKE, ORCL, TMUS, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, META; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 1.0 (Shared companies: AVGO, GOOGL, NVDA, ORCL, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.997 (Shared companies: ACN, AVGO, GOOGL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Fintech: 0.997 (Shared companies: ACN, AMZN, META, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Fintech
 
-- Cybersecurity: 0.999 (Shared companies: ACN, MCD; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Energy: 0.999 (Shared companies: ACN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- AI: 0.995 (Shared companies: ACN, ADBE, MCD, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.995 (Shared companies: ACN, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Robotics: 0.993 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- EV: 0.997 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
+- Energy: 0.997 (Shared companies: ACN, AMZN, META, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.995 (Shared companies: AMD, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar short-term momentum)
+- AI: 0.994 (Shared companies: ACN, AMD, AMZN, META, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.994 (Shared companies: ACN, AMD, AMZN, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Healthcare
 
-- Robotics: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
-- Fintech: 0.979 (Shared sectors: Technology)
-- Cybersecurity: 0.971 (Shared companies: CRM, NOW; Shared sectors: Technology; Similar short-term momentum)
-- Energy: 0.971 (Shared sectors: Technology; Similar short-term momentum)
-- AI: 0.958 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
+- Robotics: 0.97 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Space: 0.962 (Shared sectors: Technology; Similar average Discovery score)
+- Cybersecurity: 0.96 (Shared companies: NOW; Shared sectors: Technology; Similar average Discovery score)
+- AI: 0.946 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
+- Cloud: 0.946 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology; Similar average Discovery score)
 
 ## Quantum Computing
 
-- EV: 1.0 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.993 (Shared companies: NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.984 (Shared companies: NOW, NVDA, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.984 (Shared companies: NOW, NVDA; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Energy: 0.975 (Shared companies: TXN; Shared sectors: Technology; Similar average Discovery score)
+- EV: 0.966 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
+- Fintech: 0.942 (Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 0.912 (Shared companies: TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.906 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
+- AI: 0.899 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
 
 ## Robotics
 
-- Healthcare: 0.996 (Shared companies: CRM, INTC, NOW; Shared sectors: Technology)
-- Fintech: 0.993 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.989 (Shared companies: AVGO, CRM, NOW, ORCL; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- Energy: 0.988 (Shared companies: AVGO, ORCL, TSLA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
-- AI: 0.98 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.999 (Shared companies: AVGO, NOW, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.995 (Shared companies: AMAT, AVGO, INTC, NVDA, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Space: 0.995 (Shared companies: AVGO, TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
 
 ## Semiconductor
 
-- AI: 0.998 (Shared companies: AAPL, AMAT, AMD, AVGO, CRM; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.998 (Shared companies: AAPL, AMD, AVGO, CRM, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.994 (Shared companies: AVGO, CRM, ORCL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
-- EV: 0.993 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Energy: 0.993 (Shared companies: AVGO, NKE, ORCL, TMUS, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 1.0 (Shared companies: AMD, AVGO, GOOGL, INTC, LOW; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 1.0 (Shared companies: AAPL, AMD, AVGO, GOOGL, INTC; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Energy: 1.0 (Shared companies: AVGO, GOOGL, NVDA, ORCL, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.998 (Shared companies: AVGO, GOOGL, MSFT, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Fintech: 0.995 (Shared companies: AMD, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar short-term momentum)
 
 ## Space
 
-- EV: 0.974 (Shared companies: TSLA; Shared sectors: Consumer Cyclical; Similar average Discovery score)
-- Quantum Computing: 0.972 (Similar average Discovery score)
-- Semiconductor: 0.959 (Shared companies: TMUS; Shared sectors: Communication Services, Consumer Cyclical; Similar average Discovery score)
-- AI: 0.949 (Shared companies: DIS, LOW, TSLA; Shared sectors: Communication Services, Consumer Cyclical; Similar average Discovery score)
-- Cloud: 0.949 (Shared companies: TSLA; Shared sectors: Communication Services, Consumer Cyclical; Similar average Discovery score)
+- Cybersecurity: 0.996 (Shared companies: AVGO; Shared sectors: Communication Services, Consumer Cyclical, Technology)
+- Robotics: 0.995 (Shared companies: AVGO, TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- AI: 0.993 (Shared companies: AVGO, DIS, TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Cloud: 0.993 (Shared companies: AVGO, TMUS; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Semiconductor: 0.993 (Shared companies: AVGO, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)

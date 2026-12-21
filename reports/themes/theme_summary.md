@@ -4,16 +4,16 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## AI
 
-- Target companies: 24
-- Average Score: 59.05
-- Average Discovery: 65.30
-- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: AMD, META, TXN
+- Target companies: 21
+- Average Score: 66.82
+- Average Discovery: 70.86
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: META, AMZN, MSFT
 - Confidence: High
 - Major news:
-  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - META: Meta's AI ambitions circle back to advertising
+  - META: Warren Buffett’s Timeless Wisdom and AI’s Reality Check
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
 
 ## Biotechnology
 
@@ -26,130 +26,130 @@ Theme Intelligence connects market, sector, company, Discovery, and Pattern cont
 
 ## Cloud
 
-- Target companies: 17
-- Average Score: 59.92
-- Average Discovery: 65.17
-- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: AMD, META, MSFT
+- Target companies: 18
+- Average Score: 68.00
+- Average Discovery: 71.33
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: AMZN, MSFT, AVGO
 - Confidence: High
 - Major news:
-  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
+  - AAPL: Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
+  - AAPL: Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?
 
 ## Cybersecurity
 
-- Target companies: 12
-- Average Score: 58.33
-- Average Discovery: 65.00
-- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, MSFT, DIS
-- Confidence: High
+- Target companies: 10
+- Average Score: 64.86
+- Average Discovery: 72.60
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: MSFT, AVGO, TXN
+- Confidence: Medium
 - Major news:
-  - GOOGL: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - MSFT: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - GOOGL: Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
+  - NOW: ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem
+  - ADBE: Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett
 
 ## EV
 
 - Target companies: 4
-- Average Score: 58.00
-- Average Discovery: 68.00
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
+- Average Score: 65.00
+- Average Discovery: 68.33
+- Market status: Consumer Cyclical Weak, Technology Weak
 - Representative companies: TXN, NVDA, TSLA
 - Confidence: Medium
 - Major news:
-  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
-  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
-  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
+  - TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
+  - TSLA: TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside
+  - TSLA: Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
 
 ## Energy
 
-- Target companies: 9
-- Average Score: 57.00
-- Average Discovery: 64.00
-- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: TXN, AMZN, AVGO
+- Target companies: 10
+- Average Score: 68.75
+- Average Discovery: 71.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: META, AMZN, AVGO
 - Confidence: Medium
 - Major news:
-  - AMZN: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - AVGO: “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power
-  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
+  - META: Meta's AI ambitions circle back to advertising
+  - META: Warren Buffett’s Timeless Wisdom and AI’s Reality Check
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
 
 ## Fintech
 
 - Target companies: 5
-- Average Score: 56.00
-- Average Discovery: 64.00
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: ADBE, NVDA, HD
+- Average Score: 72.25
+- Average Discovery: 75.25
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: META, AMZN, AMD
 - Confidence: Medium
 - Major news:
-  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
-  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
-  - HD: Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot
+  - META: Meta's AI ambitions circle back to advertising
+  - META: Warren Buffett’s Timeless Wisdom and AI’s Reality Check
+  - META: Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.
 
 ## Healthcare
 
 - Target companies: 3
-- Average Score: 56.50
-- Average Discovery: N/A
-- Market status: Technology Risk-Off
+- Average Score: 64.00
+- Average Discovery: 68.00
+- Market status: Technology Weak
 - Representative companies: CRM, NOW, INTC
 - Confidence: Medium
 - Major news:
-  - CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
-  - NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
-  - CRM: Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off
+  - NOW: ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem
+  - CRM: Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong
+  - CRM: Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.
 
 ## Quantum Computing
 
-- Target companies: 3
-- Average Score: 57.00
-- Average Discovery: 68.00
-- Market status: Technology Risk-Off
-- Representative companies: TXN, NVDA, NOW
+- Target companies: 1
+- Average Score: 67.00
+- Average Discovery: 76.00
+- Market status: Technology Weak
+- Representative companies: TXN
 - Confidence: Medium
 - Major news:
-  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
-  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
-  - NOW: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+  - TXN: SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape
+  - TXN: What Changed For Monolithic Power Stock, And What Didn't?
+  - TXN: What Just Happened To Applied Materials Stock?
 
 ## Robotics
 
-- Target companies: 9
-- Average Score: 59.50
-- Average Discovery: 62.33
-- Market status: Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: AMAT, QCOM, AVGO
+- Target companies: 11
+- Average Score: 65.10
+- Average Discovery: 68.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: AVGO, TXN, QCOM
 - Confidence: Medium
 - Major news:
-  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
-  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
-  - CRM: “Coupled to the Megatrend,” Software Grows 40%; Decoupled, 10%, per a Top VC. Snowflake Is In, Salesforce Isn’t
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
+  - TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
+  - NOW: ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem
 
 ## Semiconductor
 
 - Target companies: 14
-- Average Score: 58.83
-- Average Discovery: 65.50
-- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Risk-Off
-- Representative companies: AMD, META, TXN
+- Average Score: 66.00
+- Average Discovery: 69.73
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: MSFT, AVGO, TXN
 - Confidence: High
 - Major news:
-  - META: Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch
-  - NVDA: Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.
-  - NVDA: Should You Buy Mastercard Stock With $10,000 in December?
+  - AAPL: Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
+  - TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
 
 ## Space
 
 - Target companies: 4
-- Average Score: 51.75
-- Average Discovery: 65.00
-- Market status: Communication Services Positive, Consumer Cyclical Weak
-- Representative companies: DIS, TSLA, LOW
+- Average Score: 62.50
+- Average Discovery: 67.00
+- Market status: Communication Services Positive, Consumer Cyclical Weak, Technology Weak
+- Representative companies: AVGO, DIS, TSLA
 - Confidence: Medium
 - Major news:
-  - TSLA: Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
-  - LOW: Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot
-  - TSLA: Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’
+  - AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
+  - TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
+  - AVGO: This TSX stock may have 75% upside despite a recent rocky run, analyst says
