@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 73 / 100
+- Total Score: 68 / 100
 - Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 73 点を獲得し、シグナル充足率は 73.0% です。
+- データが確認できた 100 点満点のうち 68 点を獲得し、シグナル充足率は 68.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.0517
-- forward_pe: 9.7927
+- trailing_pe: 13.8458
+- forward_pe: 9.6471
 - peg_ratio: 0.3200
-- price_to_book: 3.0637
+- price_to_book: 3.0188
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-7点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは -16.58pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -27.16pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +7.54pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -47.74pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.89 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは -17.53pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -28.11pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +1.43pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -48.82pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.98 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -16.9623
-- 3M: -33.1259
-- 6M: 5.5035
-- 1Y: -38.2332
+- 1M: -15.0143
+- 3M: -33.2188
+- 6M: 1.7216
+- 1Y: -39.1680
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
-- excess_returns: {'1M': -16.58, '3M': -27.16, '6M': 7.54, '1Y': -47.74}
-- latest_volume: 17,590,968.0000
-- average_volume_30d: 9,299,692.2667
+- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
+- excess_returns: {'1M': -17.53, '3M': -28.11, '6M': 1.43, '1Y': -48.82}
+- latest_volume: 9,162,200.0000
+- average_volume_30d: 9,389,480.0000
 
 ## News
 
-13点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 6 件、悪材料 2 件(純比率 +0.50)で、センチメントは 6.0 点です。
-- イベント後の平均株価反応が -0.99% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が -1.47% と弱く、注意が必要です。
 
 Evidence
 
@@ -169,9 +169,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 6
+- positive_count: 4
 - negative_count: 2
-- sentiment_net_ratio: 0.5000
+- sentiment_net_ratio: 0.3300
 - event_count: 10
 - events_with_price_reaction: 10
 

@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 66 / 100
+- Total Score: 60 / 100
 - Confidence: High
-- Signal Strength: Strong
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ High
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 66 点を獲得し、シグナル充足率は 66.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 109.5812
-- forward_pe: 29.1285
+- trailing_pe: 107.8932
+- forward_pe: 28.6237
 - peg_ratio: 14.3200
-- price_to_book: 12.2980
+- price_to_book: 12.1086
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -128,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -2.88pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -10.72pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -4.99pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンが +149.36pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.93 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +0.71pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -13.94pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -3.16pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンが +141.48pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.54 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: -3.2633
-- 3M: -16.6818
-- 6M: -7.0319
-- 1Y: 158.8663
+- 1M: 3.2196
+- 3M: -19.0503
+- 6M: -2.8681
+- 1Y: 151.1390
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
-- excess_returns: {'1M': -2.88, '3M': -10.72, '6M': -4.99, '1Y': 149.36}
-- latest_volume: 34,842,057.0000
-- average_volume_30d: 37,434,615.2333
+- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
+- excess_returns: {'1M': 0.71, '3M': -13.94, '6M': -3.16, '1Y': 141.48}
+- latest_volume: 19,914,900.0000
+- average_volume_30d: 36,581,250.0000
 
 ## News
 
-14点
+8点
 
 理由
 
-- ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベント後の平均株価反応が 1.12% とプラスです。
+- ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 3 件(純比率 +0.14)で、センチメントは 4.6 点です。
+- イベント後の平均株価反応が -1.54% と弱く、注意が必要です。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 
 使用データ
 
-- news_count: 10
+- news_count: 9
 - positive_count: 4
-- negative_count: 2
-- sentiment_net_ratio: 0.3300
-- event_count: 10
+- negative_count: 3
+- sentiment_net_ratio: 0.1400
+- event_count: 9
 - events_with_price_reaction: 8
 
 ## Note

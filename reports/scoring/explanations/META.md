@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 74 / 100
+- Total Score: 72 / 100
 - Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 74 点を獲得し、シグナル充足率は 74.0% です。
+- データが確認できた 100 点満点のうち 72 点を獲得し、シグナル充足率は 72.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.3077
-- forward_pe: 20.0366
+- trailing_pe: 24.6499
+- forward_pe: 20.3186
 - peg_ratio: 1.5000
-- price_to_book: 6.6856
+- price_to_book: 6.7797
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-17点
+15点
 
 理由
 
-- 1M の対SPY超過リターンが +16.06pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは +2.15pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +28.59pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +0.55pt で、市場並み以上です。
-- 直近出来高が30日平均の 1.29 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンが +18.76pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは +3.27pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +28.42pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは -0.56pt と、市場を小幅に下回っています。
+- 直近出来高が30日平均の 0.93 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,15 +140,15 @@ Evidence
 
 使用データ
 
-- 1M: 15.6761
-- 3M: -3.8105
-- 6M: 26.5527
-- 1Y: 10.0601
+- 1M: 21.2711
+- 3M: -1.8406
+- 6M: 28.7109
+- 1Y: 9.0983
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
-- excess_returns: {'1M': 16.06, '3M': 2.15, '6M': 28.59, '1Y': 0.55}
-- latest_volume: 19,636,729.0000
-- average_volume_30d: 15,239,054.3000
+- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
+- excess_returns: {'1M': 18.76, '3M': 3.27, '6M': 28.42, '1Y': -0.56}
+- latest_volume: 14,068,500.0000
+- average_volume_30d: 15,186,610.0000
 
 ## News
 
@@ -156,9 +156,9 @@ Evidence
 
 理由
 
-- ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 1.23% とプラスです。
+- ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 1.41% とプラスです。
 
 Evidence
 
@@ -168,12 +168,12 @@ Evidence
 
 使用データ
 
-- news_count: 9
-- positive_count: 2
+- news_count: 10
+- positive_count: 1
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
-- event_count: 9
-- events_with_price_reaction: 2
+- event_count: 10
+- events_with_price_reaction: 4
 
 ## Note
 

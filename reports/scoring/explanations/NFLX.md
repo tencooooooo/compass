@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 60 / 100
+- Total Score: 63 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -107,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 17.7832
-- forward_pe: 16.3754
+- trailing_pe: 17.9176
+- forward_pe: 16.7852
 - peg_ratio: 0.6800
-- price_to_book: 8.6273
+- price_to_book: 8.8432
 - sector_peer_count: 10
 - trailing_pe_percentile: 66.6700
 - trailing_pe_peer_count: 10
@@ -127,11 +127,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +3.24pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -10.16pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -13.53pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -44.60pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 2.20 倍で、市場関心の高まりが確認できます。
+- 1M の対SPY超過リターンは +5.37pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -7.49pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -13.68pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -42.56pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 1.13 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: 2.8586
-- 3M: -16.1260
-- 6M: -15.5735
-- 1Y: -35.0881
+- 1M: 7.8857
+- 3M: -12.5970
+- 6M: -13.3892
+- 1Y: -32.9043
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.38, '3M': -5.96, '6M': -2.04, '1Y': 9.51}
-- excess_returns: {'1M': 3.24, '3M': -10.16, '6M': -13.53, '1Y': -44.6}
-- latest_volume: 88,282,573.0000
-- average_volume_30d: 40,101,502.4333
+- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
+- excess_returns: {'1M': 5.37, '3M': -7.49, '6M': -13.68, '1Y': -42.56}
+- latest_volume: 45,936,500.0000
+- average_volume_30d: 40,483,876.6667
 
 ## News
 
-14点
+17点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベント後の平均株価反応が 1.74% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 2.50% とプラスです。
 
 Evidence
 
@@ -170,10 +170,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 2
-- negative_count: 1
-- sentiment_net_ratio: 0.3300
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 6
 
 ## Note
 

@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -0.94%
+- 市場全体の1Mモメンタム平均: 1.72%
 - ニュース件数: 239
 - Event数: 239
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-19T00:53:01+00:00 / NVDA / Motley Fool: If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today
-- 2026-12-19T00:34:06+00:00 / AAPL / 24/7 Wall St.: Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment
-- 2026-12-19T00:25:47+00:00 / NVDA / Simply Wall St.: Does AI Server Demand Change The Bull Case For Dell (DELL)?
-- 2026-12-19T00:20:03+00:00 / NVDA / Motley Fool: Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.
-- 2026-12-19T00:08:33+00:00 / NKE / TIKR: Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn’t Cheap
+- 2026-12-22T02:50:02+00:00 / NFLX / Motley Fool: Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a 投資判断表現.
+- 2026-12-22T02:15:43+00:00 / AVGO / Stocktwits: Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027
+- 2026-12-22T02:09:10+00:00 / MSFT / Simply Wall St.: How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning
+- 2026-12-22T02:03:57+00:00 / AAPL / 24/7 Wall St.: Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000
+- 2026-12-22T01:43:02+00:00 / GOOGL / Motley Fool: Is Alphabet Stock a 投資判断表現 After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?
 
 ### 注目イベント
 
-- 2026-12-18T18:46:44+00:00 / NKE: How Nike lost its edge — and its customers (株価反応: -6.65%, 出来高: 73.44M)
-- 2026-12-18T18:07:15+00:00 / NKE: Analyst says Nike has a major problem: 'Big is the enemy of cool' (株価反応: -6.65%, 出来高: 73.44M)
-- 2026-12-18T15:33:05+00:00 / NKE: Nike's core problem: 'Big is the enemy of cool' (株価反応: -6.65%, 出来高: 73.44M)
-- 2026-12-18T15:20:36+00:00 / NKE: Nike's downward spiral continues with no end insight (株価反応: -6.65%, 出来高: 73.44M)
-- 2026-12-18T15:08:40+00:00 / NKE: Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? (株価反応: -6.65%, 出来高: 73.44M)
+- 2026-12-18T20:12:15+00:00 / CMCSA: Better Entertainment Stock for 2027: Comcast vs. Walt Disney (株価反応: 4.23%, 出来高: 77.30M)
+- 2026-12-18T18:47:17+00:00 / CMCSA: Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout (株価反応: 4.23%, 出来高: 77.30M)
+- 2026-12-18T15:37:00+00:00 / CMCSA: Can Disney's Experiences Segment Keep Powering the Stock's Upside Run? (株価反応: 4.23%, 出来高: 77.30M)
+- 2026-12-18T10:13:25+00:00 / CMCSA: Wall Street Wrap – WEN, GM And CMCSA Stocks Win Analysts While WOOF, NBIS And STLA Face Doubts (株価反応: 4.23%, 出来高: 77.30M)
+- 2026-12-17T23:36:54+00:00 / CMCSA: A $400,000 Portfolio in Prudential, Comcast and Regions Financial Pays $20,585 a Year in Dividends. Here’s What Happens if One Cuts (株価反応: 4.23%, 出来高: 77.30M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 65.17 | 17.41 | 11.81 | 5.29% | 59 |
-| Consumer Cyclical | 6 | 58.17 | 89.61 | 9.03 | -1.58% | 60 |
-| Technology | 12 | 67.67 | 34.08 | 10.11 | -3.74% | 120 |
+| Communication Services | 6 | 65.33 | 17.42 | 11.93 | 9.19% | 60 |
+| Consumer Cyclical | 6 | 58.33 | 89.62 | 9.05 | 0.87% | 60 |
+| Technology | 12 | 63.17 | 33.67 | 10.19 | -1.59% | 119 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
 | Communication Services | Positive | High | Good |
-| Consumer Cyclical | Weak | High | Neutral |
+| Consumer Cyclical | Positive | High | Neutral |
 | Technology | Weak | High | Good |
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 1/3 です。
+市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 2/3 です。
 
 参照Knowledge: market_psychology.md
 
