@@ -4,10 +4,10 @@
 
 ## Overview
 
-- 生成日時: 2026-12-21T21:58:40.981724-05:00
-- Validation件数: 5450
+- 生成日時: 2026-12-22T20:55:39.451551-05:00
+- Validation件数: 5495
 - 完了済みValidation: 2426
-- 未完了Validation: 3024
+- 未完了Validation: 3069
 - 成功率: 43.32%
 - 失敗率: 46.54%
 - Result Counts(期間完了分): {'Excellent': 805, 'Poor': 1129, 'Neutral': 246, 'Good': 246}
@@ -18,24 +18,24 @@
 | --- | --- | --- | --- | --- |
 | Excellent | 805 | 805 | 100.00% | 0.00% |
 | Good | 246 | 246 | 100.00% | 0.00% |
-| Neutral | 3270 | 246 | 0.00% | 0.00% |
+| Neutral | 3315 | 246 | 0.00% | 0.00% |
 | Poor | 1129 | 1129 | 0.00% | 100.00% |
 
 ## Score Accuracy
 
 | Score Bucket | Total | Completed | Result Counts |
 | --- | --- | --- | --- |
-| High Score (75+) | 340 | 150 | {'Excellent': 24, 'Good': 33, 'Neutral': 30, 'Poor': 63, 'Unknown': 0, 'Pending': 190} |
-| Mid Score (60-74) | 4495 | 2012 | {'Excellent': 718, 'Good': 203, 'Neutral': 202, 'Poor': 889, 'Unknown': 0, 'Pending': 2483} |
-| Low Score (<60) | 615 | 264 | {'Excellent': 63, 'Good': 10, 'Neutral': 14, 'Poor': 177, 'Unknown': 0, 'Pending': 351} |
+| High Score (75+) | 345 | 150 | {'Excellent': 24, 'Good': 33, 'Neutral': 30, 'Poor': 63, 'Unknown': 0, 'Pending': 195} |
+| Mid Score (60-74) | 4325 | 1910 | {'Excellent': 660, 'Good': 167, 'Neutral': 171, 'Poor': 912, 'Unknown': 0, 'Pending': 2415} |
+| Low Score (<60) | 825 | 366 | {'Excellent': 121, 'Good': 46, 'Neutral': 45, 'Poor': 154, 'Unknown': 0, 'Pending': 459} |
 | Unknown | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
 
 ## Confidence Accuracy
 
 | Confidence | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
-| High | 2905 | 1421 | 48.14% | 43.35% | 121 |
-| Medium | 2545 | 1005 | 36.52% | 51.04% | 125 |
+| High | 2910 | 1421 | 48.14% | 43.35% | 121 |
+| Medium | 2585 | 1005 | 36.52% | 51.04% | 125 |
 
 ## Signal Strength Accuracy
 
@@ -43,7 +43,7 @@ Confidence(データ充足度)と分離したシグナル強度別の成績で�
 
 | Signal Strength | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
-| Strong | 4055 | 1779 | 41.77% | 47.95% | 183 |
+| Strong | 4100 | 1779 | 41.77% | 47.95% | 183 |
 | Moderate | 935 | 371 | 45.01% | 45.28% | 36 |
 | Unknown | 460 | 276 | 51.09% | 39.13% | 27 |
 
@@ -51,15 +51,15 @@ Confidence(データ充足度)と分離したシグナル強度別の成績で�
 
 | Sector | Total | Completed | Success Rate | Failure Rate | Neutral |
 | --- | --- | --- | --- | --- | --- |
-| Communication Services | 1105 | 491 | 43.38% | 46.44% | 50 |
-| Consumer Cyclical | 475 | 191 | 35.08% | 46.60% | 35 |
-| Technology | 3870 | 1744 | 44.21% | 46.56% | 161 |
+| Communication Services | 1115 | 491 | 43.38% | 46.44% | 50 |
+| Consumer Cyclical | 480 | 191 | 35.08% | 46.60% | 35 |
+| Technology | 3900 | 1744 | 44.21% | 46.56% | 161 |
 
 ## Event Accuracy
 
 | Event Bucket | Total | Completed | Result Counts |
 | --- | --- | --- | --- |
-| Has Events | 5450 | 2426 | {'Excellent': 805, 'Good': 246, 'Neutral': 246, 'Poor': 1129, 'Unknown': 0, 'Pending': 3024} |
+| Has Events | 5495 | 2426 | {'Excellent': 805, 'Good': 246, 'Neutral': 246, 'Poor': 1129, 'Unknown': 0, 'Pending': 3069} |
 | No Events | 0 | 0 | {'Excellent': 0, 'Good': 0, 'Neutral': 0, 'Poor': 0, 'Unknown': 0, 'Pending': 0} |
 
 ## Success Patterns

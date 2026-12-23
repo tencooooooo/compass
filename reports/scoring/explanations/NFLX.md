@@ -5,20 +5,21 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 63 / 100
-- Confidence: High
+- Total Score: 57 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -107,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 17.9176
-- forward_pe: 16.7852
-- peg_ratio: 0.6800
-- price_to_book: 8.8432
+- trailing_pe: 18.2659
+- forward_pe: 16.8157
+- peg_ratio: 0.7100
+- price_to_book: 8.8615
 - sector_peer_count: 10
 - trailing_pe_percentile: 66.6700
 - trailing_pe_peer_count: 10
@@ -131,7 +132,7 @@ Evidence
 - 3M の対SPY超過リターンは -7.49pt と、市場を小幅に下回っています。
 - 6M の対SPY超過リターンは -13.68pt と、市場を大きく下回っています。
 - 1Y の対SPY超過リターンは -42.56pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.13 倍で、通常水準の流動性があります。
+- 直近出来高が30日平均の 1.14 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -147,18 +148,18 @@ Evidence
 - benchmark: SPY
 - benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
 - excess_returns: {'1M': 5.37, '3M': -7.49, '6M': -13.68, '1Y': -42.56}
-- latest_volume: 45,936,500.0000
-- average_volume_30d: 40,483,876.6667
+- latest_volume: 46,011,100.0000
+- average_volume_30d: 40,486,363.3333
 
 ## News
 
-17点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 2.50% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -169,11 +170,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 3
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

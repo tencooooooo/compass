@@ -7,8 +7,8 @@
 - 取得対象企業数: 24
 - セクター数: 3
 - 市場全体の1Mモメンタム平均: 1.72%
-- ニュース件数: 239
-- Event数: 239
+- ニュース件数: 240
+- Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
 
 ### セクター構成
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-22T02:50:02+00:00 / NFLX / Motley Fool: Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a 投資判断表現.
-- 2026-12-22T02:15:43+00:00 / AVGO / Stocktwits: Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027
-- 2026-12-22T02:09:10+00:00 / MSFT / Simply Wall St.: How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning
-- 2026-12-22T02:03:57+00:00 / AAPL / 24/7 Wall St.: Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000
-- 2026-12-22T01:43:02+00:00 / GOOGL / Motley Fool: Is Alphabet Stock a 投資判断表現 After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?
+- 2026-12-23T01:27:22+00:00 / AAPL / Stocktwits: From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
+- 2026-12-23T01:27:22+00:00 / AMZN / Stocktwits: From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
+- 2026-12-23T01:09:06+00:00 / AMAT / Simply Wall St.: What Could New Export Rules Mean For Applied Materials (AMAT)?
+- 2026-12-23T01:05:02+00:00 / NKE / Motley Fool: Lululemon vs. Nike: Which Beaten-Down Stock Is the Better 投資判断表現 for 2027?
+- 2026-12-23T00:47:24+00:00 / ORCL / Insider Monkey: Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks
 
 ### 注目イベント
 
-- 2026-12-18T20:12:15+00:00 / CMCSA: Better Entertainment Stock for 2027: Comcast vs. Walt Disney (株価反応: 4.23%, 出来高: 77.30M)
-- 2026-12-18T18:47:17+00:00 / CMCSA: Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout (株価反応: 4.23%, 出来高: 77.30M)
-- 2026-12-18T15:37:00+00:00 / CMCSA: Can Disney's Experiences Segment Keep Powering the Stock's Upside Run? (株価反応: 4.23%, 出来高: 77.30M)
-- 2026-12-18T10:13:25+00:00 / CMCSA: Wall Street Wrap – WEN, GM And CMCSA Stocks Win Analysts While WOOF, NBIS And STLA Face Doubts (株価反応: 4.23%, 出来高: 77.30M)
-- 2026-12-17T23:36:54+00:00 / CMCSA: A $400,000 Portfolio in Prudential, Comcast and Regions Financial Pays $20,585 a Year in Dividends. Here’s What Happens if One Cuts (株価反応: 4.23%, 出来高: 77.30M)
+- 2026-12-21T20:50:04+00:00 / CMCSA: Disney Stock At $129: Parks Bet, Not Marvel? (株価反応: -1.47%, 出来高: 25.66M)
+- 2026-12-21T20:20:07+00:00 / CMCSA: Why Did Charter Stock Jump? (株価反応: -1.47%, 出来高: 25.66M)
+- 2026-12-21T19:10:18+00:00 / CMCSA: Comcast Rally Could Be Cut Short as 2026 Winds Down (株価反応: -1.47%, 出来高: 25.66M)
+- 2026-12-21T18:50:08+00:00 / CMCSA: Why Should Comcast Stock Holders Watch This One Number? (株価反応: -1.47%, 出来高: 25.66M)
+- 2026-12-21T19:58:42+00:00 / HD: Best Blue-Chip Dividend Stocks to 投資判断表現 for 2027 and Beyond (株価反応: -1.40%, 出来高: 3.63M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 65.33 | 17.42 | 11.93 | 9.19% | 60 |
-| Consumer Cyclical | 6 | 58.33 | 89.62 | 9.05 | 0.87% | 60 |
-| Technology | 12 | 63.17 | 33.67 | 10.19 | -1.59% | 119 |
+| Communication Services | 6 | 60.83 | 17.81 | 11.84 | 9.19% | 60 |
+| Consumer Cyclical | 6 | 53.83 | 86.17 | 8.99 | 0.87% | 60 |
+| Technology | 12 | 60.83 | 33.02 | 10.10 | -1.59% | 120 |
 
 ## 市場トレンド
 
@@ -53,7 +53,7 @@
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 239 件で、ポジティブなモメンタムのセクターは 2/3 です。
+市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 2/3 です。
 
 参照Knowledge: market_psychology.md
 

@@ -5,20 +5,21 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 60 / 100
-- Confidence: High
+- Total Score: 61 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
+- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +109,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 107.8932
-- forward_pe: 28.6237
-- peg_ratio: 14.3200
-- price_to_book: 12.1086
+- trailing_pe: 101.6325
+- forward_pe: 27.0156
+- peg_ratio: 14.2600
+- price_to_book: 11.4060
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -132,7 +133,7 @@ Evidence
 - 3M の対SPY超過リターンは -13.94pt と、市場を大きく下回っています。
 - 6M の対SPY超過リターンは -3.16pt と、市場を小幅に下回っています。
 - 1Y の対SPY超過リターンが +141.48pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.54 倍で、市場関心はやや弱めです。
+- 直近出来高が30日平均の 0.55 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -148,18 +149,18 @@ Evidence
 - benchmark: SPY
 - benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
 - excess_returns: {'1M': 0.71, '3M': -13.94, '6M': -3.16, '1Y': 141.48}
-- latest_volume: 19,914,900.0000
-- average_volume_30d: 36,581,250.0000
+- latest_volume: 19,962,500.0000
+- average_volume_30d: 36,582,836.6667
 
 ## News
 
-8点
+9点
 
 理由
 
-- ニュース件数は 9 件で、情報量に応じて 2.7 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 3 件(純比率 +0.14)で、センチメントは 4.6 点です。
-- イベント後の平均株価反応が -1.54% と弱く、注意が必要です。
+- ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
+- 見出し・要約から好悪材料を分類できなかったため、センチメントは中立の4.0点としています。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -169,12 +170,16 @@ Evidence
 
 使用データ
 
-- news_count: 9
-- positive_count: 4
-- negative_count: 3
-- sentiment_net_ratio: 0.1400
-- event_count: 9
-- events_with_price_reaction: 8
+- news_count: 10
+- positive_count: 0
+- negative_count: 0
+- sentiment_net_ratio: N/A
+- event_count: 10
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 
