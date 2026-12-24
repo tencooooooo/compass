@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 62 / 100
+- Total Score: 64 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.7394
-- forward_pe: 13.3237
+- trailing_pe: 12.9283
+- forward_pe: 13.5213
 - peg_ratio: 1.2900
-- price_to_book: 5.7051
+- price_to_book: 5.7897
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-2点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは -0.01pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -11.13pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -18.49pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -12.83pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.74 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +2.52pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -12.73pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -17.09pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -13.97pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.86 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: 2.5042
-- 3M: -16.2420
-- 6M: -18.2037
-- 1Y: -3.1727
+- 1M: 8.5023
+- 3M: -17.5175
+- 6M: -17.1401
+- 1Y: -5.7164
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': -0.01, '3M': -11.13, '6M': -18.49, '1Y': -12.83}
-- latest_volume: 9,020,700.0000
-- average_volume_30d: 12,237,770.0000
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': 2.52, '3M': -12.73, '6M': -17.09, '1Y': -13.97}
+- latest_volume: 10,293,300.0000
+- average_volume_30d: 12,030,786.6667
 
 ## News
 
-11点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -170,9 +170,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
+- positive_count: 1
 - negative_count: 1
-- sentiment_net_ratio: 0.5000
+- sentiment_net_ratio: 0.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Lowe's Companies, Inc.
-- Total Score: 45 / 100
+- Total Score: 46 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 45 点を獲得し、シグナル充足率は 45.0% です。
+- データが確認できた 100 点満点のうち 46 点を獲得し、シグナル充足率は 46.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -100,7 +100,7 @@ Evidence
 - PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - Forward PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
-- PBR は -18.97 で、指標がマイナスのため加点対象外です。
+- PBR は -19.10 で、指標がマイナスのため加点対象外です。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -110,10 +110,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 18.1745
-- forward_pe: 17.1720
+- trailing_pe: 18.2239
+- forward_pe: 17.2909
 - peg_ratio: 28.6000
-- price_to_book: -18.9669
+- price_to_book: -19.0982
 - sector_peer_count: 10
 - trailing_pe_percentile: 11.1100
 - trailing_pe_peer_count: 10
@@ -126,14 +126,14 @@ Evidence
 
 ## Momentum
 
-9点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは -4.09pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンが +15.80pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +1.98pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -20.67pt と、市場を大きく下回っています。
+- 1M の対SPY超過リターンは -7.88pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンが +18.71pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは -0.90pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -16.17pt と、市場を大きく下回っています。
 - 直近出来高が30日平均の 0.78 倍で、市場関心はやや弱めです。
 
 Evidence
@@ -143,25 +143,25 @@ Evidence
 
 使用データ
 
-- 1M: -1.5789
-- 3M: 10.6929
-- 6M: 2.2703
-- 1Y: -11.0162
+- 1M: -1.9018
+- 3M: 13.9280
+- 6M: -0.9438
+- 1Y: -7.9176
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': -4.09, '3M': 15.8, '6M': 1.98, '1Y': -20.67}
-- latest_volume: 2,514,700.0000
-- average_volume_30d: 3,226,546.6667
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': -7.88, '3M': 18.71, '6M': -0.9, '1Y': -16.17}
+- latest_volume: 2,495,900.0000
+- average_volume_30d: 3,207,313.3333
 
 ## News
 
-9点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
-- イベント後の平均株価反応が -1.15% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が 0.18% と中立圏です。
 
 Evidence
 
@@ -172,11 +172,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 2
-- sentiment_net_ratio: 0.2000
+- positive_count: 2
+- negative_count: 1
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 5
+- events_with_price_reaction: 6
 
 ## Note
 

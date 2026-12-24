@@ -6,15 +6,15 @@
 
 - 銘柄数: 6
 - 銘柄: GOOGL, META, NFLX, DIS, CMCSA, TMUS
-- 平均スコア: 60.83
-- 平均PER: 17.81
-- 平均EPS: 11.84
-- 平均1Mモメンタム: 9.19%
+- 平均スコア: 60.33
+- 平均PER: 17.89
+- 平均EPS: 11.87
+- 平均1Mモメンタム: 12.54%
 - ニュース件数: 60
 
 ### Trend
 
-- Momentum: Positive
+- Momentum: Strong
 - News: High
 - Financial Health: Good
 
@@ -22,21 +22,21 @@
 
 | Ticker | 会社名 | Score | PER | EPS | 1M Momentum | News |
 | --- | --- | --- | --- | --- | --- | --- |
-| GOOGL | Alphabet Inc. | 61.00 | 15.00 | 19.33 | 6.50% | 10 |
-| META | Meta Platforms, Inc. | 68.00 | 24.98 | 29.31 | 21.27% | 10 |
-| NFLX | Netflix, Inc. | 57.00 | 18.27 | 3.46 | 7.89% | 10 |
-| DIS | The Walt Disney Company | 62.00 | 23.47 | 5.63 | 9.56% | 10 |
-| CMCSA | Comcast Corporation | 60.00 | 8.52 | 3.16 | 5.51% | 10 |
-| TMUS | T-Mobile US, Inc. | 57.00 | 16.65 | 10.15 | 4.43% | 10 |
+| GOOGL | Alphabet Inc. | 62.00 | 14.97 | 19.33 | 9.37% | 10 |
+| META | Meta Platforms, Inc. | 65.00 | 24.91 | 29.31 | 30.63% | 10 |
+| NFLX | Netflix, Inc. | 58.00 | 18.66 | 3.47 | 11.40% | 10 |
+| DIS | The Walt Disney Company | 60.00 | 23.72 | 5.69 | 12.88% | 10 |
+| CMCSA | Comcast Corporation | 65.00 | 8.36 | 3.24 | 8.15% | 10 |
+| TMUS | T-Mobile US, Inc. | 52.00 | 16.70 | 10.15 | 2.80% | 10 |
 
 ## Consumer Cyclical
 
 - 銘柄数: 6
 - 銘柄: AMZN, TSLA, HD, MCD, NKE, LOW
-- 平均スコア: 53.83
-- 平均PER: 86.17
-- 平均EPS: 8.99
-- 平均1Mモメンタム: 0.87%
+- 平均スコア: 57.00
+- 平均PER: 86.54
+- 平均EPS: 9.01
+- 平均1Mモメンタム: 4.17%
 - ニュース件数: 60
 
 ### Trend
@@ -49,26 +49,26 @@
 
 | Ticker | 会社名 | Score | PER | EPS | 1M Momentum | News |
 | --- | --- | --- | --- | --- | --- | --- |
-| AMZN | Amazon.com, Inc. | 79.00 | 22.06 | 12.37 | 4.76% | 10 |
-| TSLA | Tesla, Inc. | 49.00 | 412.80 | 0.95 | 4.58% | 10 |
-| HD | The Home Depot, Inc. | 47.00 | 23.19 | 14.25 | -2.07% | 10 |
-| MCD | McDonald's Corporation | 51.00 | 22.46 | 12.64 | 4.10% | 10 |
-| NKE | NIKE, Inc. | 52.00 | 18.33 | 1.78 | -4.57% | 10 |
-| LOW | Lowe's Companies, Inc. | 45.00 | 18.17 | 11.92 | -1.58% | 10 |
+| AMZN | Amazon.com, Inc. | 81.00 | 22.09 | 12.37 | 10.54% | 10 |
+| TSLA | Tesla, Inc. | 57.00 | 414.76 | 0.95 | 13.40% | 10 |
+| HD | The Home Depot, Inc. | 54.00 | 23.26 | 14.25 | -1.90% | 10 |
+| MCD | McDonald's Corporation | 51.00 | 22.34 | 12.75 | 4.63% | 10 |
+| NKE | NIKE, Inc. | 53.00 | 18.54 | 1.78 | 0.22% | 10 |
+| LOW | Lowe's Companies, Inc. | 46.00 | 18.22 | 11.97 | -1.90% | 10 |
 
 ## Technology
 
 - 銘柄数: 12
 - 銘柄: AAPL, MSFT, NVDA, AMD, AVGO, ORCL, CRM, ADBE, QCOM, TXN, NOW, AMAT
-- 平均スコア: 60.83
-- 平均PER: 33.02
-- 平均EPS: 10.10
-- 平均1Mモメンタム: -1.59%
+- 平均スコア: 59.83
+- 平均PER: 33.67
+- 平均EPS: 10.00
+- 平均1Mモメンタム: 3.97%
 - ニュース件数: 120
 
 ### Trend
 
-- Momentum: Weak
+- Momentum: Positive
 - News: High
 - Financial Health: Good
 
@@ -76,15 +76,15 @@
 
 | Ticker | 会社名 | Score | PER | EPS | 1M Momentum | News |
 | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | Apple Inc. | 55.00 | 38.03 | 8.98 | -2.06% | 10 |
-| MSFT | Microsoft Corporation | 67.00 | 23.95 | 19.16 | -7.93% | 10 |
-| NVDA | NVIDIA Corporation | 62.00 | 14.49 | 9.31 | -2.96% | 10 |
-| AMD | Advanced Micro Devices, Inc. | 61.00 | 101.63 | 4.68 | 3.22% | 10 |
-| AVGO | Broadcom Inc. | 63.00 | 41.78 | 9.31 | 15.54% | 10 |
-| ORCL | Oracle Corporation | 56.00 | 20.15 | 5.86 | 9.41% | 10 |
-| CRM | Salesforce, Inc. | 69.00 | 13.79 | 11.22 | -15.01% | 10 |
-| ADBE | Adobe Inc. | 61.00 | 11.27 | 18.27 | -8.60% | 10 |
-| QCOM | QUALCOMM Incorporated | 62.00 | 12.74 | 12.70 | 2.50% | 10 |
-| TXN | Texas Instruments Incorporated | 62.00 | 37.85 | 7.71 | 4.65% | 10 |
-| NOW | ServiceNow, Inc. | 51.00 | 56.76 | 1.39 | -11.57% | 10 |
-| AMAT | Applied Materials, Inc. | 61.00 | 23.77 | 12.62 | -6.25% | 10 |
+| AAPL | Apple Inc. | 56.00 | 38.18 | 8.97 | -0.30% | 10 |
+| MSFT | Microsoft Corporation | 61.00 | 24.02 | 19.16 | -5.29% | 10 |
+| NVDA | NVIDIA Corporation | 56.00 | 15.86 | 8.88 | 7.66% | 10 |
+| AMD | Advanced Micro Devices, Inc. | 60.00 | 104.19 | 4.68 | 12.08% | 10 |
+| AVGO | Broadcom Inc. | 63.00 | 42.93 | 9.31 | 28.00% | 10 |
+| ORCL | Oracle Corporation | 58.00 | 20.60 | 5.72 | 16.67% | 10 |
+| CRM | Salesforce, Inc. | 72.00 | 13.71 | 11.22 | -14.12% | 10 |
+| ADBE | Adobe Inc. | 65.00 | 11.04 | 18.57 | -5.43% | 10 |
+| QCOM | QUALCOMM Incorporated | 64.00 | 12.93 | 12.70 | 8.50% | 10 |
+| TXN | Texas Instruments Incorporated | 56.00 | 39.00 | 7.53 | 10.66% | 10 |
+| NOW | ServiceNow, Inc. | 54.00 | 56.17 | 1.39 | -9.94% | 10 |
+| AMAT | Applied Materials, Inc. | 53.00 | 25.37 | 11.91 | -0.89% | 10 |

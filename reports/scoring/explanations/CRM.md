@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 69 / 100
+- Total Score: 72 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 69 点を獲得し、シグナル充足率は 69.0% です。
+- データが確認できた 100 点満点のうち 72 点を獲得し、シグナル充足率は 72.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.7870
-- forward_pe: 9.6083
+- trailing_pe: 13.7077
+- forward_pe: 9.5530
 - peg_ratio: 0.3100
-- price_to_book: 3.0060
+- price_to_book: 2.9887
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -128,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -17.53pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -28.11pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +1.43pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -48.82pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.98 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -20.10pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -29.92pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは +1.77pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -48.16pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.90 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: -15.0143
-- 3M: -33.2188
-- 6M: 1.7216
-- 1Y: -39.1680
+- 1M: -14.1151
+- 3M: -34.7060
+- 6M: 1.7271
+- 1Y: -39.9065
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': -17.53, '3M': -28.11, '6M': 1.43, '1Y': -48.82}
-- latest_volume: 9,173,300.0000
-- average_volume_30d: 9,389,850.0000
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': -20.1, '3M': -29.92, '6M': 1.77, '1Y': -48.16}
+- latest_volume: 8,514,300.0000
+- average_volume_30d: 9,451,500.0000
 
 ## News
 
-10点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,8 +171,8 @@ Evidence
 
 - news_count: 10
 - positive_count: 3
-- negative_count: 2
-- sentiment_net_ratio: 0.2000
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

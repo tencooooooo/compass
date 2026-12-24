@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 61 / 100
+- Total Score: 62 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,9 +17,8 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
+- 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.9984
-- forward_pe: 18.8279
+- trailing_pe: 14.9726
+- forward_pe: 18.7955
 - peg_ratio: 0.5100
-- price_to_book: 5.4043
+- price_to_book: 5.3950
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
@@ -128,15 +127,15 @@ Evidence
 
 ## Momentum
 
-6点
+5点
 
 理由
 
-- 1M の対SPY超過リターンは +3.99pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -12.20pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -16.34pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -13.46pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 1.02 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +3.39pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -9.33pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -15.87pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -13.61pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.61 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: 6.5003
-- 3M: -17.3073
-- 6M: -16.0516
-- 1Y: -3.8059
+- 1M: 9.3685
+- 3M: -14.1155
+- 6M: -15.9170
+- 1Y: -5.3561
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': 3.99, '3M': -12.2, '6M': -16.34, '1Y': -13.46}
-- latest_volume: 37,831,000.0000
-- average_volume_30d: 36,938,640.0000
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': 3.39, '3M': -9.33, '6M': -15.87, '1Y': -13.61}
+- latest_volume: 22,220,500.0000
+- average_volume_30d: 36,462,726.6667
 
 ## News
 
-10点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- イベント後の平均株価反応が -0.08% と中立圏です。
 
 Evidence
 
@@ -178,11 +177,7 @@ Evidence
 - negative_count: 1
 - sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 1
 
 ## Note
 

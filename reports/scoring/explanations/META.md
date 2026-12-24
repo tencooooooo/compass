@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 68 / 100
+- Total Score: 65 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 68 点を獲得し、シグナル充足率は 68.0% です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.9758
-- forward_pe: 20.5872
+- trailing_pe: 24.9137
+- forward_pe: 20.5360
 - peg_ratio: 1.5400
-- price_to_book: 6.8693
+- price_to_book: 6.8522
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-15点
+16点
 
 理由
 
-- 1M の対SPY超過リターンが +18.76pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは +3.27pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +28.42pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -0.56pt と、市場を小幅に下回っています。
-- 直近出来高が30日平均の 0.93 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +24.64pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは +3.24pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +31.52pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +3.24pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.80 倍で、通常水準の流動性があります。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: 21.2711
-- 3M: -1.8406
-- 6M: 28.7109
-- 1Y: 9.0983
+- 1M: 30.6254
+- 3M: -1.5455
+- 6M: 31.4716
+- 1Y: 11.4935
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': 18.76, '3M': 3.27, '6M': 28.42, '1Y': -0.56}
-- latest_volume: 14,087,800.0000
-- average_volume_30d: 15,187,253.3333
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': 24.64, '3M': 3.24, '6M': 31.52, '1Y': 3.24}
+- latest_volume: 11,998,200.0000
+- average_volume_30d: 14,949,083.3333
 
 ## News
 
-13点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,8 +171,8 @@ Evidence
 
 - news_count: 10
 - positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- negative_count: 1
+- sentiment_net_ratio: 0.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

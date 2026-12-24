@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: 1.72%
+- 市場全体の1Mモメンタム平均: 6.16%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,39 +21,39 @@
 
 ### 注目ニュース
 
-- 2026-12-23T01:27:22+00:00 / AAPL / Stocktwits: From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
-- 2026-12-23T01:27:22+00:00 / AMZN / Stocktwits: From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
-- 2026-12-23T01:09:06+00:00 / AMAT / Simply Wall St.: What Could New Export Rules Mean For Applied Materials (AMAT)?
-- 2026-12-23T01:05:02+00:00 / NKE / Motley Fool: Lululemon vs. Nike: Which Beaten-Down Stock Is the Better 投資判断表現 for 2027?
-- 2026-12-23T00:47:24+00:00 / ORCL / Insider Monkey: Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks
+- 2026-12-24T01:43:56+00:00 / NVDA / Investing.com: U.S. stock futures steady after Wall St gains on trade truce extension
+- 2026-12-24T01:20:02+00:00 / GOOGL / Motley Fool: Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a 投資判断表現)
+- 2026-12-24T01:20:02+00:00 / AMZN / Motley Fool: Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a 投資判断表現)
+- 2026-12-24T01:05:57+00:00 / NVDA / Motley Fool: Why Seabridge Gold Was a Golden Stock on Wednesday
+- 2026-12-24T00:31:33+00:00 / NVDA / BeInCrypto: Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia
 
 ### 注目イベント
 
-- 2026-12-21T20:50:04+00:00 / CMCSA: Disney Stock At $129: Parks Bet, Not Marvel? (株価反応: -1.47%, 出来高: 25.66M)
-- 2026-12-21T20:20:07+00:00 / CMCSA: Why Did Charter Stock Jump? (株価反応: -1.47%, 出来高: 25.66M)
-- 2026-12-21T19:10:18+00:00 / CMCSA: Comcast Rally Could Be Cut Short as 2026 Winds Down (株価反応: -1.47%, 出来高: 25.66M)
-- 2026-12-21T18:50:08+00:00 / CMCSA: Why Should Comcast Stock Holders Watch This One Number? (株価反応: -1.47%, 出来高: 25.66M)
-- 2026-12-21T19:58:42+00:00 / HD: Best Blue-Chip Dividend Stocks to 投資判断表現 for 2027 and Beyond (株価反応: -1.40%, 出来高: 3.63M)
+- 2026-12-22T16:19:52+00:00 / CMCSA: Versant Media rises after Len Blavatnik agrees to 投資判断表現 one-third voting stake (株価反応: 2.67%, 出来高: 25.30M)
+- 2026-12-22T06:38:46+00:00 / CMCSA: DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus — Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027 (株価反応: 2.67%, 出来高: 25.30M)
+- 2026-12-22T20:20:03+00:00 / TXN: Did Texas Instruments' Sales Really Earn Its Stock's Rise? (株価反応: -2.40%, 出来高: 5.67M)
+- 2026-12-22T16:00:03+00:00 / TXN: Are You Looking for a Top Momentum Pick? Why Texas Instruments (TXN) is a Great Choice (株価反応: -2.40%, 出来高: 5.67M)
+- 2026-12-22T15:57:00+00:00 / TXN: onsemi Declines 46% in 6 Months: 投資判断表現, 投資判断表現 or 投資判断表現 the Stock? (株価反応: -2.40%, 出来高: 5.67M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 60.83 | 17.81 | 11.84 | 9.19% | 60 |
-| Consumer Cyclical | 6 | 53.83 | 86.17 | 8.99 | 0.87% | 60 |
-| Technology | 12 | 60.83 | 33.02 | 10.10 | -1.59% | 120 |
+| Communication Services | 6 | 60.33 | 17.89 | 11.87 | 12.54% | 60 |
+| Consumer Cyclical | 6 | 57.00 | 86.54 | 9.01 | 4.17% | 60 |
+| Technology | 12 | 59.83 | 33.67 | 10.00 | 3.97% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Positive | High | Good |
+| Communication Services | Strong | High | Good |
 | Consumer Cyclical | Positive | High | Neutral |
-| Technology | Weak | High | Good |
+| Technology | Positive | High | Good |
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 2/3 です。
+市場はややリスクオン傾向と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 3/3 です。
 
 参照Knowledge: market_psychology.md
 

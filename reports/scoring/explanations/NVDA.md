@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 62 / 100
+- Total Score: 56 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.4930
-- forward_pe: 8.1173
+- trailing_pe: 15.8570
+- forward_pe: 8.4711
 - peg_ratio: 0.1600
-- price_to_book: 12.1756
+- price_to_book: 12.7062
 - sector_peer_count: 16
 - trailing_pe_percentile: 28.5700
 - trailing_pe_peer_count: 15
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-2点
+4点
 
 理由
 
-- 1M の対SPY超過リターンは -5.47pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -32.99pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -29.39pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -28.11pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.67 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +1.68pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -35.29pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -31.96pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -33.41pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.60 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,24 +145,24 @@ Evidence
 
 使用データ
 
-- 1M: -2.9552
-- 3M: -38.1019
-- 6M: -29.1019
-- 1Y: -18.4578
+- 1M: 7.6600
+- 3M: -40.0711
+- 6M: -32.0116
+- 1Y: -25.1550
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': -5.47, '3M': -32.99, '6M': -29.39, '1Y': -28.11}
-- latest_volume: 239,648,200.0000
-- average_volume_30d: 355,574,156.6667
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': 1.68, '3M': -35.29, '6M': -31.96, '1Y': -33.41}
+- latest_volume: 206,874,000.0000
+- average_volume_30d: 347,045,980.0000
 
 ## News
 
-13点
+5点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -174,9 +174,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 0
+- negative_count: 1
+- sentiment_net_ratio: -1.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

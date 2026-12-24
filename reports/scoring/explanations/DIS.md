@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Walt Disney Company
-- Total Score: 62 / 100
+- Total Score: 60 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -113,10 +113,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.4725
-- forward_pe: 15.4030
+- trailing_pe: 23.7153
+- forward_pe: 15.7014
 - peg_ratio: 0.6100
-- price_to_book: 2.0545
+- price_to_book: 2.0979
 - sector_peer_count: 10
 - trailing_pe_percentile: 77.7800
 - trailing_pe_peer_count: 10
@@ -133,11 +133,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +7.05pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +32.01pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +27.94pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +9.01pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.88 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは +6.90pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +33.51pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +32.76pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +12.38pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.66 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -146,24 +146,24 @@ Evidence
 
 使用データ
 
-- 1M: 9.5598
-- 3M: 26.8981
-- 6M: 28.2286
-- 1Y: 18.6691
+- 1M: 12.8807
+- 3M: 28.7228
+- 6M: 32.7107
+- 1Y: 20.6375
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.51, '3M': -5.11, '6M': 0.29, '1Y': 9.65}
-- excess_returns: {'1M': 7.05, '3M': 32.01, '6M': 27.94, '1Y': 9.01}
-- latest_volume: 11,183,600.0000
-- average_volume_30d: 12,725,646.6667
+- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
+- excess_returns: {'1M': 6.9, '3M': 33.51, '6M': 32.76, '1Y': 12.38}
+- latest_volume: 8,445,500.0000
+- average_volume_30d: 12,754,386.6667
 
 ## News
 
-13点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -175,9 +175,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 5
+- negative_count: 2
+- sentiment_net_ratio: 0.4300
 - event_count: 10
 - events_with_price_reaction: 0
 

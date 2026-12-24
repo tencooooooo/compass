@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 59.083333333333336
-- 1M市場モメンタム平均: 1.7215130838395372
+- 市場平均スコア: 59.25
+- 1M市場モメンタム平均: 6.160187735091925
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,14 +15,17 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 75 | Primary Candidate | Medium | Strong |
-| TXN | Texas Instruments Incorporated | Technology | 72 | Watch Candidate | High | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 72 | Watch Candidate | Medium | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 81 | Primary Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 73 | Watch Candidate | Medium | Strong |
 | AMD | Advanced Micro Devices, Inc. | Technology | 67 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 66 | Watch Candidate | Medium | Strong |
-| AVGO | Broadcom Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
-| CRM | Salesforce, Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| AAPL | Apple Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
+| AVGO | Broadcom Inc. | Technology | 67 | Watch Candidate | Medium | Strong |
+| CMCSA | Comcast Corporation | Communication Services | 67 | Watch Candidate | Medium | Strong |
+| ADBE | Adobe Inc. | Technology | 66 | Watch Candidate | High | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 66 | Watch Candidate | High | Strong |
+| CRM | Salesforce, Inc. | Technology | 65 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 63 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 62 | Watch Candidate | Medium | Moderate |
+| GOOGL | Alphabet Inc. | Communication Services | 62 | Watch Candidate | Medium | Moderate |
 | DIS | The Walt Disney Company | Communication Services | 61 | Watch Candidate | Medium | Strong |
 
 ## Top Candidate
