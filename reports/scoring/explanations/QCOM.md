@@ -5,31 +5,30 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 64 / 100
-- Confidence: Medium
-- Signal Strength: Moderate
+- Total Score: 65 / 100
+- Confidence: High
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -108,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 12.9283
-- forward_pe: 13.5213
+- trailing_pe: 12.9811
+- forward_pe: 13.5765
 - peg_ratio: 1.2900
-- price_to_book: 5.7897
+- price_to_book: 5.8133
 - sector_peer_count: 16
 - trailing_pe_percentile: 14.2900
 - trailing_pe_peer_count: 15
@@ -124,15 +123,15 @@ Evidence
 
 ## Momentum
 
-6点
+2点
 
 理由
 
-- 1M の対SPY超過リターンは +2.52pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -12.73pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -17.09pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -13.97pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.86 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンは -2.18pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -11.05pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -19.58pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -12.19pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.53 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: 8.5023
-- 3M: -17.5175
-- 6M: -17.1401
-- 1Y: -5.7164
+- 1M: -0.1683
+- 3M: -15.0099
+- 6M: -18.9847
+- 1Y: -3.7521
 - benchmark: SPY
-- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
-- excess_returns: {'1M': 2.52, '3M': -12.73, '6M': -17.09, '1Y': -13.97}
-- latest_volume: 10,293,300.0000
-- average_volume_30d: 12,030,786.6667
+- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
+- excess_returns: {'1M': -2.18, '3M': -11.05, '6M': -19.58, '1Y': -12.19}
+- latest_volume: 6,282,800.0000
+- average_volume_30d: 11,919,530.0000
 
 ## News
 
-9点
+14点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が 1.48% とプラスです。
 
 Evidence
 
@@ -170,15 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 1
-- sentiment_net_ratio: 0.0000
+- positive_count: 4
+- negative_count: 2
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 2
 
 ## Note
 

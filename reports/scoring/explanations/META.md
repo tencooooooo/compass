@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Meta Platforms, Inc.
-- Total Score: 65 / 100
+- Total Score: 61 / 100
 - Confidence: Medium
-- Signal Strength: Strong
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -24,12 +24,12 @@ Medium
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.9137
-- forward_pe: 20.5360
+- trailing_pe: 25.1412
+- forward_pe: 20.7236
 - peg_ratio: 1.5400
-- price_to_book: 6.8522
+- price_to_book: 6.9148
 - sector_peer_count: 10
 - trailing_pe_percentile: 88.8900
 - trailing_pe_peer_count: 10
@@ -124,15 +124,15 @@ Evidence
 
 ## Momentum
 
-16点
+13点
 
 理由
 
-- 1M の対SPY超過リターンが +24.64pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは +3.24pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +31.52pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +3.24pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.80 倍で、通常水準の流動性があります。
+- 1M の対SPY超過リターンが +20.27pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは -2.06pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンが +34.13pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +2.32pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.55 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: 30.6254
-- 3M: -1.5455
-- 6M: 31.4716
-- 1Y: 11.4935
+- 1M: 22.2855
+- 3M: -6.0201
+- 6M: 34.7201
+- 1Y: 10.7573
 - benchmark: SPY
-- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
-- excess_returns: {'1M': 24.64, '3M': 3.24, '6M': 31.52, '1Y': 3.24}
-- latest_volume: 11,998,200.0000
-- average_volume_30d: 14,949,083.3333
+- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
+- excess_returns: {'1M': 20.27, '3M': -2.06, '6M': 34.13, '1Y': 2.32}
+- latest_volume: 8,122,100.0000
+- average_volume_30d: 14,785,466.6667
 
 ## News
 
-9点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -170,9 +170,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 1
-- sentiment_net_ratio: 0.0000
+- positive_count: 2
+- negative_count: 3
+- sentiment_net_ratio: -0.2000
 - event_count: 10
 - events_with_price_reaction: 0
 

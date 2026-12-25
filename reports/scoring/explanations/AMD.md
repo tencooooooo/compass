@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 60 / 100
+- Total Score: 63 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -109,10 +109,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 104.1923
-- forward_pe: 27.6960
+- trailing_pe: 102.7991
+- forward_pe: 27.2723
 - peg_ratio: 14.2600
-- price_to_book: 11.6932
+- price_to_book: 11.5369
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -129,11 +129,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +6.09pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -17.83pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -8.44pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンが +114.60pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.52pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -18.55pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -9.03pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンが +118.42pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.46 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -142,24 +142,24 @@ Evidence
 
 使用データ
 
-- 1M: 12.0762
-- 3M: -22.6111
-- 6M: -8.4850
-- 1Y: 122.8553
+- 1M: 7.5332
+- 3M: -22.5090
+- 6M: -8.4402
+- 1Y: 126.8528
 - benchmark: SPY
-- benchmark_returns: {'1M': 5.98, '3M': -4.78, '6M': -0.05, '1Y': 8.26}
-- excess_returns: {'1M': 6.09, '3M': -17.83, '6M': -8.44, '1Y': 114.6}
-- latest_volume: 24,893,900.0000
-- average_volume_30d: 35,703,933.3333
+- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
+- excess_returns: {'1M': 5.52, '3M': -18.55, '6M': -9.03, '1Y': 118.42}
+- latest_volume: 15,799,300.0000
+- average_volume_30d: 34,658,606.6667
 
 ## News
 
-8点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,9 +171,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 2
-- sentiment_net_ratio: -0.3300
+- positive_count: 4
+- negative_count: 1
+- sentiment_net_ratio: 0.6000
 - event_count: 10
 - events_with_price_reaction: 0
 

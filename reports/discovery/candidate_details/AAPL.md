@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-63 / 100
+66 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 14/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで -6.28pt と、市場を小幅に下回っています。
-- 3Mモメンタムは対SPYで +6.20pt と、市場並み以上です。
-- 6Mモメンタムは対SPYで +16.77pt と、市場を大きく上回っています。
+- 1Mモメンタムは対SPYで -3.92pt と、市場を小幅に下回っています。
+- 3Mモメンタムは対SPYで +5.97pt と、市場並み以上です。
+- 6Mモメンタムは対SPYで +24.06pt と、市場を大きく上回っています。
 
 ## Strengths
 
@@ -34,8 +34,8 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- 注意材料になり得るニュース表現が 1 件あります。
 - Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
+- TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Technology セクター全体の需要変化と競争環境を確認する必要があります。
@@ -48,7 +48,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 66.21%)
+Strong(シグナル充足率: 69.0%)
 
 ## Evidence
 
@@ -67,20 +67,20 @@ Strong(シグナル充足率: 66.21%)
 
 ## Metrics
 
-- scoring_total: 56.0
-- signal_earned_points: 62.9
+- scoring_total: 57.0
+- signal_earned_points: 65.55
 - signal_max_points: 95.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 17.0
 - financial_health_score: 14.0
-- valuation_score: 3.0
-- news_score: 9.0
-- momentum: {'1m': -0.2977548519795726, '3m': 1.4181765325617026, '6m': 16.7238730908073, '1y': 25.23471753886259}
+- valuation_score: 0.0
+- news_score: 13.0
+- momentum: {'1m': -1.9050057729699466, '3m': 2.015406757116755, '6m': 24.654096770029373, '1y': 26.812177544683912}
 - benchmark: SPY
-- excess_momentum: {'1m': -6.28, '3m': 6.2, '6m': 16.77, '1y': 16.98}
-- positive_news: 1
-- watch_news: 1
+- excess_momentum: {'1m': -3.92, '3m': 5.97, '6m': 24.06, '1y': 18.38}
+- positive_news: 4
+- watch_news: 0
 - event_count: 10
 - events_with_reaction: 0
-- sector_average_score: 59.833333333333336
+- sector_average_score: 61.333333333333336
