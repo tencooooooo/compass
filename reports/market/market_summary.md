@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: 1.25%
+- 市場全体の1Mモメンタム平均: 2.91%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,35 +21,35 @@
 
 ### 注目ニュース
 
-- 2026-12-25T00:03:01+00:00 / DIS / Motley Fool: Avengers: Doomsday Opened to $977 Million, and Disney Gets Paid Long After the Credits Roll
-- 2026-12-25T00:00:00+00:00 / AMZN / TheStreet: Amazon, Walmart, Netflix forced to drop endless AI customer calls
-- 2026-12-24T23:27:17+00:00 / MSFT / Stocktwits: Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst
-- 2026-12-24T23:14:19+00:00 / AMAT / TIKR: USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”
-- 2026-12-24T22:36:22+00:00 / AVGO / Stocktwits: This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet
+- 2026-12-26T01:20:02+00:00 / NVDA / Motley Fool: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027
+- 2026-12-26T01:05:38+00:00 / DIS / Simply Wall St.: Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path
+- 2026-12-26T00:20:02+00:00 / NVDA / Motley Fool: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?
+- 2026-12-26T00:17:00+00:00 / GOOGL / TheStreet: Spotify and YouTube have a Jan. 1 problem
+- 2026-12-25T23:09:04+00:00 / AVGO / Simply Wall St.: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth
 
 ### 注目イベント
 
-- 2026-12-22T17:44:32+00:00 / ADBE: Mastercard, Adobe Bullish on Holiday Sales Trends (株価反応: 1.62%, 出来高: 3.74M)
-- 2026-12-22T14:32:29+00:00 / ADBE: Adobe (ADBE): Freemium User Expansion Positions Platform for Long-Term Monetization Conversion (株価反応: 1.62%, 出来高: 3.74M)
-- 2026-12-23T18:10:04+00:00 / QCOM: Why Did Marvell Stock Fall On Tuesday? (株価反応: 1.48%, 出来高: 6.28M)
-- 2026-12-23T15:52:13+00:00 / QCOM: Qualcomm Stock Faces A 2027 Test Between Cars And Phones (株価反応: 1.48%, 出来高: 6.28M)
-- 2026-12-23T20:55:24+00:00 / NKE: Nike turnaround outlook: cheap valuation but estimates keep falling (株価反応: 1.20%, 出来高: 17.01M)
+- 2026-12-24T16:37:35+00:00 / NOW: ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold (株価反応: 2.79%, 出来高: 6.88M)
+- 2026-12-24T16:15:06+00:00 / NOW: ServiceNow Lost Half Its Value, Not Its Customers (株価反応: 2.79%, 出来高: 6.88M)
+- 2026-12-24T14:08:53+00:00 / NOW: Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech (株価反応: 2.79%, 出来高: 6.88M)
+- 2026-12-24T12:24:16+00:00 / NOW: ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why (株価反応: 2.79%, 出来高: 6.88M)
+- 2026-12-24T18:09:11+00:00 / ADBE: AI Commerce Tools Could Be A Game Changer For Adobe (ADBE) (株価反応: 2.07%, 出来高: 2.19M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 59.83 | 18.16 | 11.84 | 10.28% | 60 |
-| Consumer Cyclical | 6 | 57.17 | 90.17 | 9.02 | 0.79% | 60 |
-| Technology | 12 | 61.33 | 33.50 | 10.10 | -3.04% | 120 |
+| Communication Services | 6 | 59.83 | 18.16 | 11.84 | 10.91% | 60 |
+| Consumer Cyclical | 6 | 56.17 | 90.17 | 9.02 | -0.38% | 60 |
+| Technology | 12 | 62.42 | 33.50 | 10.10 | 0.56% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
 | Communication Services | Strong | High | Good |
-| Consumer Cyclical | Positive | High | Neutral |
-| Technology | Weak | High | Good |
+| Consumer Cyclical | Weak | High | Neutral |
+| Technology | Positive | High | Good |
 
 ## 市場心理
 

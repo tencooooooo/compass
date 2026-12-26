@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NVIDIA Corporation
-- Total Score: 65 / 100
+- Total Score: 67 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- データが確認できた 100 点満点のうち 67 点を獲得し、シグナル充足率は 67.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -128,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -16.56pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -33.25pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -28.46pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -31.48pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.59 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -11.89pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -33.16pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -28.26pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -33.54pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.35 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: -14.5501
-- 3M: -37.2005
-- 6M: -27.8671
-- 1Y: -23.0415
+- 1M: -8.5747
+- 3M: -36.8833
+- 6M: -26.1333
+- 1Y: -24.7455
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -16.56, '3M': -33.25, '6M': -28.46, '1Y': -31.48}
-- latest_volume: 200,314,100.0000
-- average_volume_30d: 339,414,010.0000
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -11.89, '3M': -33.16, '6M': -28.26, '1Y': -33.54}
+- latest_volume: 116,821,500.0000
+- average_volume_30d: 332,000,900.0000
 
 ## News
 
-11点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -170,9 +170,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 1
-- sentiment_net_ratio: 0.5000
+- positive_count: 4
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

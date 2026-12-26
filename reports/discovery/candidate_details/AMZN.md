@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-77 / 100
+75 / 100
 
 ## Discovery Reasons
 
@@ -20,10 +20,10 @@
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +4.98pt と、市場並み以上です。
-- 3Mモメンタムは対SPYで +13.52pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +19.77pt と、市場を大きく上回っています。
-- 1Yモメンタムは対SPYで +11.18pt と、市場を大きく上回っています。
+- 1Mモメンタムは対SPYで +5.37pt と、市場並み以上です。
+- 3Mモメンタムは対SPYで +13.55pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +15.72pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +9.33pt と、市場並み以上です。
 
 ## Strengths
 
@@ -33,6 +33,7 @@
 ## Watch Points
 
 - Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
+- Consumer CyclicalのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Consumer Cyclical セクター全体の需要変化と競争環境を確認する必要があります。
@@ -45,7 +46,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 83.37%)
+Strong(シグナル充足率: 81.14%)
 
 ## Evidence
 
@@ -65,8 +66,8 @@ Strong(シグナル充足率: 83.37%)
 
 ## Metrics
 
-- scoring_total: 79.0
-- signal_earned_points: 76.7
+- scoring_total: 77.0
+- signal_earned_points: 74.65
 - signal_max_points: 92.0
 - weak_signals: []
 - scoring_signal_strength: Strong
@@ -74,11 +75,11 @@ Strong(シグナル充足率: 83.37%)
 - financial_health_score: 18.0
 - valuation_score: 16.0
 - news_score: 13.0
-- momentum: {'1m': 6.989306898228555, '3m': 9.567721904077544, '6m': 20.364740252062738, '1y': 19.616512277437298}
+- momentum: {'1m': 8.688413632040058, '3m': 9.828971628992935, '6m': 17.843477836623876, '1y': 18.122681216525265}
 - benchmark: SPY
-- excess_momentum: {'1m': 4.98, '3m': 13.52, '6m': 19.77, '1y': 11.18}
-- positive_news: 2
+- excess_momentum: {'1m': 5.37, '3m': 13.55, '6m': 15.72, '1y': 9.33}
+- positive_news: 3
 - watch_news: 0
 - event_count: 10
 - events_with_reaction: 0
-- sector_average_score: 57.166666666666664
+- sector_average_score: 56.166666666666664

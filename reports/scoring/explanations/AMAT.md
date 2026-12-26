@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Applied Materials, Inc.
-- Total Score: 54 / 100
+- Total Score: 57 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 3 件です。
+- 欠損または計算不可の項目数は 4 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -116,7 +117,7 @@ Evidence
 
 - trailing_pe: 23.5753
 - forward_pe: 11.9990
-- peg_ratio: 1.7300
+- peg_ratio: 1.6200
 - price_to_book: 9.0032
 - sector_peer_count: 16
 - trailing_pe_percentile: 50.0000
@@ -134,11 +135,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -14.91pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -32.24pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -55.25pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは +8.80pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.68 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -11.42pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -34.84pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -54.54pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは +6.12pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.31 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -147,25 +148,25 @@ Evidence
 
 使用データ
 
-- 1M: -12.9011
-- 3M: -36.1992
-- 6M: -54.6559
-- 1Y: 17.2362
+- 1M: -8.1048
+- 3M: -38.5632
+- 6M: -52.4142
+- 1Y: 14.9100
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -14.91, '3M': -32.24, '6M': -55.25, '1Y': 8.8}
-- latest_volume: 5,497,800.0000
-- average_volume_30d: 8,106,626.6667
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -11.42, '3M': -34.84, '6M': -54.54, '1Y': 6.12}
+- latest_volume: 2,477,700.0000
+- average_volume_30d: 7,942,526.6667
 
 ## News
 
-10点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベント後の平均株価反応が 0.72% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -176,11 +177,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 2
-- sentiment_net_ratio: -0.3300
+- positive_count: 3
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

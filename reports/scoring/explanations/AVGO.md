@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Broadcom Inc.
-- Total Score: 63 / 100
+- Total Score: 62 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -135,11 +135,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +25.68pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +18.23pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +5.27pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは +9.47pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.52 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +29.24pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +16.85pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +7.41pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは +6.09pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.29 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -148,24 +148,24 @@ Evidence
 
 使用データ
 
-- 1M: 27.6948
-- 3M: 14.2788
-- 6M: 5.8606
-- 1Y: 17.9071
+- 1M: 32.5611
+- 3M: 13.1246
+- 6M: 9.5396
+- 1Y: 14.8845
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': 25.68, '3M': 18.23, '6M': 5.27, '1Y': 9.47}
-- latest_volume: 18,213,300.0000
-- average_volume_30d: 34,906,816.6667
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': 29.24, '3M': 16.85, '6M': 7.41, '1Y': 6.09}
+- latest_volume: 9,754,900.0000
+- average_volume_30d: 34,110,563.3333
 
 ## News
 
-13点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 1 件(純比率 +0.75)で、センチメントは 7.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -177,9 +177,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 7
+- negative_count: 1
+- sentiment_net_ratio: 0.7500
 - event_count: 10
 - events_with_price_reaction: 0
 

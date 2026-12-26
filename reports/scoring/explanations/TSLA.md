@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Tesla, Inc.
-- Total Score: 57 / 100
+- Total Score: 53 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 53 点を獲得し、シグナル充足率は 53.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,7 +111,7 @@ Evidence
 
 - trailing_pe: 437.2444
 - forward_pe: 181.7653
-- peg_ratio: 38.5900
+- peg_ratio: 38.7900
 - price_to_book: 17.4216
 - sector_peer_count: 10
 - trailing_pe_percentile: 100
@@ -125,15 +125,15 @@ Evidence
 
 ## Momentum
 
-9点
+7点
 
 理由
 
-- 1M の対SPY超過リターンは +0.21pt で、市場並み以上です。
-- 3M の対SPY超過リターンは +8.21pt で、市場並み以上です。
-- 6M の対SPY超過リターンは +4.44pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -27.81pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.62 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -1.02pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +9.48pt で、市場並み以上です。
+- 6M の対SPY超過リターンは +1.51pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -27.75pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.41 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -142,24 +142,24 @@ Evidence
 
 使用データ
 
-- 1M: 2.2207
-- 3M: 4.2546
-- 6M: 5.0384
-- 1Y: -19.3788
+- 1M: 2.2980
+- 3M: 5.7537
+- 6M: 3.6370
+- 1Y: -18.9554
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': 0.21, '3M': 8.21, '6M': 4.44, '1Y': -27.81}
-- latest_volume: 20,909,500.0000
-- average_volume_30d: 33,802,086.6667
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -1.02, '3M': 9.48, '6M': 1.51, '1Y': -27.75}
+- latest_volume: 13,762,900.0000
+- average_volume_30d: 33,331,760.0000
 
 ## News
 
-13点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,9 +171,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 3
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
 - events_with_price_reaction: 0
 

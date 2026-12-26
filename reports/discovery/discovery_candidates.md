@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 59.916666666666664
-- 1M市場モメンタム平均: 1.247340916531914
+- 市場平均スコア: 60.208333333333336
+- 1M市場モメンタム平均: 2.9108704770553815
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,35 +15,36 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 77 | Primary Candidate | Medium | Strong |
-| TXN | Texas Instruments Incorporated | Technology | 75 | Primary Candidate | High | Strong |
-| AMD | Advanced Micro Devices, Inc. | Technology | 70 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 70 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 69 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 68 | Watch Candidate | High | Strong |
-| CRM | Salesforce, Inc. | Technology | 67 | Watch Candidate | High | Strong |
-| AAPL | Apple Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
-| DIS | The Walt Disney Company | Communication Services | 66 | Watch Candidate | Medium | Strong |
-| AVGO | Broadcom Inc. | Technology | 65 | Watch Candidate | Medium | Strong |
-| NVDA | NVIDIA Corporation | Technology | 63 | Watch Candidate | Medium | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 80 | Primary Candidate | High | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 75 | Primary Candidate | Medium | Strong |
+| AMD | Advanced Micro Devices, Inc. | Technology | 74 | Watch Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 73 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 71 | Watch Candidate | Medium | Strong |
+| CRM | Salesforce, Inc. | Technology | 70 | Watch Candidate | High | Strong |
+| ADBE | Adobe Inc. | Technology | 67 | Watch Candidate | High | Strong |
+| DIS | The Walt Disney Company | Communication Services | 67 | Watch Candidate | Medium | Strong |
+| NVDA | NVIDIA Corporation | Technology | 65 | Watch Candidate | Medium | Strong |
+| QCOM | QUALCOMM Incorporated | Technology | 65 | Watch Candidate | High | Strong |
+| AVGO | Broadcom Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
 | CMCSA | Comcast Corporation | Communication Services | 63 | Watch Candidate | Medium | Moderate |
-| ADBE | Adobe Inc. | Technology | 62 | Watch Candidate | High | Moderate |
+| AAPL | Apple Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
+| NFLX | Netflix, Inc. | Communication Services | 62 | Watch Candidate | High | Moderate |
 
 ## Top Candidate
 
-AMZN
+TXN
 
 理由
 
-- Scoring EngineのGrowthが 16/20 で、成長性の基礎条件が確認できます。
-- Financial Healthが 18/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
+- Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
+- Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
+- Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 
 Confidence
 
-Medium
+High
 
 Signal Strength
 

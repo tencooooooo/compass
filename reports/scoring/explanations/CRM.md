@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 70 / 100
+- Total Score: 71 / 100
 - Confidence: High
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 70 点を獲得し、シグナル充足率は 70.0% です。
+- データが確認できた 100 点満点のうち 71 点を獲得し、シグナル充足率は 71.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -109,7 +109,7 @@ Evidence
 
 - trailing_pe: 13.9635
 - forward_pe: 9.7291
-- peg_ratio: 0.3100
+- peg_ratio: 0.3200
 - price_to_book: 3.0444
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-4点
+2点
 
 理由
 
-- 1M の対SPY超過リターンは -18.85pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -31.30pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +2.28pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -49.75pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.73 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -22.02pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -29.14pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -2.75pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -48.74pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.43 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -16.8377
-- 3M: -35.2561
-- 6M: 2.8725
-- 1Y: -41.3179
+- 1M: -18.7049
+- 3M: -32.8643
+- 6M: -0.6205
+- 1Y: -39.9506
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -18.85, '3M': -31.3, '6M': 2.28, '1Y': -49.75}
-- latest_volume: 6,901,000.0000
-- average_volume_30d: 9,419,053.3333
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -22.02, '3M': -29.14, '6M': -2.75, '1Y': -48.74}
+- latest_volume: 3,993,800.0000
+- average_volume_30d: 9,345,246.6667
 
 ## News
 
-13点
+16点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
-- イベント後の平均株価反応が -0.58% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
+- イベント後の平均株価反応が 1.87% とプラスです。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
+- positive_count: 5
 - negative_count: 1
-- sentiment_net_ratio: 0.5000
+- sentiment_net_ratio: 0.6700
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 8
 
 ## Note
 

@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: Texas Instruments Incorporated
-- Total Score: 62 / 100
+- Total Score: 65 / 100
 - Confidence: High
-- Signal Strength: Moderate
+- Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ High
 
 ## Signal Strength
 
-Moderate
+Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
-- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
+- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -109,7 +109,7 @@ Evidence
 
 - trailing_pe: 38.0921
 - forward_pe: 24.9465
-- peg_ratio: 52.0600
+- peg_ratio: 51.1300
 - price_to_book: 13.9919
 - sector_peer_count: 16
 - trailing_pe_percentile: 71.4300
@@ -123,15 +123,15 @@ Evidence
 
 ## Momentum
 
-11点
+14点
 
 理由
 
-- 1M の対SPY超過リターンは -1.15pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンが +13.00pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは -5.46pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンが +59.39pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.50 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +10.32pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは +9.85pt で、市場並み以上です。
+- 6M の対SPY超過リターンは +1.80pt で、市場並み以上です。
+- 1Y の対SPY超過リターンが +60.67pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.26 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,15 +140,15 @@ Evidence
 
 使用データ
 
-- 1M: 0.8620
-- 3M: 9.0462
-- 6M: -4.8637
-- 1Y: 67.8213
+- 1M: 13.6395
+- 3M: 6.1328
+- 6M: 3.9255
+- 1Y: 69.4645
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -1.15, '3M': 13.0, '6M': -5.46, '1Y': 59.39}
-- latest_volume: 4,035,300.0000
-- average_volume_30d: 8,135,400.0000
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': 10.32, '3M': 9.85, '6M': 1.8, '1Y': 60.67}
+- latest_volume: 2,066,400.0000
+- average_volume_30d: 7,942,103.3333
 
 ## News
 
@@ -157,8 +157,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベント後の平均株価反応が 0.63% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
+- イベント後の平均株価反応が 0.27% と中立圏です。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 1
-- sentiment_net_ratio: 0.3300
+- positive_count: 3
+- negative_count: 2
+- sentiment_net_ratio: 0.2000
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 7
 
 ## Note
 

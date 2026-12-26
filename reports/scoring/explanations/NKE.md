@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NIKE, Inc.
-- Total Score: 57 / 100
+- Total Score: 55 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 55 点を獲得し、シグナル充足率は 55.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -113,7 +113,7 @@ Evidence
 
 - trailing_pe: 17.4293
 - forward_pe: 26.8808
-- peg_ratio: 5.8400
+- peg_ratio: 6.0000
 - price_to_book: 3.1817
 - sector_peer_count: 10
 - trailing_pe_percentile: 11.1100
@@ -131,11 +131,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -3.12pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -3.28pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -18.10pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -48.54pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.63 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -9.14pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -2.09pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -18.62pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -48.52pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.32 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,25 +144,25 @@ Evidence
 
 使用データ
 
-- 1M: -1.1036
-- 3M: -7.2314
-- 6M: -17.5022
-- 1Y: -40.1093
+- 1M: -5.8165
+- 3M: -5.8165
+- 6M: -16.4962
+- 1Y: -39.7277
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -3.12, '3M': -3.28, '6M': -18.1, '1Y': -48.54}
-- latest_volume: 17,012,100.0000
-- average_volume_30d: 26,903,276.6667
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -9.14, '3M': -2.09, '6M': -18.62, '1Y': -48.52}
+- latest_volume: 8,595,800.0000
+- average_volume_30d: 26,553,146.6667
 
 ## News
 
-17点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 1.20% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 0.89% と中立圏です。
 
 Evidence
 
@@ -173,11 +173,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
+- positive_count: 3
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 3
+- events_with_price_reaction: 8
 
 ## Note
 

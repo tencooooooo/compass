@@ -5,9 +5,9 @@
 ## Summary
 
 - Company: QUALCOMM Incorporated
-- Total Score: 65 / 100
+- Total Score: 63 / 100
 - Confidence: High
-- Signal Strength: Strong
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
@@ -23,12 +23,12 @@ High
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -127,11 +127,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -2.18pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -11.05pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -19.58pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -12.19pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.53 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -2.83pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -14.20pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -14.12pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -12.44pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.30 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -0.1683
-- 3M: -15.0099
-- 6M: -18.9847
-- 1Y: -3.7521
+- 1M: 0.4943
+- 3M: -17.9208
+- 6M: -11.9924
+- 1Y: -3.6524
 - benchmark: SPY
-- benchmark_returns: {'1M': 2.01, '3M': -3.96, '6M': 0.59, '1Y': 8.43}
-- excess_returns: {'1M': -2.18, '3M': -11.05, '6M': -19.58, '1Y': -12.19}
-- latest_volume: 6,282,800.0000
-- average_volume_30d: 11,919,530.0000
+- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
+- excess_returns: {'1M': -2.83, '3M': -14.2, '6M': -14.12, '1Y': -12.44}
+- latest_volume: 3,426,000.0000
+- average_volume_30d: 11,554,026.6667
 
 ## News
 
-14点
+12点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベント後の平均株価反応が 1.48% とプラスです。
+- イベント後の平均株価反応が 0.53% と中立圏です。
 
 Evidence
 
@@ -173,7 +173,7 @@ Evidence
 - negative_count: 2
 - sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 2
+- events_with_price_reaction: 9
 
 ## Note
 
