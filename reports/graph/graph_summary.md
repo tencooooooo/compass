@@ -2,28 +2,27 @@
 
 Knowledge Graph is an independent Compass knowledge layer. It stores relationships between companies, themes, sectors, events, technologies, products, countries, and ETFs.
 
-- Generated at: 2026-12-21T04:23:48.959375+00:00
-- Nodes: 543
-- Edges: 1197
+- Generated at: 2026-12-28T05:06:21.191872+00:00
+- Nodes: 545
+- Edges: 1188
 
 ## Node Types
 
 - Company: 36
 - Country: 2
 - ETF: 1
-- Event: 482
-- Product: 5
+- Event: 483
+- Product: 6
 - Sector: 3
 - Technology: 7
 - Theme: 7
 
 ## Relationships
 
-- ACQUIRES: 3
-- BELONGS_TO: 173
-- COMPETES_WITH: 396
-- INVESTS_IN: 11
-- PARTNERS_WITH: 2
-- RELATED_TO: 507
-- SUPPLIES: 3
-- USES: 102
+- BELONGS_TO: 184
+- COMPETES_WITH: 390
+- INVESTS_IN: 10
+- PARTNERS_WITH: 4
+- RELATED_TO: 505
+- SUPPLIES: 7
+- USES: 88
