@@ -2,144 +2,144 @@
 
 ## AI
 
-- Evaluated: 5115
-- Completed: 2300
-- Pending: 2815
-- Success Rate: 47.09%
-- Average Return: -1.48%
-- Win Rate: 47.09%
-- Alpha vs Benchmark: -0.58%
-- Unique Tickers: 18 (completed: 18)
-- Equal-Weight Alpha: -1.60%
+- Evaluated: 4640
+- Completed: 2072
+- Pending: 2568
+- Success Rate: 46.14%
+- Average Return: -1.57%
+- Win Rate: 46.14%
+- Alpha vs Benchmark: -0.70%
+- Unique Tickers: 16 (completed: 16)
+- Equal-Weight Alpha: -2.01%
 
 ## Cloud
 
-- Evaluated: 4135
-- Completed: 1916
-- Pending: 2219
-- Success Rate: 47.65%
-- Average Return: -1.10%
-- Win Rate: 47.65%
-- Alpha vs Benchmark: -0.36%
+- Evaluated: 4400
+- Completed: 2003
+- Pending: 2397
+- Success Rate: 46.63%
+- Average Return: -1.58%
+- Win Rate: 46.63%
+- Alpha vs Benchmark: -0.72%
 - Unique Tickers: 13 (completed: 13)
-- Equal-Weight Alpha: -1.97%
+- Equal-Weight Alpha: -1.95%
 
 ## Cybersecurity
 
-- Evaluated: 2130
-- Completed: 933
-- Pending: 1197
-- Success Rate: 44.05%
-- Average Return: -1.70%
-- Win Rate: 44.05%
-- Alpha vs Benchmark: -0.51%
-- Unique Tickers: 8 (completed: 8)
-- Equal-Weight Alpha: -1.58%
+- Evaluated: 1875
+- Completed: 855
+- Pending: 1020
+- Success Rate: 44.21%
+- Average Return: -1.53%
+- Win Rate: 44.21%
+- Alpha vs Benchmark: -0.52%
+- Unique Tickers: 6 (completed: 6)
+- Equal-Weight Alpha: -2.13%
 
 ## EV
 
-- Evaluated: 895
-- Completed: 403
-- Pending: 492
-- Success Rate: 54.34%
-- Average Return: -1.80%
-- Win Rate: 54.34%
-- Alpha vs Benchmark: -0.88%
+- Evaluated: 940
+- Completed: 422
+- Pending: 518
+- Success Rate: 55.21%
+- Average Return: -1.87%
+- Win Rate: 55.21%
+- Alpha vs Benchmark: -0.98%
 - Unique Tickers: 3 (completed: 3)
-- Equal-Weight Alpha: -2.41%
+- Equal-Weight Alpha: -2.42%
 
 ## Energy
 
-- Evaluated: 1030
-- Completed: 428
-- Pending: 602
-- Success Rate: 42.06%
-- Average Return: -1.30%
-- Win Rate: 42.06%
-- Alpha vs Benchmark: 0.10%
-- Unique Tickers: 5 (completed: 5)
-- Equal-Weight Alpha: -3.04%
+- Evaluated: 2375
+- Completed: 1086
+- Pending: 1289
+- Success Rate: 47.61%
+- Average Return: -1.44%
+- Win Rate: 47.61%
+- Alpha vs Benchmark: -0.75%
+- Unique Tickers: 8 (completed: 8)
+- Equal-Weight Alpha: -2.28%
 
 ## Fintech
 
-- Evaluated: 630
-- Completed: 296
-- Pending: 334
-- Success Rate: 44.26%
-- Average Return: -4.79%
-- Win Rate: 44.26%
-- Alpha vs Benchmark: -4.17%
-- Unique Tickers: 3 (completed: 3)
-- Equal-Weight Alpha: -3.37%
+- Evaluated: 1825
+- Completed: 851
+- Pending: 974
+- Success Rate: 51.47%
+- Average Return: -0.47%
+- Win Rate: 51.47%
+- Alpha vs Benchmark: 0.04%
+- Unique Tickers: 4 (completed: 4)
+- Equal-Weight Alpha: 0.17%
 
 ## Healthcare
 
-- Evaluated: 445
-- Completed: 199
-- Pending: 246
-- Success Rate: 33.17%
-- Average Return: -7.06%
-- Win Rate: 33.17%
-- Alpha vs Benchmark: -5.27%
+- Evaluated: 470
+- Completed: 214
+- Pending: 256
+- Success Rate: 30.84%
+- Average Return: -8.58%
+- Win Rate: 30.84%
+- Alpha vs Benchmark: -6.80%
 - Unique Tickers: 2 (completed: 2)
-- Equal-Weight Alpha: -5.53%
+- Equal-Weight Alpha: -7.24%
 
 ## Quantum Computing
 
-- Evaluated: 950
-- Completed: 442
-- Pending: 508
-- Success Rate: 54.75%
-- Average Return: -2.33%
-- Win Rate: 54.75%
-- Alpha vs Benchmark: -1.28%
-- Unique Tickers: 3 (completed: 3)
-- Equal-Weight Alpha: -1.95%
+- Evaluated: 420
+- Completed: 170
+- Pending: 250
+- Success Rate: 64.71%
+- Average Return: 2.76%
+- Win Rate: 64.71%
+- Alpha vs Benchmark: 4.42%
+- Unique Tickers: 1 (completed: 1)
+- Equal-Weight Alpha: 4.42%
 
 ## Robotics
 
-- Evaluated: 1745
-- Completed: 786
-- Pending: 959
-- Success Rate: 38.42%
-- Average Return: -5.55%
-- Win Rate: 38.42%
-- Alpha vs Benchmark: -4.29%
-- Unique Tickers: 8 (completed: 8)
-- Equal-Weight Alpha: -5.16%
+- Evaluated: 2245
+- Completed: 1000
+- Pending: 1245
+- Success Rate: 42.40%
+- Average Return: -4.67%
+- Win Rate: 42.40%
+- Alpha vs Benchmark: -3.36%
+- Unique Tickers: 9 (completed: 9)
+- Equal-Weight Alpha: -4.59%
 
 ## Semiconductor
 
-- Evaluated: 3365
-- Completed: 1516
-- Pending: 1849
-- Success Rate: 50.53%
-- Average Return: -1.31%
-- Win Rate: 50.53%
-- Alpha vs Benchmark: -0.36%
-- Unique Tickers: 10 (completed: 10)
-- Equal-Weight Alpha: -1.53%
+- Evaluated: 3800
+- Completed: 1751
+- Pending: 2049
+- Success Rate: 47.80%
+- Average Return: -1.51%
+- Win Rate: 47.80%
+- Alpha vs Benchmark: -0.74%
+- Unique Tickers: 12 (completed: 12)
+- Equal-Weight Alpha: -2.31%
 
 ## Space
 
-- Evaluated: 215
-- Completed: 60
-- Pending: 155
-- Success Rate: 51.67%
-- Average Return: -1.38%
-- Win Rate: 51.67%
-- Alpha vs Benchmark: -0.22%
+- Evaluated: 440
+- Completed: 144
+- Pending: 296
+- Success Rate: 44.44%
+- Average Return: -1.52%
+- Win Rate: 44.44%
+- Alpha vs Benchmark: -0.58%
 - Unique Tickers: 3 (completed: 3)
-- Equal-Weight Alpha: -0.06%
+- Equal-Weight Alpha: -1.05%
 
 ## Unknown
 
-- Evaluated: 145
-- Completed: 58
-- Pending: 87
-- Success Rate: 20.69%
-- Average Return: -7.15%
-- Win Rate: 20.69%
-- Alpha vs Benchmark: -4.74%
+- Evaluated: 85
+- Completed: 27
+- Pending: 58
+- Success Rate: 14.81%
+- Average Return: -7.04%
+- Win Rate: 14.81%
+- Alpha vs Benchmark: -6.41%
 - Unique Tickers: 2 (completed: 2)
-- Equal-Weight Alpha: -7.51%
+- Equal-Weight Alpha: -6.22%
