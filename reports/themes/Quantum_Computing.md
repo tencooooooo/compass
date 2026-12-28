@@ -1,32 +1,32 @@
 # Quantum Computing
 
 - Target companies: 1
-- Average Score: 67.00
-- Average Discovery: 76.00
-- Momentum: 2.55
+- Average Score: 71.00
+- Average Discovery: 70.00
+- Momentum: -18.70
 - Confidence: Medium
 
 ## Companies
 
-- TXN - Texas Instruments Incorporated (Medium): Keyword: quantum; Sector alignment: Technology
+- CRM - Salesforce, Inc. (Medium): Keyword: quantum; Sector alignment: Technology
 
 ## Market
 
-- Technology: score 67.67, momentum -3.74, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 62.42, momentum 0.56, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- TXN: SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape
-- TXN: What Changed For Monolithic Power Stock, And What Didn't?
-- TXN: What Just Happened To Applied Materials Stock?
+- CRM: Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue
+- CRM: Salesforce’s 15% One Month Drop Caps a Volatile Year: Guggenheim Predicts 90% Returns in 12 Months
+- CRM: Blancato Reverses His Salesforce Pick Over Software Disruption Fears
 
 ## Similar Themes
 
-- EV: 0.966 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
-- Fintech: 0.942 (Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Energy: 0.912 (Shared companies: TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.906 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
-- AI: 0.899 (Shared companies: TXN; Shared sectors: Technology; Similar short-term momentum)
+- Healthcare: 0.975 (Shared companies: CRM; Shared sectors: Technology; Similar average Discovery score)
+- Biotechnology: 0.973 (Shared sectors: Technology)
+- Robotics: 0.971 (Shared companies: CRM; Shared sectors: Technology; Similar average Discovery score)
+- Space: 0.952 (Shared sectors: Technology; Similar average Discovery score)
+- AI: 0.905 (Shared companies: CRM; Shared sectors: Technology; Similar average Discovery score)
 
 ## Review Note
 

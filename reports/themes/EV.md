@@ -1,38 +1,38 @@
 # EV
 
 - Target companies: 4
-- Average Score: 65.00
-- Average Discovery: 68.33
-- Momentum: -0.41
+- Average Score: 61.67
+- Average Discovery: 72.50
+- Momentum: 2.53
 - Confidence: Medium
 
 ## Companies
 
 - NVDA - NVIDIA Corporation (Low): Keyword: electric vehicle
 - ORLY - O'Reilly Automotive, Inc. (Medium): Keyword: battery; Sector alignment: Consumer Cyclical
-- TSLA - Tesla, Inc. (Medium): Keyword: electric vehicles; Keyword: battery; Sector alignment: Consumer Cyclical
+- TSLA - Tesla, Inc. (High): Keyword: electric vehicle; Keyword: electric vehicles; Keyword: battery; Sector alignment: Consumer Cyclical
 - TXN - Texas Instruments Incorporated (Low): Keyword: battery
 
 ## Market
 
-- Consumer Cyclical: score 58.17, momentum -1.58, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 67.67, momentum -3.74, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 56.17, momentum -0.38, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 62.42, momentum 0.56, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
-- TSLA: TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside
-- TSLA: Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
-- NVDA: Nvidia board talked to administration on Huang return day after removal: NYT
-- TXN: SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape
+- NVDA: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027
+- NVDA: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?
+- TSLA: Tesla's new $29,990 car comes with an expensive catch
+- TSLA: ‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week
+- TSLA: GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO
 
 ## Similar Themes
 
-- Fintech: 0.997 (Shared companies: NVDA; Shared sectors: Consumer Cyclical, Technology; Similar short-term momentum)
-- Energy: 0.987 (Shared companies: NVDA, ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.984 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.982 (Shared companies: NVDA, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.982 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Fintech: 1.0 (Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Energy: 0.998 (Shared companies: NVDA, ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.989 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- Cybersecurity: 0.987 (Shared companies: TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.985 (Shared companies: NVDA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

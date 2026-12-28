@@ -1,9 +1,9 @@
 # Robotics
 
-- Target companies: 11
-- Average Score: 65.10
-- Average Discovery: 68.00
-- Momentum: -0.30
+- Target companies: 9
+- Average Score: 60.50
+- Average Discovery: 66.00
+- Momentum: 1.44
 - Confidence: Medium
 
 ## Companies
@@ -16,31 +16,28 @@
 - NVDA - NVIDIA Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - ORCL - Oracle Corporation (Medium): Keyword: autonomous; Sector alignment: Technology
 - QCOM - QUALCOMM Incorporated (Medium): Keyword: robotics; Sector alignment: Technology
-- TMUS - T-Mobile US, Inc. (Medium): Keyword: robotics; Keyword: robot; Keyword: autonomous
-- TSLA - Tesla, Inc. (Medium): Keyword: autonomous; Sector alignment: Consumer Cyclical
-- TXN - Texas Instruments Incorporated (Medium): Keyword: robotics; Sector alignment: Technology
+- TMUS - T-Mobile US, Inc. (Low): Keyword: robotics
 
 ## Market
 
-- Communication Services: score 65.17, momentum 5.29, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
-- Consumer Cyclical: score 58.17, momentum -1.58, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 67.67, momentum -3.74, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Communication Services: score 59.83, momentum 10.91, trend {'momentum': 'Strong', 'news': 'High', 'financial_health': 'Good'}
+- Technology: score 62.42, momentum 0.56, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
-- TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
-- NOW: ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem
-- AVGO: This TSX stock may have 75% upside despite a recent rocky run, analyst says
-- TSLA: TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside
+- NVDA: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027
+- NVDA: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?
+- AVGO: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth
+- AVGO: Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?
+- AVGO: The 3 Best Stocks to Buy Before the New Year
 
 ## Similar Themes
 
-- Cybersecurity: 0.999 (Shared companies: AVGO, NOW, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- AI: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 0.997 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 0.995 (Shared companies: AMAT, AVGO, INTC, NVDA, ORCL; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Space: 0.995 (Shared companies: AVGO, TMUS, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
+- Healthcare: 1.0 (Shared companies: CRM, INTC, NOW, ORCL; Shared sectors: Technology; Similar short-term momentum)
+- Space: 0.997 (Shared companies: NVDA, QCOM, TMUS; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- AI: 0.979 (Shared companies: AMAT, AVGO, CRM, INTC, NOW; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.973 (Shared companies: AVGO, CRM, INTC, NOW, NVDA; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.971 (Shared companies: AMAT, AVGO, CRM, NOW, TMUS; Shared sectors: Communication Services, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 

@@ -1,9 +1,9 @@
 # Energy
 
-- Target companies: 10
-- Average Score: 68.75
-- Average Discovery: 71.00
-- Momentum: 3.69
+- Target companies: 9
+- Average Score: 65.29
+- Average Discovery: 70.00
+- Momentum: 6.81
 - Confidence: Medium
 
 ## Companies
@@ -11,35 +11,33 @@
 - ACN - Accenture plc (Low): Keyword: energy
 - AMZN - Amazon.com, Inc. (Low): Keyword: energy
 - AVGO - Broadcom Inc. (Low): Keyword: energy
-- GOOGL - Alphabet Inc. (Low): Keyword: energy
-- META - Meta Platforms, Inc. (Low): Keyword: energy
+- MSFT - Microsoft Corporation (Low): Keyword: oil
 - NVDA - NVIDIA Corporation (Low): Keyword: energy
-- ORCL - Oracle Corporation (Low): Keyword: energy
 - ORLY - O'Reilly Automotive, Inc. (Medium): Keyword: battery; Keyword: oil
+- QCOM - QUALCOMM Incorporated (Low): Keyword: energy
 - TSLA - Tesla, Inc. (Medium): Keyword: energy; Keyword: battery; Keyword: solar
-- TXN - Texas Instruments Incorporated (Medium): Keyword: energy; Keyword: battery
+- TXN - Texas Instruments Incorporated (Low): Keyword: battery
 
 ## Market
 
-- Communication Services: score 65.17, momentum 5.29, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
-- Consumer Cyclical: score 58.17, momentum -1.58, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
-- Technology: score 67.67, momentum -3.74, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Good'}
+- Consumer Cyclical: score 56.17, momentum -0.38, trend {'momentum': 'Weak', 'news': 'High', 'financial_health': 'Neutral'}
+- Technology: score 62.42, momentum 0.56, trend {'momentum': 'Positive', 'news': 'High', 'financial_health': 'Good'}
 
 ## Major News
 
-- META: Meta's AI ambitions circle back to advertising
-- META: Warren Buffett’s Timeless Wisdom and AI’s Reality Check
-- AVGO: Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?
-- TSLA: Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined
-- GOOGL: Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.
+- NVDA: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027
+- NVDA: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?
+- AVGO: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth
+- AVGO: Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?
+- AMZN: Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic
 
 ## Similar Themes
 
-- AI: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, META; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cloud: 1.0 (Shared companies: ACN, AMZN, AVGO, GOOGL, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Semiconductor: 1.0 (Shared companies: AVGO, GOOGL, NVDA, ORCL, TSLA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
-- Cybersecurity: 0.997 (Shared companies: ACN, AVGO, GOOGL, TXN; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score)
-- Fintech: 0.997 (Shared companies: ACN, AMZN, META, NVDA; Shared sectors: Communication Services, Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Fintech: 0.999 (Shared companies: ACN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score)
+- EV: 0.998 (Shared companies: NVDA, ORLY, TSLA, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Semiconductor: 0.997 (Shared companies: AVGO, NVDA, QCOM, TXN; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
+- Cybersecurity: 0.996 (Shared companies: ACN, AVGO, MSFT, TXN; Shared sectors: Technology; Similar average Discovery score; Similar short-term momentum)
+- Cloud: 0.995 (Shared companies: ACN, AMZN, AVGO, MSFT, NVDA; Shared sectors: Consumer Cyclical, Technology; Similar average Discovery score; Similar short-term momentum)
 
 ## Review Note
 
