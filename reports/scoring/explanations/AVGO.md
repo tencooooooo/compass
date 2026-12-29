@@ -17,9 +17,8 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 4 件です。
+- 欠損または計算不可の項目数は 3 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -115,10 +114,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 42.7905
-- forward_pe: 12.9308
+- trailing_pe: 43.4071
+- forward_pe: 13.1171
 - peg_ratio: 0.9700
-- price_to_book: 16.9430
+- price_to_book: 17.1871
 - sector_peer_count: 16
 - trailing_pe_percentile: 85.7100
 - trailing_pe_peer_count: 15
@@ -135,11 +134,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +29.24pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +16.85pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +7.41pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは +6.09pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.29 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +31.18pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +19.03pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +8.65pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは +8.07pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.48 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -148,15 +147,15 @@ Evidence
 
 使用データ
 
-- 1M: 32.5611
-- 3M: 13.1246
-- 6M: 9.5396
-- 1Y: 14.8845
+- 1M: 34.5694
+- 3M: 15.8181
+- 6M: 8.9012
+- 1Y: 16.2403
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
-- excess_returns: {'1M': 29.24, '3M': 16.85, '6M': 7.41, '1Y': 6.09}
-- latest_volume: 9,754,900.0000
-- average_volume_30d: 34,110,563.3333
+- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
+- excess_returns: {'1M': 31.18, '3M': 19.03, '6M': 8.65, '1Y': 8.07}
+- latest_volume: 15,866,900.0000
+- average_volume_30d: 33,180,523.3333
 
 ## News
 
@@ -165,8 +164,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 1 件(純比率 +0.75)で、センチメントは 7.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- イベント後の平均株価反応が 1.44% とプラスです。
 
 Evidence
 
@@ -177,15 +176,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 7
-- negative_count: 1
-- sentiment_net_ratio: 0.7500
+- positive_count: 1
+- negative_count: 2
+- sentiment_net_ratio: -0.3300
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 8
 
 ## Note
 

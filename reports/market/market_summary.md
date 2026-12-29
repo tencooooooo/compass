@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: 2.91%
+- 市場全体の1Mモメンタム平均: 2.54%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,33 +21,33 @@
 
 ### 注目ニュース
 
-- 2026-12-26T01:20:02+00:00 / NVDA / Motley Fool: If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027
-- 2026-12-26T01:05:38+00:00 / DIS / Simply Wall St.: Disney (DIS) Stock Sees Modest Fair Value Lift As Analysts Split On Earnings Path
-- 2026-12-26T00:20:02+00:00 / NVDA / Motley Fool: Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?
-- 2026-12-26T00:17:00+00:00 / GOOGL / TheStreet: Spotify and YouTube have a Jan. 1 problem
-- 2026-12-25T23:09:04+00:00 / AVGO / Simply Wall St.: How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth
+- 2026-12-29T03:54:30+00:00 / AAPL / Investing.com: Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports
+- 2026-12-29T03:52:20+00:00 / AMD / Stocktwits: TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders
+- 2026-12-29T03:08:06+00:00 / AVGO / Simply Wall St.: Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?
+- 2026-12-29T03:08:06+00:00 / AMZN / Simply Wall St.: Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?
+- 2026-12-29T02:47:00+00:00 / NKE / 24/7 Wall St.: Nike Just Kept LeBron James for Life and Dropped Kevin Durant. A 66-Year-Old Who Bought 1,000 Shares the Day LeBron Signed in 2003 Is Down $1.15 Million From the Peak. Here’s Why the IRS Still Sees a $214,080 Gain
 
 ### 注目イベント
 
 - 2026-12-24T16:37:35+00:00 / NOW: ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold (株価反応: 2.79%, 出来高: 6.88M)
 - 2026-12-24T16:15:06+00:00 / NOW: ServiceNow Lost Half Its Value, Not Its Customers (株価反応: 2.79%, 出来高: 6.88M)
-- 2026-12-24T14:08:53+00:00 / NOW: Microsoft Stock Leads This AI Trade as Foreign Money Returns to US Tech (株価反応: 2.79%, 出来高: 6.88M)
-- 2026-12-24T12:24:16+00:00 / NOW: ServiceNow Is Down 46.5% in 2026 While Revenue Grew 20.5%. Its Gross Margin Explains Why (株価反応: 2.79%, 出来高: 6.88M)
-- 2026-12-24T18:09:11+00:00 / ADBE: AI Commerce Tools Could Be A Game Changer For Adobe (ADBE) (株価反応: 2.07%, 出来高: 2.19M)
+- 2026-12-28T17:41:50+00:00 / AMAT: Applied Materials Guides to $11.1 Billion as Chip Equipment Rules Come Into View (株価反応: 2.17%, 出来高: 6.24M)
+- 2026-12-28T14:21:00+00:00 / AMAT: SK Hynix’s $10 Billion AI Fund Equals About 15 Days of Its Operating Profit. Holders Shouldn’t Sweat the Spend (株価反応: 2.17%, 出来高: 6.24M)
+- 2026-12-28T14:12:03+00:00 / AMAT: Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law (株価反応: 2.17%, 出来高: 6.24M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 59.83 | 18.16 | 11.84 | 10.91% | 60 |
-| Consumer Cyclical | 6 | 56.17 | 90.17 | 9.02 | -0.38% | 60 |
-| Technology | 12 | 62.42 | 33.50 | 10.10 | 0.56% | 120 |
+| Communication Services | 6 | 58.17 | 17.99 | 11.85 | 8.88% | 60 |
+| Consumer Cyclical | 6 | 55.33 | 88.26 | 8.98 | -0.93% | 60 |
+| Technology | 12 | 61.25 | 33.54 | 10.10 | 1.11% | 120 |
 
 ## 市場トレンド
 
 | セクター | Momentum | News | Financial Health |
 | --- | --- | --- | --- |
-| Communication Services | Strong | High | Good |
+| Communication Services | Positive | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
 | Technology | Positive | High | Good |
 

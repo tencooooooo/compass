@@ -5,21 +5,20 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 54 / 100
-- Confidence: Medium
+- Total Score: 56 / 100
+- Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
+- データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -109,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 20.4846
-- forward_pe: 11.0448
+- trailing_pe: 20.0870
+- forward_pe: 10.8305
 - peg_ratio: 1.8500
-- price_to_book: 4.9397
+- price_to_book: 4.8438
 - sector_peer_count: 16
 - trailing_pe_percentile: 42.8600
 - trailing_pe_peer_count: 15
@@ -129,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +6.31pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -8.40pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -20.73pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -46.52pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.27 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +9.92pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -7.68pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -20.01pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -47.77pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.46 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -142,25 +141,25 @@ Evidence
 
 使用データ
 
-- 1M: 9.6256
-- 3M: -12.1196
-- 6M: -18.6002
-- 1Y: -37.7260
+- 1M: 13.3134
+- 3M: -10.9009
+- 6M: -19.7642
+- 1Y: -39.5995
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
-- excess_returns: {'1M': 6.31, '3M': -8.4, '6M': -20.73, '1Y': -46.52}
-- latest_volume: 9,224,700.0000
-- average_volume_30d: 34,199,920.0000
+- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
+- excess_returns: {'1M': 9.92, '3M': -7.68, '6M': -20.01, '1Y': -47.77}
+- latest_volume: 15,560,900.0000
+- average_volume_30d: 33,965,476.6667
 
 ## News
 
-5点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 2 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。
+- イベント後の平均株価反応が -1.94% と弱く、注意が必要です。
 
 Evidence
 
@@ -171,15 +170,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 2
-- sentiment_net_ratio: -1.0000
+- positive_count: 3
+- negative_count: 4
+- sentiment_net_ratio: -0.1400
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 10
 
 ## Note
 

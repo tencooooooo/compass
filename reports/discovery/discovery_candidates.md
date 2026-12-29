@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 60.208333333333336
-- 1M市場モメンタム平均: 2.9108704770553815
+- 市場平均スコア: 59.0
+- 1M市場モメンタム平均: 2.541651102751625
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,20 +15,20 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| TXN | Texas Instruments Incorporated | Technology | 80 | Primary Candidate | High | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 75 | Primary Candidate | Medium | Strong |
-| AMD | Advanced Micro Devices, Inc. | Technology | 74 | Watch Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 73 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 71 | Watch Candidate | Medium | Strong |
-| CRM | Salesforce, Inc. | Technology | 70 | Watch Candidate | High | Strong |
-| ADBE | Adobe Inc. | Technology | 67 | Watch Candidate | High | Strong |
-| DIS | The Walt Disney Company | Communication Services | 67 | Watch Candidate | Medium | Strong |
-| NVDA | NVIDIA Corporation | Technology | 65 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 65 | Watch Candidate | High | Strong |
-| AVGO | Broadcom Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| CMCSA | Comcast Corporation | Communication Services | 63 | Watch Candidate | Medium | Moderate |
-| AAPL | Apple Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
-| NFLX | Netflix, Inc. | Communication Services | 62 | Watch Candidate | High | Moderate |
+| TXN | Texas Instruments Incorporated | Technology | 77 | Primary Candidate | High | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 77 | Primary Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 73 | Watch Candidate | High | Strong |
+| MSFT | Microsoft Corporation | Technology | 72 | Watch Candidate | High | Strong |
+| AVGO | Broadcom Inc. | Technology | 69 | Watch Candidate | Medium | Strong |
+| AMD | Advanced Micro Devices, Inc. | Technology | 68 | Watch Candidate | High | Strong |
+| ADBE | Adobe Inc. | Technology | 68 | Watch Candidate | High | Strong |
+| AAPL | Apple Inc. | Technology | 66 | Watch Candidate | High | Strong |
+| CRM | Salesforce, Inc. | Technology | 66 | Watch Candidate | High | Strong |
+| DIS | The Walt Disney Company | Communication Services | 65 | Watch Candidate | Medium | Strong |
+| QCOM | QUALCOMM Incorporated | Technology | 64 | Watch Candidate | High | Moderate |
+| CMCSA | Comcast Corporation | Communication Services | 63 | Watch Candidate | Medium | Strong |
+| NVDA | NVIDIA Corporation | Technology | 61 | Watch Candidate | Medium | Moderate |
+| GOOGL | Alphabet Inc. | Communication Services | 60 | Watch Candidate | Medium | Moderate |
 
 ## Top Candidate
 
@@ -38,7 +38,7 @@ TXN
 
 - Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 

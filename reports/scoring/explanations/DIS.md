@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Walt Disney Company
-- Total Score: 61 / 100
+- Total Score: 64 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 61 点を獲得し、シグナル充足率は 61.0% です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 24.2043
-- forward_pe: 15.8486
+- trailing_pe: 24.0320
+- forward_pe: 15.7358
 - peg_ratio: 0.6300
-- price_to_book: 2.1185
+- price_to_book: 2.1034
 - sector_peer_count: 10
 - trailing_pe_percentile: 77.7800
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +8.78pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +33.09pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +37.95pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +13.43pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.28 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.17pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +32.35pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +39.06pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +11.85pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.61 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: 12.0959
-- 3M: 29.3723
-- 6M: 40.0759
-- 1Y: 22.2230
+- 1M: 8.5598
+- 3M: 29.1326
+- 6M: 39.3044
+- 1Y: 20.0174
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.32, '3M': -3.72, '6M': 2.13, '1Y': 8.79}
-- excess_returns: {'1M': 8.78, '3M': 33.09, '6M': 37.95, '1Y': 13.43}
-- latest_volume: 3,525,900.0000
-- average_volume_30d: 12,795,996.6667
+- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
+- excess_returns: {'1M': 5.17, '3M': 32.35, '6M': 39.06, '1Y': 11.85}
+- latest_volume: 7,820,200.0000
+- average_volume_30d: 12,864,446.6667
 
 ## News
 
-12点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
-- イベント後の平均株価反応が 0.99% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.43% と中立圏です。
 
 Evidence
 
@@ -175,10 +175,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 2
-- negative_count: 1
-- sentiment_net_ratio: 0.3300
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 7
+- events_with_price_reaction: 10
 
 ## Note
 
