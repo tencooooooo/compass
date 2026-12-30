@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-77 / 100
+80 / 100
 
 ## Discovery Reasons
 
@@ -47,7 +47,7 @@ High
 
 ## Signal Strength
 
-Strong(シグナル充足率: 77.3%)
+Strong(シグナル充足率: 80.0%)
 
 ## Evidence
 
@@ -66,20 +66,20 @@ Strong(シグナル充足率: 77.3%)
 
 ## Metrics
 
-- scoring_total: 62.0
-- signal_earned_points: 77.3
+- scoring_total: 65.0
+- signal_earned_points: 80.0
 - signal_max_points: 100.0
 - weak_signals: []
-- scoring_signal_strength: Moderate
+- scoring_signal_strength: Strong
 - growth_score: 19.0
 - financial_health_score: 17.0
-- valuation_score: 0.0
+- valuation_score: 3.0
 - news_score: 13.0
-- momentum: {'1m': 9.25274798256887, '3m': 6.582875004710553, '6m': 4.437983703081631, '1y': 70.28196257252394}
+- momentum: {'1m': 9.25274798256887, '3m': 6.582875004710553, '6m': 4.437983703081631, '1y': 70.28197756094058}
 - benchmark: SPY
 - excess_momentum: {'1m': 5.86, '3m': 9.8, '6m': 4.19, '1y': 62.11}
 - positive_news: 4
 - watch_news: 1
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 61.25
+- events_with_reaction: 8
+- sector_average_score: 59.916666666666664

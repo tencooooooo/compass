@@ -5,20 +5,21 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 56 / 100
-- Confidence: High
+- Total Score: 57 / 100
+- Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-High
+Medium
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 0 件です。
-- 主要データが比較的そろっており、説明可能性は高めです。
+- 欠損または計算不可の項目数は 1 件です。
+- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -27,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。
+- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +109,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 20.0870
-- forward_pe: 10.8305
-- peg_ratio: 1.8500
-- price_to_book: 4.8438
+- trailing_pe: 19.6689
+- forward_pe: 10.6050
+- peg_ratio: 1.8200
+- price_to_book: 4.7430
 - sector_peer_count: 16
 - trailing_pe_percentile: 42.8600
 - trailing_pe_peer_count: 15
@@ -148,18 +149,18 @@ Evidence
 - benchmark: SPY
 - benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
 - excess_returns: {'1M': 9.92, '3M': -7.68, '6M': -20.01, '1Y': -47.77}
-- latest_volume: 15,560,900.0000
-- average_volume_30d: 33,965,476.6667
+- latest_volume: 15,622,700.0000
+- average_volume_30d: 33,967,536.6667
 
 ## News
 
-7点
+8点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。
-- イベント後の平均株価反応が -1.94% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -170,11 +171,15 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 4
-- sentiment_net_ratio: -0.1400
+- positive_count: 2
+- negative_count: 3
+- sentiment_net_ratio: -0.2000
 - event_count: 10
-- events_with_price_reaction: 10
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

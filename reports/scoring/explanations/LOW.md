@@ -100,7 +100,7 @@ Evidence
 - PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - Forward PER はセクター内 11.11 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PEG はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
-- PBR は -19.24 で、指標がマイナスのため加点対象外です。
+- PBR は -19.26 で、指標がマイナスのため加点対象外です。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
 Evidence
@@ -110,10 +110,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 18.4337
-- forward_pe: 17.4170
-- peg_ratio: 29.1000
-- price_to_book: -19.2374
+- trailing_pe: 18.4564
+- forward_pe: 17.4384
+- peg_ratio: 29.1400
+- price_to_book: -19.2611
 - sector_peer_count: 10
 - trailing_pe_percentile: 11.1100
 - trailing_pe_peer_count: 10
@@ -146,7 +146,7 @@ Evidence
 - 1M: -6.7558
 - 3M: 17.8313
 - 6M: 1.2924
-- 1Y: -7.5881
+- 1Y: -7.5882
 - benchmark: SPY
 - benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
 - excess_returns: {'1M': -10.14, '3M': 21.05, '6M': 1.05, '1Y': -15.76}
@@ -160,8 +160,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が 0.38% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が 0.15% と中立圏です。
 
 Evidence
 
@@ -172,11 +172,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
+- positive_count: 2
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 5
 
 ## Note
 

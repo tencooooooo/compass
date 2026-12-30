@@ -6,7 +6,7 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 59.0
+- 市場平均スコア: 58.333333333333336
 - 1M市場モメンタム平均: 2.541651102751625
 - ニュース件数: 240
 - Event数: 240
@@ -15,20 +15,17 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| TXN | Texas Instruments Incorporated | Technology | 77 | Primary Candidate | High | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 77 | Primary Candidate | Medium | Strong |
-| META | Meta Platforms, Inc. | Communication Services | 73 | Watch Candidate | High | Strong |
-| MSFT | Microsoft Corporation | Technology | 72 | Watch Candidate | High | Strong |
-| AVGO | Broadcom Inc. | Technology | 69 | Watch Candidate | Medium | Strong |
-| AMD | Advanced Micro Devices, Inc. | Technology | 68 | Watch Candidate | High | Strong |
-| ADBE | Adobe Inc. | Technology | 68 | Watch Candidate | High | Strong |
-| AAPL | Apple Inc. | Technology | 66 | Watch Candidate | High | Strong |
-| CRM | Salesforce, Inc. | Technology | 66 | Watch Candidate | High | Strong |
-| DIS | The Walt Disney Company | Communication Services | 65 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 64 | Watch Candidate | High | Moderate |
-| CMCSA | Comcast Corporation | Communication Services | 63 | Watch Candidate | Medium | Strong |
-| NVDA | NVIDIA Corporation | Technology | 61 | Watch Candidate | Medium | Moderate |
-| GOOGL | Alphabet Inc. | Communication Services | 60 | Watch Candidate | Medium | Moderate |
+| TXN | Texas Instruments Incorporated | Technology | 80 | Primary Candidate | High | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 73 | Watch Candidate | Medium | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 71 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 69 | Watch Candidate | Medium | Strong |
+| DIS | The Walt Disney Company | Communication Services | 67 | Watch Candidate | Medium | Strong |
+| AVGO | Broadcom Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
+| CMCSA | Comcast Corporation | Communication Services | 64 | Watch Candidate | Medium | Strong |
+| QCOM | QUALCOMM Incorporated | Technology | 63 | Watch Candidate | High | Moderate |
+| AMD | Advanced Micro Devices, Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
+| ADBE | Adobe Inc. | Technology | 62 | Watch Candidate | High | Moderate |
 
 ## Top Candidate
 

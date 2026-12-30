@@ -17,8 +17,9 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
+- 欠損または計算不可の項目数は 2 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
+- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -111,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 18.9270
-- forward_pe: 26.2819
-- peg_ratio: 6.0000
-- price_to_book: 3.2199
+- trailing_pe: 18.7753
+- forward_pe: 26.0713
+- peg_ratio: 6.0800
+- price_to_book: 3.1941
 - sector_peer_count: 10
 - trailing_pe_percentile: 22.2200
 - trailing_pe_peer_count: 10
@@ -151,8 +152,8 @@ Evidence
 - benchmark: SPY
 - benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
 - excess_returns: {'1M': -10.44, '3M': -3.15, '6M': -17.23, '1Y': -49.88}
-- latest_volume: 19,146,500.0000
-- average_volume_30d: 26,572,400.0000
+- latest_volume: 19,167,400.0000
+- average_volume_30d: 26,573,096.6667
 
 ## News
 
@@ -161,8 +162,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 3 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が 1.20% とプラスです。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
 
@@ -174,10 +175,14 @@ Evidence
 
 - news_count: 10
 - positive_count: 3
-- negative_count: 3
-- sentiment_net_ratio: 0.0000
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 9
+- events_with_price_reaction: 0
+
+欠損・計算不可
+
+- event_price_reaction
 
 ## Note
 

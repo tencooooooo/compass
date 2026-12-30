@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-29T03:54:30+00:00 / AAPL / Investing.com: Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports
-- 2026-12-29T03:52:20+00:00 / AMD / Stocktwits: TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders
-- 2026-12-29T03:08:06+00:00 / AVGO / Simply Wall St.: Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?
-- 2026-12-29T03:08:06+00:00 / AMZN / Simply Wall St.: Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?
-- 2026-12-29T02:47:00+00:00 / NKE / 24/7 Wall St.: Nike Just Kept LeBron James for Life and Dropped Kevin Durant. A 66-Year-Old Who Bought 1,000 Shares the Day LeBron Signed in 2003 Is Down $1.15 Million From the Peak. Here’s Why the IRS Still Sees a $214,080 Gain
+- 2026-12-30T02:05:34+00:00 / NVDA / Stocktwits: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes
+- 2026-12-30T02:05:34+00:00 / AMZN / Stocktwits: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes
+- 2026-12-30T01:33:11+00:00 / GOOGL / Reuters: Asia shares stumble, dollar steady ahead of Fed minutes
+- 2026-12-30T01:32:01+00:00 / NVDA / Motley Fool: Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario
+- 2026-12-30T00:35:00+00:00 / AVGO / Investing.com: U.S. stock futures muted after Wall St ends lower; Fed mins awaited
 
 ### 注目イベント
 
-- 2026-12-24T16:37:35+00:00 / NOW: ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold (株価反応: 2.79%, 出来高: 6.88M)
-- 2026-12-24T16:15:06+00:00 / NOW: ServiceNow Lost Half Its Value, Not Its Customers (株価反応: 2.79%, 出来高: 6.88M)
-- 2026-12-28T17:41:50+00:00 / AMAT: Applied Materials Guides to $11.1 Billion as Chip Equipment Rules Come Into View (株価反応: 2.17%, 出来高: 6.24M)
-- 2026-12-28T14:21:00+00:00 / AMAT: SK Hynix’s $10 Billion AI Fund Equals About 15 Days of Its Operating Profit. Holders Shouldn’t Sweat the Spend (株価反応: 2.17%, 出来高: 6.24M)
-- 2026-12-28T14:12:03+00:00 / AMAT: Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law (株価反応: 2.17%, 出来高: 6.24M)
+- 2026-12-28T14:05:05+00:00 / ADBE: Figma Stock Got Much Cheaper As Its Sales Grew (株価反応: -0.98%, 出来高: 2.83M)
+- 2026-12-24T20:05:05+00:00 / CMCSA: Is It Too Late To 投資判断表現 Verizon Stock? (株価反応: 0.96%, 出来高: 9.87M)
+- 2026-12-24T16:55:24+00:00 / CMCSA: Does Invesco's SPHD ETF Really Protect A Stock Portfolio? (株価反応: 0.96%, 出来高: 9.87M)
+- 2026-12-28T20:14:47+00:00 / TMUS: Hennessy Sees AST SpaceMobile’s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to 投資判断表現? (株価反応: -0.95%, 出来高: 2.25M)
+- 2026-12-28T18:05:07+00:00 / TMUS: Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks? (株価反応: -0.95%, 出来高: 2.25M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 58.17 | 17.99 | 11.85 | 8.88% | 60 |
-| Consumer Cyclical | 6 | 55.33 | 88.26 | 8.98 | -0.93% | 60 |
-| Technology | 12 | 61.25 | 33.54 | 10.10 | 1.11% | 120 |
+| Communication Services | 6 | 58.67 | 17.82 | 11.85 | 8.88% | 60 |
+| Consumer Cyclical | 6 | 54.83 | 87.96 | 8.98 | -0.93% | 60 |
+| Technology | 12 | 59.92 | 33.29 | 10.08 | 1.11% | 120 |
 
 ## 市場トレンド
 

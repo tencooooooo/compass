@@ -7,20 +7,20 @@
     "country": "United States",
     "currency": "USD",
     "exchange": "NMS",
-    "market_cap": 265268658176,
-    "enterprise_value": 274575491072,
+    "market_cap": 258821718016,
+    "enterprise_value": 268128550912,
     "shares_outstanding": 4106325903,
     "beta": 1.59,
-    "trailing_pe": 18.670519,
-    "forward_pe": 17.188166,
-    "peg_ratio": 0.74,
-    "price_to_book": 9.057768,
+    "trailing_pe": 18.216763,
+    "forward_pe": 16.770433,
+    "peg_ratio": 0.73,
+    "price_to_book": 8.837633,
     "eps": 3.46,
     "forward_eps": 3.7584,
     "dividend_yield": 0.0,
     "52_week_high": 108.95,
     "52_week_low": 56.56,
-    "average_volume": 41358425,
+    "average_volume": 41232196,
     "employees": 16000,
     "website": "https://www.netflix.com",
     "business_summary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California."
@@ -2593,29 +2593,54 @@
         "scoring": "Moderate",
         "discovery": "Moderate"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T21:22:08.158188-05:00",
+      "score": 56,
+      "discovery_score": 55,
+      "discovery_status": "Not Selected",
+      "validation_results": {
+        "Excellent": 2,
+        "Good": 1,
+        "Neutral": 1,
+        "Poor": 12,
+        "Pending": 24
+      },
+      "event_count": 10,
+      "news_count": 10,
+      "confidence": {
+        "scoring": "Medium",
+        "discovery": "Medium"
+      },
+      "signal_strength": {
+        "scoring": "Moderate",
+        "discovery": "Moderate"
+      }
     }
   ],
   "Scores": {
     "ticker": "NFLX",
     "company_name": "Netflix, Inc.",
-    "total_score": 48,
+    "total_score": 56,
     "max_score": 100,
     "confidence": {
-      "level": "High",
-      "completeness_score": 100,
+      "level": "Medium",
+      "completeness_score": 95.0,
       "reasons": [
         "利用可能な主要データ領域は5領域中 5 領域です。",
-        "欠損または計算不可の項目数は 0 件です。",
-        "主要データが比較的そろっており、説明可能性は高めです。",
+        "欠損または計算不可の項目数は 1 件です。",
+        "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+        "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
         "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
       ]
     },
     "signal_strength": {
       "level": "Moderate",
-      "signal_rate": 48.0,
+      "signal_rate": 56.0,
       "evaluated_max_score": 100,
       "reasons": [
-        "データが確認できた 100 点満点のうち 48 点を獲得し、シグナル充足率は 48.0% です。",
+        "データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。",
         "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
       ]
     },
@@ -2700,10 +2725,10 @@
         ],
         "missing_data": [],
         "metrics": {
-          "trailing_pe": 18.670519,
-          "forward_pe": 17.188166,
-          "peg_ratio": 0.74,
-          "price_to_book": 9.057768,
+          "trailing_pe": 18.216763,
+          "forward_pe": 16.770433,
+          "peg_ratio": 0.73,
+          "price_to_book": 8.837633,
           "sector_peer_count": 10,
           "trailing_pe_percentile": 66.67,
           "trailing_pe_peer_count": 10,
@@ -2748,31 +2773,33 @@
             "6M": -12.69,
             "1Y": -39.18
           },
-          "latest_volume": 26676600.0,
-          "average_volume_30d": 40226790.0
+          "latest_volume": 26724600.0,
+          "average_volume_30d": 40228390.0
         }
       },
       "News": {
-        "score": 4,
+        "score": 12,
         "max_score": 20,
         "reasons": [
           "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-          "ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。",
-          "イベント後の平均株価反応が -1.51% と弱く、注意が必要です。"
+          "ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。",
+          "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
         ],
         "evidence": [
           "News",
           "Events",
           "Knowledge"
         ],
-        "missing_data": [],
+        "missing_data": [
+          "event_price_reaction"
+        ],
         "metrics": {
           "news_count": 10,
-          "positive_count": 0,
+          "positive_count": 5,
           "negative_count": 1,
-          "sentiment_net_ratio": -1.0,
+          "sentiment_net_ratio": 0.67,
           "event_count": 10,
-          "events_with_price_reaction": 10
+          "events_with_price_reaction": 0
         }
       }
     },
@@ -2790,13 +2817,13 @@
     "company": "Netflix, Inc.",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "discovery_score": 50,
+    "discovery_score": 55,
     "max_score": 100,
     "status": "Not Selected",
     "discovery_reasons": [
       "Scoring EngineのGrowthが 14/20 で、成長性の基礎条件が確認できます。",
       "Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。",
-      "Newsスコアが 4/20 で、材料の量と市場関心を候補評価に反映しています。",
+      "Newsスコアが 12/20 で、材料の量と市場関心を候補評価に反映しています。",
       "売上が取得でき、事業規模の確認ができます。",
       "EPSがプラスで、利益を伴う成長候補として確認できます。",
       "研究開発費が確認でき、将来成長への投資シグナルがあります。",
@@ -2812,16 +2839,16 @@
     ],
     "watch_points": [
       "注意材料になり得るニュース表現が 1 件あります。",
-      "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+      "Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。",
       "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
       "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
       "Communication Services セクター全体の需要変化と競争環境を確認する必要があります。",
       "yfinance由来データのため、項目欠損や仕様変更の影響を受ける可能性があります。",
       "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。"
     ],
-    "confidence": "High",
+    "confidence": "Medium",
     "signal_strength": "Moderate",
-    "signal_rate": 49.85,
+    "signal_rate": 57.68,
     "evidence": [
       "Company",
       "Events",
@@ -2832,17 +2859,19 @@
       "Prices",
       "Scoring"
     ],
-    "missing_data": [],
+    "missing_data": [
+      "event_price_reaction"
+    ],
     "metrics": {
-      "scoring_total": 48.0,
-      "signal_earned_points": 49.85,
-      "signal_max_points": 100.0,
+      "scoring_total": 56.0,
+      "signal_earned_points": 54.8,
+      "signal_max_points": 95.0,
       "weak_signals": [],
       "scoring_signal_strength": "Moderate",
       "growth_score": 14.0,
       "financial_health_score": 16.0,
       "valuation_score": 9.0,
-      "news_score": 4.0,
+      "news_score": 12.0,
       "momentum": {
         "1m": 8.735900757513736,
         "3m": -6.687858815983708,
@@ -2856,17 +2885,17 @@
         "6m": -12.69,
         "1y": -39.18
       },
-      "positive_news": 0,
+      "positive_news": 5,
       "watch_news": 1,
       "event_count": 10,
-      "events_with_reaction": 10,
-      "sector_average_score": 58.166666666666664
+      "events_with_reaction": 0,
+      "sector_average_score": 58.666666666666664
     }
   },
   "Validation": [
     {
       "discovery_date": "2026-08-24",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -2926,7 +2955,7 @@
     },
     {
       "discovery_date": "2026-08-24",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -2986,7 +3015,7 @@
     },
     {
       "discovery_date": "2026-08-24",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3046,7 +3075,7 @@
     },
     {
       "discovery_date": "2026-08-24",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3106,7 +3135,7 @@
     },
     {
       "discovery_date": "2026-08-24",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3166,7 +3195,7 @@
     },
     {
       "discovery_date": "2026-08-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3226,7 +3255,7 @@
     },
     {
       "discovery_date": "2026-08-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3286,7 +3315,7 @@
     },
     {
       "discovery_date": "2026-08-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3346,7 +3375,7 @@
     },
     {
       "discovery_date": "2026-08-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3406,7 +3435,7 @@
     },
     {
       "discovery_date": "2026-08-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3466,7 +3495,7 @@
     },
     {
       "discovery_date": "2026-08-28",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3526,7 +3555,7 @@
     },
     {
       "discovery_date": "2026-08-28",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3586,7 +3615,7 @@
     },
     {
       "discovery_date": "2026-08-28",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3646,7 +3675,7 @@
     },
     {
       "discovery_date": "2026-08-28",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3706,7 +3735,7 @@
     },
     {
       "discovery_date": "2026-08-28",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3766,7 +3795,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3825,7 +3854,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3884,7 +3913,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -3943,7 +3972,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4002,7 +4031,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4061,7 +4090,7 @@
     },
     {
       "discovery_date": "2026-11-27",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4119,7 +4148,7 @@
     },
     {
       "discovery_date": "2026-11-27",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4177,7 +4206,7 @@
     },
     {
       "discovery_date": "2026-11-27",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4235,7 +4264,7 @@
     },
     {
       "discovery_date": "2026-11-27",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4293,7 +4322,7 @@
     },
     {
       "discovery_date": "2026-11-27",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4351,7 +4380,7 @@
     },
     {
       "discovery_date": "2026-12-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4410,7 +4439,7 @@
     },
     {
       "discovery_date": "2026-12-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4469,7 +4498,7 @@
     },
     {
       "discovery_date": "2026-12-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4528,7 +4557,7 @@
     },
     {
       "discovery_date": "2026-12-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4587,7 +4616,7 @@
     },
     {
       "discovery_date": "2026-12-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4646,7 +4675,7 @@
     },
     {
       "discovery_date": "2026-12-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4704,7 +4733,7 @@
     },
     {
       "discovery_date": "2026-12-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4762,7 +4791,7 @@
     },
     {
       "discovery_date": "2026-12-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4820,7 +4849,7 @@
     },
     {
       "discovery_date": "2026-12-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4878,7 +4907,7 @@
     },
     {
       "discovery_date": "2026-12-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4936,7 +4965,7 @@
     },
     {
       "discovery_date": "2026-12-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -4994,7 +5023,7 @@
     },
     {
       "discovery_date": "2026-12-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -5052,7 +5081,7 @@
     },
     {
       "discovery_date": "2026-12-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -5110,7 +5139,7 @@
     },
     {
       "discovery_date": "2026-12-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -5168,7 +5197,7 @@
     },
     {
       "discovery_date": "2026-12-25",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "NFLX",
       "company": "Netflix, Inc.",
@@ -5229,128 +5258,248 @@
     "count": 10,
     "latest": [
       {
-        "event_id": "NFLX_14d23f6659676906",
+        "event_id": "NFLX_3bb4603a69655841",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T18:00:05+00:00",
-        "title": "Is Netflix Stock Cheap Enough To Buy Yet?",
-        "url": "https://www.trefis.com/stock/nflx/articles/639249/is-netflix-stock-cheap-enough-to-buy-yet/2026-12-28",
+        "published_at": "2026-12-29T21:45:02+00:00",
+        "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_14a29760422e0137",
+        "event_id": "NFLX_9d335461d84dab23",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T17:33:00+00:00",
-        "title": "Michael Burry sees 2 red flags behind your Netflix bill",
-        "url": "https://www.thestreet.com/investing/michael-burry-netflix-red-flags",
+        "published_at": "2026-12-29T21:43:37+00:00",
+        "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_870de1d2615cf004",
+        "event_id": "NFLX_6b2572fba3b36eb3",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T17:07:46+00:00",
-        "title": "Netflix (NFLX) Just Gave Investors Something To Think About",
-        "url": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-just-gave-investors-170746267.html",
+        "published_at": "2026-12-29T21:22:18+00:00",
+        "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_090f276cfad2d26f",
+        "event_id": "NFLX_ad24da30b8be9cd7",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T16:36:41+00:00",
-        "title": "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks",
-        "url": "https://finance.yahoo.com/video/netflix-vs-paramount-skydance-why-content-is-still-king-for-streaming-stocks-163641860.html",
-        "source": "VIDEO",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "published_at": "2026-12-29T20:30:05+00:00",
+        "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+        "url": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_82853cffb157120b",
+        "event_id": "NFLX_95eeff70582a6f70",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T15:50:06+00:00",
-        "title": "Can You Live Off Disney Stock In Retirement?",
-        "url": "https://www.trefis.com/stock/dis/articles/639060/can-you-live-off-disney-stock-once-the-paycheck-stops/2026-12-28",
+        "published_at": "2026-12-29T14:06:45+00:00",
+        "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+        "url": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_23f9b9688ffd2c13",
+        "event_id": "NFLX_fd8f589a6828a9fd",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T15:34:05+00:00",
-        "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
-        "url": "https://247wallst.com/investing/2026/12/28/spotify-crossed-300m-subs-and-got-punished-26-time-to-dump-netflixs-317b-crown-for-the-cheaper-streamer/",
+        "published_at": "2026-12-29T13:22:24+00:00",
+        "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+        "url": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_16e60747762de092",
+        "event_id": "NFLX_82fad768c21c2505",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T15:33:57+00:00",
-        "title": "Michael Burry Sends Stark Warning on Netflix Stock",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html",
+        "published_at": "2026-12-29T13:02:00+00:00",
+        "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_51282923a780f469",
+        "event_id": "NFLX_970cfa0c61fac82e",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T13:50:05+00:00",
-        "title": "Selling Old Apple Can Cost More Than It Protects",
-        "url": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28",
+        "published_at": "2026-12-29T13:00:04+00:00",
+        "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_4d66c0cd19caac24",
+        "event_id": "NFLX_3d1eb40319bb7b10",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T11:55:34+00:00",
-        "title": "Netflix fair value and upside: what the models show",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fair-value-upside-models-115534423.html",
+        "published_at": "2026-12-29T12:32:04+00:00",
+        "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
+        "url": "https://www.tikr.com/blog/netflixs-missing-tv-hits-are-champagne-challenges-its-next-price-hike-matters-more?ref=yahoofinance&tlnk=yf-261229-gpq25pgp",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "NFLX_592565e35c9e73a8",
+        "event_id": "NFLX_af57a8dfc8af6de6",
         "ticker": "NFLX",
-        "published_at": "2026-12-28T08:36:26+00:00",
-        "title": "Netflix Fell 27.9% in 2026. Its Reported $4 Billion World Cup Bet Has to Pay Off",
-        "url": "https://www.tikr.com/blog/netflix-fell-27-9-in-2026-its-reported-4-billion-world-cup-bet-has-to-pay-off?ref=yahoofinance&tlnk=yf-261228-4px74rj5",
+        "published_at": "2026-12-29T09:32:04+00:00",
+        "title": "Netflix Showed the ‘$400 Million Dog’ Was a Front. What Gunther’s Story Says About What a Pet Can Legally Own",
+        "url": "https://247wallst.com/personal-finance/2026/12/29/netflix-showed-the-400-million-dog-was-a-front-what-gunthers-story-says-about-what-a-pet-can-legally-own/",
         "source": "STORY",
-        "close_price": 64.5999984741211,
-        "previous_close": 65.58999633789062,
-        "price_change_percent": -1.509373256661733,
-        "volume": 26676600.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       }
     ],
-    "history_count": 563,
+    "history_count": 573,
     "history": [
+      {
+        "event_id": "NFLX_3bb4603a69655841",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T21:45:02+00:00",
+        "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_9d335461d84dab23",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T21:43:37+00:00",
+        "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_6b2572fba3b36eb3",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T21:22:18+00:00",
+        "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_ad24da30b8be9cd7",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T20:30:05+00:00",
+        "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+        "url": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_95eeff70582a6f70",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T14:06:45+00:00",
+        "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+        "url": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_fd8f589a6828a9fd",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T13:22:24+00:00",
+        "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+        "url": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_82fad768c21c2505",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T13:02:00+00:00",
+        "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_970cfa0c61fac82e",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T13:00:04+00:00",
+        "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_3d1eb40319bb7b10",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T12:32:04+00:00",
+        "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
+        "url": "https://www.tikr.com/blog/netflixs-missing-tv-hits-are-champagne-challenges-its-next-price-hike-matters-more?ref=yahoofinance&tlnk=yf-261229-gpq25pgp",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "NFLX_af57a8dfc8af6de6",
+        "ticker": "NFLX",
+        "published_at": "2026-12-29T09:32:04+00:00",
+        "title": "Netflix Showed the ‘$400 Million Dog’ Was a Front. What Gunther’s Story Says About What a Pet Can Legally Own",
+        "url": "https://247wallst.com/personal-finance/2026/12/29/netflix-showed-the-400-million-dog-was-a-front-what-gunthers-story-says-about-what-a-pet-can-legally-own/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
       {
         "event_id": "NFLX_14d23f6659676906",
         "ticker": "NFLX",
@@ -12114,117 +12263,227 @@
     "latest": [
       {
         "ticker": "NFLX",
-        "title": "Is Netflix Stock Cheap Enough To Buy Yet?",
-        "summary": "Netflix stock is still close to 40% below the high it reached in April, even after rising about 11% over the past month. At that price you can own a business still growing revenue at double digits for far less than buyers paid in the spring. So is now the moment to buy, or would you be early.",
-        "published_at": "2026-12-28T18:00:05+00:00",
-        "publisher": "Trefis",
-        "url": "https://www.trefis.com/stock/nflx/articles/639249/is-netflix-stock-cheap-enough-to-buy-yet/2026-12-28",
+        "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+        "summary": "In the most recent trading session, Netflix (NFLX) closed at $63.02, indicating a -2.44% shift from the previous trading day.",
+        "published_at": "2026-12-29T21:45:02+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "NFLX",
-        "title": "Michael Burry sees 2 red flags behind your Netflix bill",
-        "summary": "Price increases have become a bigger part of the plan, and he worries about what the streaming company tries next.",
-        "published_at": "2026-12-28T17:33:00+00:00",
-        "publisher": "TheStreet",
-        "url": "https://www.thestreet.com/investing/michael-burry-netflix-red-flags",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Netflix (NFLX) Just Gave Investors Something To Think About",
-        "summary": "Netflix (NFLX) secured exclusive US English and Spanish rights to the 2030 and 2034 men's World Cups in a deal reportedly worth up to US$4b, putting long term live sports ambitions in sharper focus. Netflix shares have picked up some short term momentum, with a 1 day share price return of 1.3% and a 7 day gain of 4.0%, even though the stock is still down 27.9% year to date and the 1 year total shareholder return of 30.3% decline contrasts with a 34.7% gain over three years and a 9.8% total...",
-        "published_at": "2026-12-28T17:07:46+00:00",
-        "publisher": "Simply Wall St.",
-        "url": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-just-gave-investors-170746267.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks",
-        "summary": "Sylvia Jablonski, Defiance ETFs CIO joins Yahoo Finance's Jake Conley to discuss how streaming companies like Netflix (NFLX) and Paramount Skydance (SKYD) navigate job cuts and growing AI challenges. Jablonski explains why \"content is still king\" and why Netflix's consistent output and global moat make it a standout over classic media competitors.\n\n",
-        "published_at": "2026-12-28T16:36:41+00:00",
-        "publisher": "Yahoo Finance Video",
-        "url": "https://finance.yahoo.com/video/netflix-vs-paramount-skydance-why-content-is-still-king-for-streaming-stocks-163641860.html",
-        "language": null,
-        "source": "VIDEO",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Can You Live Off Disney Stock In Retirement?",
-        "summary": "Many people who own Walt Disney stock, earned at work or bought years ago, see it as the safest thing they own. It closed Thursday at about $136, its highest price of the past 12 months, a calm moment to decide what to do with it. Once your paycheck stops, those shares become the money you live on. A stock can be a good one and still be wrong for money you need soon.",
-        "published_at": "2026-12-28T15:50:06+00:00",
-        "publisher": "Trefis",
-        "url": "https://www.trefis.com/stock/dis/articles/639060/can-you-live-off-disney-stock-once-the-paycheck-stops/2026-12-28",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
-        "summary": "Spotify blew past 300 million subscribers and still watched its stock sag, while Netflix widened margins and stumbled on ads. One streamer trades at half the earnings multiple of the other, so which one deserves your money?",
-        "published_at": "2026-12-28T15:34:05+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/28/spotify-crossed-300m-subs-and-got-punished-26-time-to-dump-netflixs-317b-crown-for-the-cheaper-streamer/",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Michael Burry Sends Stark Warning on Netflix Stock",
-        "summary": "Michael Burry Backs Broadcom While Casting Sharp Doubts on Netflix",
-        "published_at": "2026-12-28T15:33:57+00:00",
+        "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+        "summary": "The Big Short investor questions Netflix's increasingly fragile growth strategy.",
+        "published_at": "2026-12-29T21:43:37+00:00",
         "publisher": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-stark-warning-153357963.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "NFLX",
-        "title": "Selling Old Apple Can Cost More Than It Protects",
-        "summary": "When you die, your stocks pass to your heirs, and that can look like simple paperwork. What matters is the tax. Under IRS rules, an heir's cost for inherited shares resets to their value on the day of death, so the tax on everything the stock gained in your lifetime is never paid. For an older owner sitting on a big, old gain in Apple, that changes the year-end question. Selling before December 31 to spread the risk means paying a tax that holding would wipe out, and on Apple's record since 2000",
-        "published_at": "2026-12-28T13:50:05+00:00",
-        "publisher": "Trefis",
-        "url": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "NFLX",
-        "title": "Netflix fair value and upside: what the models show",
-        "summary": "Investing.com -- Netflix Inc (NFLX) closed at $65.59 on Dec 24, 2026. Pre-market it was $65.65 as of Dec 28, 6:19 AM EST. The InvestingPro Fair Value is $88.89 (as of Dec 28, 6:23 AM EST), or +35.5% upside. Analyst targets imply +26.9% (as of Dec 24). The stock is down about 30% year to date and about 40% below its 52-week high of $108.95. The market is paying less for each dollar of earnings than it did a year ago.",
-        "published_at": "2026-12-28T11:55:34+00:00",
+        "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+        "summary": "Investing.com -- Netflix Inc (NFLX) screens as the better value. Walt Disney (DIS) looks fairly valued. The two now trade at almost the same forward P/E, but Netflix is growing about twice as fast with far higher returns. Prices are as of Dec 29, 2026, 3:49 PM EST. Other metrics carry their own stamps, mostly Sep 30, 2026.",
+        "published_at": "2026-12-29T21:22:18+00:00",
         "publisher": "Investing.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fair-value-upside-models-115534423.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "NFLX",
-        "title": "Netflix Fell 27.9% in 2026. Its Reported $4 Billion World Cup Bet Has to Pay Off",
-        "summary": "Key TakeawaysNetflix won exclusive U. S.",
-        "published_at": "2026-12-28T08:36:26+00:00",
+        "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+        "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+        "published_at": "2026-12-29T20:30:05+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+        "summary": "Key TakeawaysNetflix stock is down 31% in 2026, and Josh Brown blames a lack of hit shows and movies. Analysts still expect Netflix’s revenue to grow about 11% in 2027, with price increases helping to offset slow growth in viewing.",
+        "published_at": "2026-12-29T14:06:45+00:00",
         "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/netflix-fell-27-9-in-2026-its-reported-4-billion-world-cup-bet-has-to-pay-off?ref=yahoofinance&tlnk=yf-261228-4px74rj5",
+        "url": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+        "summary": "Bill Ackman bailed on Netflix after a brutal earnings shock, then quietly bought back in and keeps adding shares. What changed his mind, and why does a familiar valuation number make the stock look so tempting again?",
+        "published_at": "2026-12-29T13:22:24+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+        "summary": "Netflix leans on membership growth, pricing and advertising to sustain double-digit revenue gains despite intensifying competition.",
+        "published_at": "2026-12-29T13:02:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
+        "summary": "Netflix (NFLX) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+        "published_at": "2026-12-29T13:00:04+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
+        "summary": "Key TakeawaysBloomberg reports TV turned out almost no new breakout shows in 2026, yet Netflix’s operating margin has widened every year since 2022. Netflix’s growth now rests on pricing, and Bloomberg Intelligence expects its next increase in 2027, maybe later in the year.",
+        "published_at": "2026-12-29T12:32:04+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/netflixs-missing-tv-hits-are-champagne-challenges-its-next-price-hike-matters-more?ref=yahoofinance&tlnk=yf-261229-gpq25pgp",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix Showed the ‘$400 Million Dog’ Was a Front. What Gunther’s Story Says About What a Pet Can Legally Own",
+        "summary": "A German shepherd supposedly sat on $400 million and flipped a Madonna mansion for profit. Yet in most states, your own dog can't legally own a single dollar, and that gap could derail the money you plan to leave behind.",
+        "published_at": "2026-12-29T09:32:04+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/personal-finance/2026/12/29/netflix-showed-the-400-million-dog-was-a-front-what-gunthers-story-says-about-what-a-pet-can-legally-own/",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       }
     ],
-    "history_count": 559,
+    "history_count": 569,
     "history": [
+      {
+        "ticker": "NFLX",
+        "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+        "summary": "In the most recent trading session, Netflix (NFLX) closed at $63.02, indicating a -2.44% shift from the previous trading day.",
+        "published_at": "2026-12-29T21:45:02+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+        "summary": "The Big Short investor questions Netflix's increasingly fragile growth strategy.",
+        "published_at": "2026-12-29T21:43:37+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+        "summary": "Investing.com -- Netflix Inc (NFLX) screens as the better value. Walt Disney (DIS) looks fairly valued. The two now trade at almost the same forward P/E, but Netflix is growing about twice as fast with far higher returns. Prices are as of Dec 29, 2026, 3:49 PM EST. Other metrics carry their own stamps, mostly Sep 30, 2026.",
+        "published_at": "2026-12-29T21:22:18+00:00",
+        "publisher": "Investing.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+        "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+        "published_at": "2026-12-29T20:30:05+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+        "summary": "Key TakeawaysNetflix stock is down 31% in 2026, and Josh Brown blames a lack of hit shows and movies. Analysts still expect Netflix’s revenue to grow about 11% in 2027, with price increases helping to offset slow growth in viewing.",
+        "published_at": "2026-12-29T14:06:45+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+        "summary": "Bill Ackman bailed on Netflix after a brutal earnings shock, then quietly bought back in and keeps adding shares. What changed his mind, and why does a familiar valuation number make the stock look so tempting again?",
+        "published_at": "2026-12-29T13:22:24+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/29/bill-ackman-dumped-netflix-at-22-62-in-2022-its-64-60-now-and-cheap-again/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+        "summary": "Netflix leans on membership growth, pricing and advertising to sustain double-digit revenue gains despite intensifying competition.",
+        "published_at": "2026-12-29T13:02:00+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
+        "summary": "Netflix (NFLX) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+        "published_at": "2026-12-29T13:00:04+00:00",
+        "publisher": "Zacks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix’s Missing TV Hits Are “Champagne Challenges.” Its Next Price Hike Matters More",
+        "summary": "Key TakeawaysBloomberg reports TV turned out almost no new breakout shows in 2026, yet Netflix’s operating margin has widened every year since 2022. Netflix’s growth now rests on pricing, and Bloomberg Intelligence expects its next increase in 2027, maybe later in the year.",
+        "published_at": "2026-12-29T12:32:04+00:00",
+        "publisher": "TIKR",
+        "url": "https://www.tikr.com/blog/netflixs-missing-tv-hits-are-champagne-challenges-its-next-price-hike-matters-more?ref=yahoofinance&tlnk=yf-261229-gpq25pgp",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "NFLX",
+        "title": "Netflix Showed the ‘$400 Million Dog’ Was a Front. What Gunther’s Story Says About What a Pet Can Legally Own",
+        "summary": "A German shepherd supposedly sat on $400 million and flipped a Madonna mansion for profit. Yet in most states, your own dog can't legally own a single dollar, and that gap could derail the money you plan to leave behind.",
+        "published_at": "2026-12-29T09:32:04+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/personal-finance/2026/12/29/netflix-showed-the-400-million-dog-was-a-front-what-gunthers-story-says-about-what-a-pet-can-legally-own/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
       {
         "ticker": "NFLX",
         "title": "Is Netflix Stock Cheap Enough To Buy Yet?",
@@ -18377,12 +18636,12 @@
     ]
   },
   "Confidence": {
-    "scoring": "High",
-    "discovery": "High"
+    "scoring": "Medium",
+    "discovery": "Medium"
   },
   "SignalStrength": {
     "scoring": "Moderate",
     "discovery": "Moderate"
   },
-  "Timestamp": "2026-12-28T23:06:35.553248-05:00"
+  "Timestamp": "2026-12-29T21:22:08.158188-05:00"
 }

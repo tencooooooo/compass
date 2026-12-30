@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-73 / 100
+71 / 100
 
 ## Discovery Reasons
 
@@ -34,8 +34,8 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- 注意材料になり得るニュース表現が 2 件あります。
-- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
+- 注意材料になり得るニュース表現が 4 件あります。
+- Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Communication Services セクター全体の需要変化と競争環境を確認する必要があります。
@@ -44,11 +44,11 @@
 
 ## Confidence
 
-High
+Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 73.0%)
+Strong(シグナル充足率: 74.74%)
 
 ## Evidence
 
@@ -63,13 +63,13 @@ Strong(シグナル充足率: 73.0%)
 
 ## Missing Data
 
-- N/A
+- event_price_reaction
 
 ## Metrics
 
 - scoring_total: 61.0
-- signal_earned_points: 73.0
-- signal_max_points: 100.0
+- signal_earned_points: 71.0
+- signal_max_points: 95.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 20.0
@@ -80,7 +80,7 @@ Strong(シグナル充足率: 73.0%)
 - benchmark: SPY
 - excess_momentum: {'1m': 16.25, '3m': 5.18, '6m': 29.55, '1y': 1.42}
 - positive_news: 1
-- watch_news: 2
+- watch_news: 4
 - event_count: 10
-- events_with_reaction: 7
-- sector_average_score: 58.166666666666664
+- events_with_reaction: 0
+- sector_average_score: 58.666666666666664

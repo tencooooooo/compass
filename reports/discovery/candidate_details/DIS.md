@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-65 / 100
+67 / 100
 
 ## Discovery Reasons
 
@@ -23,7 +23,7 @@
 - 3Mモメンタムは対SPYで +32.35pt と、市場を大きく上回っています。
 - 6Mモメンタムは対SPYで +39.06pt と、市場を大きく上回っています。
 - 1Yモメンタムは対SPYで +11.85pt と、市場を大きく上回っています。
-- ニュース内に好材料候補が 2 件あり、追加調査の入口になります。
+- ニュース内に好材料候補が 4 件あり、追加調査の入口になります。
 
 ## Strengths
 
@@ -45,7 +45,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 68.53%)
+Strong(シグナル充足率: 70.11%)
 
 ## Evidence
 
@@ -66,7 +66,7 @@ Strong(シグナル充足率: 68.53%)
 ## Metrics
 
 - scoring_total: 64.0
-- signal_earned_points: 65.1
+- signal_earned_points: 66.6
 - signal_max_points: 95.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
@@ -77,8 +77,8 @@ Strong(シグナル充足率: 68.53%)
 - momentum: {'1m': 8.559811270188423, '3m': 29.132608695335584, '6m': 39.30437682883693, '1y': 20.017381973261376}
 - benchmark: SPY
 - excess_momentum: {'1m': 5.17, '3m': 32.35, '6m': 39.06, '1y': 11.85}
-- positive_news: 2
+- positive_news: 4
 - watch_news: 0
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 58.166666666666664
+- events_with_reaction: 1
+- sector_average_score: 58.666666666666664

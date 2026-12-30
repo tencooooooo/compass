@@ -10,7 +10,7 @@
 
 ## Discovery Score
 
-63 / 100
+64 / 100
 
 ## Discovery Reasons
 
@@ -32,7 +32,7 @@
 
 ## Watch Points
 
-- 注意材料になり得るニュース表現が 1 件あります。
+- 注意材料になり得るニュース表現が 2 件あります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
 - Communication Services セクター全体の需要変化と競争環境を確認する必要があります。
@@ -45,7 +45,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 65.15%)
+Strong(シグナル充足率: 65.93%)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Strong(シグナル充足率: 65.15%)
 ## Metrics
 
 - scoring_total: 61.0
-- signal_earned_points: 63.2
+- signal_earned_points: 63.95
 - signal_max_points: 97.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
@@ -73,11 +73,11 @@ Strong(シグナル充足率: 65.15%)
 - financial_health_score: 13.0
 - valuation_score: 15.0
 - news_score: 12.0
-- momentum: {'1m': 6.99572940704659, '3m': 28.306230346130317, '6m': 17.006024003112238, '1y': 3.9212843007437312}
+- momentum: {'1m': 6.99572940704659, '3m': 28.306230346130317, '6m': 17.006024003112238, '1y': 3.9212768184829856}
 - benchmark: SPY
 - excess_momentum: {'1m': 3.61, '3m': 31.52, '6m': 16.76, '1y': -4.25}
-- positive_news: 2
-- watch_news: 1
+- positive_news: 3
+- watch_news: 2
 - event_count: 10
-- events_with_reaction: 10
-- sector_average_score: 58.166666666666664
+- events_with_reaction: 6
+- sector_average_score: 58.666666666666664

@@ -7,20 +7,20 @@
     "country": "United States",
     "currency": "USD",
     "exchange": "NYQ",
-    "market_cap": 369544298496,
-    "enterprise_value": 528092299264,
+    "market_cap": 361852665856,
+    "enterprise_value": 520400666624,
     "shares_outstanding": 3139447000,
     "beta": 1.813,
-    "trailing_pe": 20.08703,
-    "forward_pe": 10.8304615,
-    "peg_ratio": 1.85,
-    "price_to_book": 4.8438334,
+    "trailing_pe": 19.668941,
+    "forward_pe": 10.605038,
+    "peg_ratio": 1.82,
+    "price_to_book": 4.743015,
     "eps": 5.86,
     "forward_eps": 10.86842,
     "dividend_yield": 1.7,
     "52_week_high": 250.25,
     "52_week_low": 92.27,
-    "average_volume": 36094898,
+    "average_volume": 35609624,
     "employees": 141000,
     "website": "https://www.oracle.com",
     "business_summary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas."
@@ -2593,29 +2593,54 @@
         "scoring": "Moderate",
         "discovery": "Moderate"
       }
+    },
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T21:22:08.158188-05:00",
+      "score": 57,
+      "discovery_score": 52,
+      "discovery_status": "Not Selected",
+      "validation_results": {
+        "Excellent": 3,
+        "Good": 1,
+        "Neutral": 1,
+        "Poor": 22,
+        "Pending": 43
+      },
+      "event_count": 10,
+      "news_count": 10,
+      "confidence": {
+        "scoring": "Medium",
+        "discovery": "Medium"
+      },
+      "signal_strength": {
+        "scoring": "Moderate",
+        "discovery": "Moderate"
+      }
     }
   ],
   "Scores": {
     "ticker": "ORCL",
     "company_name": "Oracle Corporation",
-    "total_score": 56,
+    "total_score": 57,
     "max_score": 100,
     "confidence": {
-      "level": "High",
-      "completeness_score": 100,
+      "level": "Medium",
+      "completeness_score": 95.0,
       "reasons": [
         "利用可能な主要データ領域は5領域中 5 領域です。",
-        "欠損または計算不可の項目数は 0 件です。",
-        "主要データが比較的そろっており、説明可能性は高めです。",
+        "欠損または計算不可の項目数は 1 件です。",
+        "主要データは一定程度ありますが、欠損や未取得項目が残っています。",
+        "イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。",
         "Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。"
       ]
     },
     "signal_strength": {
       "level": "Moderate",
-      "signal_rate": 56.0,
+      "signal_rate": 57.0,
       "evaluated_max_score": 100,
       "reasons": [
-        "データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。",
+        "データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。",
         "シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。"
       ]
     },
@@ -2701,10 +2726,10 @@
         ],
         "missing_data": [],
         "metrics": {
-          "trailing_pe": 20.08703,
-          "forward_pe": 10.8304615,
-          "peg_ratio": 1.85,
-          "price_to_book": 4.8438334,
+          "trailing_pe": 19.668941,
+          "forward_pe": 10.605038,
+          "peg_ratio": 1.82,
+          "price_to_book": 4.743015,
           "sector_peer_count": 16,
           "trailing_pe_percentile": 42.86,
           "trailing_pe_peer_count": 15,
@@ -2749,31 +2774,33 @@
             "6M": -20.01,
             "1Y": -47.77
           },
-          "latest_volume": 15560900.0,
-          "average_volume_30d": 33965476.666666664
+          "latest_volume": 15622700.0,
+          "average_volume_30d": 33967536.666666664
         }
       },
       "News": {
-        "score": 7,
+        "score": 8,
         "max_score": 20,
         "reasons": [
           "ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。",
-          "ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 4 件(純比率 -0.14)で、センチメントは 3.4 点です。",
-          "イベント後の平均株価反応が -1.94% と弱く、注意が必要です。"
+          "ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 3 件(純比率 -0.20)で、センチメントは 3.2 点です。",
+          "イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。"
         ],
         "evidence": [
           "News",
           "Events",
           "Knowledge"
         ],
-        "missing_data": [],
+        "missing_data": [
+          "event_price_reaction"
+        ],
         "metrics": {
           "news_count": 10,
-          "positive_count": 3,
-          "negative_count": 4,
-          "sentiment_net_ratio": -0.14,
+          "positive_count": 2,
+          "negative_count": 3,
+          "sentiment_net_ratio": -0.2,
           "event_count": 10,
-          "events_with_price_reaction": 10
+          "events_with_price_reaction": 0
         }
       }
     },
@@ -2791,13 +2818,13 @@
     "company": "Oracle Corporation",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "discovery_score": 54,
+    "discovery_score": 52,
     "max_score": 100,
     "status": "Not Selected",
     "discovery_reasons": [
       "Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。",
       "Financial Healthが 13/20 で、継続調査に必要な財務基盤を評価しています。",
-      "Newsスコアが 7/20 で、材料の量と市場関心を候補評価に反映しています。",
+      "Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。",
       "売上が取得でき、事業規模の確認ができます。",
       "EPSがプラスで、利益を伴う成長候補として確認できます。",
       "研究開発費が確認でき、将来成長への投資シグナルがあります。",
@@ -2812,8 +2839,8 @@
       "純利益率が高く、売上から利益を残す力があります。"
     ],
     "watch_points": [
-      "注意材料になり得るニュース表現が 4 件あります。",
-      "イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。",
+      "注意材料になり得るニュース表現が 3 件あります。",
+      "Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。",
       "売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。",
       "直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。",
       "Technology セクター全体の需要変化と競争環境を確認する必要があります。",
@@ -2821,9 +2848,9 @@
       "ニュースの市場反応は短期的な需給やマクロ環境にも左右されると考えられます。",
       "データは取得済みですがシグナルが弱い項目: free_cash_flow"
     ],
-    "confidence": "High",
+    "confidence": "Medium",
     "signal_strength": "Moderate",
-    "signal_rate": 53.9,
+    "signal_rate": 54.26,
     "evidence": [
       "Company",
       "Events",
@@ -2834,11 +2861,13 @@
       "Prices",
       "Scoring"
     ],
-    "missing_data": [],
+    "missing_data": [
+      "event_price_reaction"
+    ],
     "metrics": {
-      "scoring_total": 56.0,
-      "signal_earned_points": 53.9,
-      "signal_max_points": 100.0,
+      "scoring_total": 57.0,
+      "signal_earned_points": 51.55,
+      "signal_max_points": 95.0,
       "weak_signals": [
         "free_cash_flow"
       ],
@@ -2846,7 +2875,7 @@
       "growth_score": 19.0,
       "financial_health_score": 13.0,
       "valuation_score": 12.0,
-      "news_score": 7.0,
+      "news_score": 8.0,
       "momentum": {
         "1m": 13.313440697650435,
         "3m": -10.900945154868555,
@@ -2860,17 +2889,17 @@
         "6m": -20.01,
         "1y": -47.77
       },
-      "positive_news": 3,
-      "watch_news": 4,
+      "positive_news": 2,
+      "watch_news": 3,
       "event_count": 10,
-      "events_with_reaction": 10,
-      "sector_average_score": 61.25
+      "events_with_reaction": 0,
+      "sector_average_score": 59.916666666666664
     }
   },
   "Validation": [
     {
       "discovery_date": "2026-08-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -2929,7 +2958,7 @@
     },
     {
       "discovery_date": "2026-08-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -2955,8 +2984,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": 0.47405716873077774,
       "benchmark_diff_percent": 2.5163167320461923,
-      "sector_average_return_percent": 2.748617911050951,
-      "sector_diff_percent": 0.2417559897260193,
+      "sector_average_return_percent": 2.748618471685242,
+      "sector_diff_percent": 0.2417554290917283,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": 1.298348254833052,
       "sector_benchmark_diff_percent": 1.6920256459439182,
@@ -2988,7 +3017,7 @@
     },
     {
       "discovery_date": "2026-08-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3047,7 +3076,7 @@
     },
     {
       "discovery_date": "2026-08-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3106,7 +3135,7 @@
     },
     {
       "discovery_date": "2026-08-21",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3165,7 +3194,7 @@
     },
     {
       "discovery_date": "2026-08-26",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3225,7 +3254,7 @@
     },
     {
       "discovery_date": "2026-08-26",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3285,7 +3314,7 @@
     },
     {
       "discovery_date": "2026-08-26",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3345,7 +3374,7 @@
     },
     {
       "discovery_date": "2026-08-26",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3405,7 +3434,7 @@
     },
     {
       "discovery_date": "2026-08-26",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3760,7 +3789,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3820,7 +3849,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3880,7 +3909,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -3940,7 +3969,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4000,7 +4029,7 @@
     },
     {
       "discovery_date": "2026-09-02",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4060,7 +4089,7 @@
     },
     {
       "discovery_date": "2026-09-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4086,8 +4115,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": 0.46355846584108595,
       "benchmark_diff_percent": -7.968107596351171,
-      "sector_average_return_percent": 6.948796195242202,
-      "sector_diff_percent": -14.453345325752288,
+      "sector_average_return_percent": 6.948795613897482,
+      "sector_diff_percent": -14.453344744407566,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": 8.170388096951692,
       "sector_benchmark_diff_percent": -15.674937227461777,
@@ -4120,7 +4149,7 @@
     },
     {
       "discovery_date": "2026-09-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4146,8 +4175,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -1.9840375381842652,
       "benchmark_diff_percent": 1.2699368939784685,
-      "sector_average_return_percent": -0.9491527759246111,
-      "sector_diff_percent": 0.23505213171881445,
+      "sector_average_return_percent": -0.9491539252473776,
+      "sector_diff_percent": 0.23505328104158096,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -0.40329069410424007,
       "sector_benchmark_diff_percent": -0.3108099501015566,
@@ -4180,7 +4209,7 @@
     },
     {
       "discovery_date": "2026-09-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4206,8 +4235,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -3.92435992354215,
       "benchmark_diff_percent": -19.377801766008204,
-      "sector_average_return_percent": -11.220954489984827,
-      "sector_diff_percent": -12.081207199565526,
+      "sector_average_return_percent": -11.220955139253466,
+      "sector_diff_percent": -12.081206550296887,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -9.775480123247991,
       "sector_benchmark_diff_percent": -13.526681566302361,
@@ -4240,7 +4269,7 @@
     },
     {
       "discovery_date": "2026-09-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4266,8 +4295,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -4.200275105347881,
       "benchmark_diff_percent": -25.95653791231395,
-      "sector_average_return_percent": -11.922378765948553,
-      "sector_diff_percent": -18.23443425171328,
+      "sector_average_return_percent": -11.92237931177203,
+      "sector_diff_percent": -18.234433705889803,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -11.673134784653287,
       "sector_benchmark_diff_percent": -18.483678233008547,
@@ -4300,7 +4329,7 @@
     },
     {
       "discovery_date": "2026-09-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4326,8 +4355,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -3.92435992354215,
       "benchmark_diff_percent": -19.377801766008204,
-      "sector_average_return_percent": -11.220954489984827,
-      "sector_diff_percent": -12.081207199565526,
+      "sector_average_return_percent": -11.220955139253466,
+      "sector_diff_percent": -12.081206550296887,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -9.775480123247991,
       "sector_benchmark_diff_percent": -13.526681566302361,
@@ -4360,7 +4389,7 @@
     },
     {
       "discovery_date": "2026-09-08",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4386,8 +4415,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": 1.29142963755724,
       "benchmark_diff_percent": -17.800169454422907,
-      "sector_average_return_percent": 4.9333402515267,
-      "sector_diff_percent": -21.442080068392368,
+      "sector_average_return_percent": 4.933339247257786,
+      "sector_diff_percent": -21.442079064123455,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": 5.397784071535029,
       "sector_benchmark_diff_percent": -21.906523888400695,
@@ -4420,7 +4449,7 @@
     },
     {
       "discovery_date": "2026-09-08",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4446,8 +4475,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -1.1188580736131164,
       "benchmark_diff_percent": -12.522536904591998,
-      "sector_average_return_percent": -0.46103731480260574,
-      "sector_diff_percent": -13.180357663402509,
+      "sector_average_return_percent": -0.4610382500179828,
+      "sector_diff_percent": -13.180356728187132,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -2.198321436101592,
       "sector_benchmark_diff_percent": -11.443073542103523,
@@ -4480,7 +4509,7 @@
     },
     {
       "discovery_date": "2026-09-08",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4506,8 +4535,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -3.0199983618804778,
       "benchmark_diff_percent": -24.284121896733062,
-      "sector_average_return_percent": -11.429523541881851,
-      "sector_diff_percent": -15.87459671673169,
+      "sector_average_return_percent": -11.429524436339644,
+      "sector_diff_percent": -15.874595822273896,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -10.687947011475597,
       "sector_benchmark_diff_percent": -16.616173247137944,
@@ -4540,7 +4569,7 @@
     },
     {
       "discovery_date": "2026-09-08",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4566,8 +4595,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -5.617692075524683,
       "benchmark_diff_percent": -35.83528834300347,
-      "sector_average_return_percent": -15.060716860528505,
-      "sector_diff_percent": -26.392263557999645,
+      "sector_average_return_percent": -15.060717590410938,
+      "sector_diff_percent": -26.39226282811721,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -16.21148045061941,
       "sector_benchmark_diff_percent": -25.24149996790874,
@@ -4600,7 +4629,7 @@
     },
     {
       "discovery_date": "2026-09-08",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4626,8 +4655,8 @@
       "benchmark": "SPY",
       "benchmark_return_percent": -3.0199983618804778,
       "benchmark_diff_percent": -24.284121896733062,
-      "sector_average_return_percent": -11.429523541881851,
-      "sector_diff_percent": -15.87459671673169,
+      "sector_average_return_percent": -11.429524436339644,
+      "sector_diff_percent": -15.874595822273896,
       "sector_benchmark": "XLK",
       "sector_benchmark_return_percent": -10.687947011475597,
       "sector_benchmark_diff_percent": -16.616173247137944,
@@ -4660,7 +4689,7 @@
     },
     {
       "discovery_date": "2026-09-16",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4720,7 +4749,7 @@
     },
     {
       "discovery_date": "2026-09-16",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4780,7 +4809,7 @@
     },
     {
       "discovery_date": "2026-09-16",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4840,7 +4869,7 @@
     },
     {
       "discovery_date": "2026-09-16",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4900,7 +4929,7 @@
     },
     {
       "discovery_date": "2026-09-16",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -4960,7 +4989,7 @@
     },
     {
       "discovery_date": "2026-09-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5020,7 +5049,7 @@
     },
     {
       "discovery_date": "2026-09-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5080,7 +5109,7 @@
     },
     {
       "discovery_date": "2026-09-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5140,7 +5169,7 @@
     },
     {
       "discovery_date": "2026-09-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5200,7 +5229,7 @@
     },
     {
       "discovery_date": "2026-09-17",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5260,7 +5289,7 @@
     },
     {
       "discovery_date": "2026-11-11",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5320,7 +5349,7 @@
     },
     {
       "discovery_date": "2026-11-11",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5380,7 +5409,7 @@
     },
     {
       "discovery_date": "2026-11-11",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5440,7 +5469,7 @@
     },
     {
       "discovery_date": "2026-11-11",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5500,7 +5529,7 @@
     },
     {
       "discovery_date": "2026-11-11",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5560,7 +5589,7 @@
     },
     {
       "discovery_date": "2026-11-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5621,7 +5650,7 @@
     },
     {
       "discovery_date": "2026-11-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5682,7 +5711,7 @@
     },
     {
       "discovery_date": "2026-11-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5743,7 +5772,7 @@
     },
     {
       "discovery_date": "2026-11-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -5804,7 +5833,7 @@
     },
     {
       "discovery_date": "2026-11-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6165,7 +6194,7 @@
     },
     {
       "discovery_date": "2026-12-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6226,7 +6255,7 @@
     },
     {
       "discovery_date": "2026-12-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6287,7 +6316,7 @@
     },
     {
       "discovery_date": "2026-12-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6348,7 +6377,7 @@
     },
     {
       "discovery_date": "2026-12-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6409,7 +6438,7 @@
     },
     {
       "discovery_date": "2026-12-03",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6775,7 +6804,7 @@
     },
     {
       "discovery_date": "2026-12-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6836,7 +6865,7 @@
     },
     {
       "discovery_date": "2026-12-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1w",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6897,7 +6926,7 @@
     },
     {
       "discovery_date": "2026-12-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "1y",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -6958,7 +6987,7 @@
     },
     {
       "discovery_date": "2026-12-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "3m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -7019,7 +7048,7 @@
     },
     {
       "discovery_date": "2026-12-18",
-      "validation_date": "2026-12-28",
+      "validation_date": "2026-12-29",
       "period": "6m",
       "ticker": "ORCL",
       "company": "Oracle Corporation",
@@ -7083,128 +7112,248 @@
     "count": 10,
     "latest": [
       {
-        "event_id": "ORCL_44da8b2f48bc35e8",
+        "event_id": "ORCL_430730d361cd4d5e",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T20:50:20+00:00",
-        "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-        "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
+        "published_at": "2026-12-29T22:19:01+00:00",
+        "title": "Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000",
+        "url": "https://canadianmarkets.news/oracle-commodity-holding-corp-tsxv-orcl-closes-private-placement-for-150000/",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_4b6174977b747157",
+        "event_id": "ORCL_0e843d3e74b2eb47",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T20:49:00+00:00",
-        "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
+        "published_at": "2026-12-29T21:58:34+00:00",
+        "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+        "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_8515ab26ee5ec2da",
+        "event_id": "ORCL_cb085b47b6cbd552",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T20:38:04+00:00",
-        "title": "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html",
+        "published_at": "2026-12-29T21:39:00+00:00",
+        "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_b0daf25b4fd7d47b",
+        "event_id": "ORCL_9e4e12265fa216f7",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T17:06:02+00:00",
-        "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-        "url": "https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&tlnk=yf-261228-v2pjhpjq",
+        "published_at": "2026-12-29T20:49:52+00:00",
+        "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-openais-reported-miss-204952233.html",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_2a3f408d33a5ae60",
+        "event_id": "ORCL_0f9a4bf1d8a35607",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T16:48:31+00:00",
-        "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
-        "url": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/",
-        "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "published_at": "2026-12-29T18:43:09+00:00",
+        "title": "Can Oracle survive its massive AI bet?",
+        "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+        "source": "VIDEO",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_4f802b9ae2c2bfc1",
+        "event_id": "ORCL_b49d37b4585988f4",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T15:58:00+00:00",
-        "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mdb-vs-orcl-stock-better-155800342.html",
+        "published_at": "2026-12-29T18:26:10+00:00",
+        "title": "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-182610274.html",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_2fc2da935924eb10",
+        "event_id": "ORCL_e41b5db5902b2960",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T15:33:02+00:00",
-        "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
-        "url": "https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/",
+        "published_at": "2026-12-29T18:12:08+00:00",
+        "title": "Oracle Will Be Hit By Tax Loss Selling",
+        "url": "https://247wallst.com/investing/2026/12/29/oracle-will-be-hit-by-tax-loss-selling/",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_8a09359029c2f4d7",
+        "event_id": "ORCL_0b2916f199267320",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T15:33:00+00:00",
-        "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
-        "url": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html",
+        "published_at": "2026-12-29T17:52:53+00:00",
+        "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+        "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_84f70c921a707427",
+        "event_id": "ORCL_7ea4cba32c453a56",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T15:13:28+00:00",
-        "title": "Stock Of The Year: Apple",
-        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+        "published_at": "2026-12-29T17:17:15+00:00",
+        "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+        "url": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       },
       {
-        "event_id": "ORCL_3c44b00c24d1843f",
+        "event_id": "ORCL_70ec073b0f8269d2",
         "ticker": "ORCL",
-        "published_at": "2026-12-28T14:12:09+00:00",
-        "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-        "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/",
+        "published_at": "2026-12-29T16:50:10+00:00",
+        "title": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-larry-ellison-lvmh-tycoon-165010345.html",
         "source": "STORY",
-        "close_price": 117.70999908447266,
-        "previous_close": 120.04000091552734,
-        "price_change_percent": -1.9410211706798635,
-        "volume": 15560900.0
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
       }
     ],
-    "history_count": 689,
+    "history_count": 699,
     "history": [
+      {
+        "event_id": "ORCL_430730d361cd4d5e",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T22:19:01+00:00",
+        "title": "Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000",
+        "url": "https://canadianmarkets.news/oracle-commodity-holding-corp-tsxv-orcl-closes-private-placement-for-150000/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_0e843d3e74b2eb47",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T21:58:34+00:00",
+        "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+        "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_cb085b47b6cbd552",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T21:39:00+00:00",
+        "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_9e4e12265fa216f7",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T20:49:52+00:00",
+        "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-openais-reported-miss-204952233.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_0f9a4bf1d8a35607",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T18:43:09+00:00",
+        "title": "Can Oracle survive its massive AI bet?",
+        "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+        "source": "VIDEO",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_b49d37b4585988f4",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T18:26:10+00:00",
+        "title": "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-182610274.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_e41b5db5902b2960",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T18:12:08+00:00",
+        "title": "Oracle Will Be Hit By Tax Loss Selling",
+        "url": "https://247wallst.com/investing/2026/12/29/oracle-will-be-hit-by-tax-loss-selling/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_0b2916f199267320",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T17:52:53+00:00",
+        "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+        "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_7ea4cba32c453a56",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T17:17:15+00:00",
+        "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+        "url": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
+      {
+        "event_id": "ORCL_70ec073b0f8269d2",
+        "ticker": "ORCL",
+        "published_at": "2026-12-29T16:50:10+00:00",
+        "title": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-larry-ellison-lvmh-tycoon-165010345.html",
+        "source": "STORY",
+        "close_price": null,
+        "previous_close": null,
+        "price_change_percent": null,
+        "volume": null
+      },
       {
         "event_id": "ORCL_44da8b2f48bc35e8",
         "ticker": "ORCL",
@@ -15480,117 +15629,227 @@
     "latest": [
       {
         "ticker": "ORCL",
-        "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-        "summary": "Key TakeawaysOpenAI’s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-        "published_at": "2026-12-28T20:50:20+00:00",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
+        "title": "Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000",
+        "summary": "Vancouver, British Columbia — December 29, 2026 — Leads & Copy — Oracle Commodity Holding Corp. (TSXV: ORCL.V) (OTCQB: ORLCF), a mining royalty company, announced the closing of its non-brokered private placement for aggregate gross proceeds of $150,000. The offering involved the sale and...",
+        "published_at": "2026-12-29T22:19:01+00:00",
+        "publisher": "CanadianMarkets.news",
+        "url": "https://canadianmarkets.news/oracle-commodity-holding-corp-tsxv-orcl-closes-private-placement-for-150000/",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-        "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
-        "published_at": "2026-12-28T20:49:00+00:00",
-        "publisher": "TipRanks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
+        "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+        "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+        "published_at": "2026-12-29T21:58:34+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog",
-        "summary": "Shares fall 3.16% to $116.25 premarket as investors weigh new export legislation and news about a major customer.",
-        "published_at": "2026-12-28T20:38:04+00:00",
+        "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+        "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+        "published_at": "2026-12-29T21:39:00+00:00",
         "publisher": "GuruFocus.com",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
-        "summary": "Key TakeawaysOracle, CoreWeave and Nebius fell in premarket trading Monday after the Financial Times reported that OpenAI’s fourth-quarter results fell short of internal targets and that it burned $13. 5 billion of cash last quarter.",
-        "published_at": "2026-12-28T17:06:02+00:00",
-        "publisher": "TIKR",
-        "url": "https://www.tikr.com/blog/bad-news-for-oracle-openai-must-go-public-next-year-and-it-reportedly-just-missed-its-q4-target?ref=yahoofinance&tlnk=yf-261228-v2pjhpjq",
+        "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus",
+        "summary": "Shares move lower 0.77% as Oracle's own filing shows how much it must build before most of that contracted money arrives.",
+        "published_at": "2026-12-29T20:49:52+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-openais-reported-miss-204952233.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
-        "summary": "The investor who bet against the housing bubble just told a subscriber where he stands on Anthropic. His answer hints at a line he is approaching, yet one detail about the company's backers complicates the bearish story.",
-        "published_at": "2026-12-28T16:48:31+00:00",
+        "title": "Can Oracle survive its massive AI bet?",
+        "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+        "published_at": "2026-12-29T18:43:09+00:00",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+        "language": null,
+        "source": "VIDEO",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns",
+        "summary": "The software giant's ability to turn its massive AI backlog into profits remains a key concern for investors.",
+        "published_at": "2026-12-29T18:26:10+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-182610274.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Oracle Will Be Hit By Tax Loss Selling",
+        "summary": "Oracle's slide looks like a perfect tax-loss candidate, and Wall Street sees a January rebound. But a massive spending plan, costly debt, and shaky AI demand could turn the usual December playbook upside down.",
+        "published_at": "2026-12-29T18:12:08+00:00",
         "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/28/right-it-would-be-a-short-and-it-is-getting-close-says-michael-burry-about-anthropic-the-stock-has-soared-89-in-a-month/",
+        "url": "https://247wallst.com/investing/2026/12/29/oracle-will-be-hit-by-tax-loss-selling/",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
-        "summary": "MongoDB and Oracle are gaining from AI-driven database demand, but earnings growth, capital spending and valuation set their investment cases apart.",
-        "published_at": "2026-12-28T15:58:00+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/mdb-vs-orcl-stock-better-155800342.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "ORCL",
-        "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
-        "summary": "AMD's record quarter still sent the stock tumbling, and the AI orders keep stacking up. One chip rollout, a cash flow slide, and a swelling inventory pile will decide whether the next leg higher arrives or stalls.",
-        "published_at": "2026-12-28T15:33:02+00:00",
+        "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+        "summary": "Two of the market's best-known stock pickers just made quiet moves into the freshly public AI lab, yet both kept their bets small. What do they see, and what risks lurk in the lockup calendar and the first earnings report?",
+        "published_at": "2026-12-29T17:52:53+00:00",
         "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/28/amds-10-year-return-is-extraordinary-can-ai-fuel-another-run/",
+        "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "SNOW Rides on Strong Agentic AI Solutions: Can It Beat AVGO and ORCL?",
-        "summary": "Snowflake is gaining traction in agentic AI as customers adopt CoCo and CoWork, while a deeper Microsoft partnership extends its reach.",
-        "published_at": "2026-12-28T15:33:00+00:00",
-        "publisher": "Zacks",
-        "url": "https://finance.yahoo.com/technology/ai/articles/snow-rides-strong-agentic-ai-153300309.html",
-        "language": null,
-        "source": "STORY",
-        "related_tickers": null
-      },
-      {
-        "ticker": "ORCL",
-        "title": "Stock Of The Year: Apple",
-        "summary": "While rivals poured billions into AI data centers and watched their stocks wobble, one tech giant skipped the spending race and bet on a surprising partner. Its restraint is now winning over a nervous market.",
-        "published_at": "2026-12-28T15:13:28+00:00",
+        "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+        "summary": "Salesforce's dividend is safe, growing, and covered many times over by cash flow. So why might retirees hunting for income still walk away disappointed, and where is all that spare cash really going?",
+        "published_at": "2026-12-29T17:17:15+00:00",
         "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+        "url": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       },
       {
         "ticker": "ORCL",
-        "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash",
-        "summary": "When the biggest customer in AI suddenly pivots from growth to efficiency, the companies renting it computing power feel the shock first. One neocloud still holds a gain this year, but can it keep it?",
-        "published_at": "2026-12-28T14:12:09+00:00",
-        "publisher": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/",
+        "title": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
+        "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb.",
+        "published_at": "2026-12-29T16:50:10+00:00",
+        "publisher": "Fortune",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-larry-ellison-lvmh-tycoon-165010345.html",
         "language": null,
         "source": "STORY",
         "related_tickers": null
       }
     ],
-    "history_count": 687,
+    "history_count": 697,
     "history": [
+      {
+        "ticker": "ORCL",
+        "title": "Oracle Commodity Holding Corp. (TSXV: ORCL) Closes Private Placement for $150,000",
+        "summary": "Vancouver, British Columbia — December 29, 2026 — Leads & Copy — Oracle Commodity Holding Corp. (TSXV: ORCL.V) (OTCQB: ORLCF), a mining royalty company, announced the closing of its non-brokered private placement for aggregate gross proceeds of $150,000. The offering involved the sale and...",
+        "published_at": "2026-12-29T22:19:01+00:00",
+        "publisher": "CanadianMarkets.news",
+        "url": "https://canadianmarkets.news/oracle-commodity-holding-corp-tsxv-orcl-closes-private-placement-for-150000/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Oracle Stock Halved, Yet Buying Now May Be Early",
+        "summary": "Oracle stock has lost more than half its value since its early June high, and it now costs about what the S&P 500 does on earnings. That looks like a chance to buy a company whose sales grew by more than a third in the quarter that ended in November. But Oracle hasn't turned that growth into cash yet, and whether buying now is too early depends on when it does.",
+        "published_at": "2026-12-29T21:58:34+00:00",
+        "publisher": "Trefis",
+        "url": "https://www.trefis.com/stock/orcl/articles/639813/oracle-stock-halved-yet-buying-now-may-be-early/2026-12-29",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+        "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+        "published_at": "2026-12-29T21:39:00+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Oracle Stock: OpenAI's Reported Miss Puts a $638 Billion Backlog in Focus",
+        "summary": "Shares move lower 0.77% as Oracle's own filing shows how much it must build before most of that contracted money arrives.",
+        "published_at": "2026-12-29T20:49:52+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-openais-reported-miss-204952233.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Can Oracle survive its massive AI bet?",
+        "summary": "Yahoo Finance's Brian Sozzi and his panel of experts take a deep dive into Oracle's (ORCL) balance sheet to assess the company's financial health and whether it can deliver on its AI ambitions or is headed for serious financial trouble.\n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+        "published_at": "2026-12-29T18:43:09+00:00",
+        "publisher": "Yahoo Finance Video",
+        "url": "https://finance.yahoo.com/video/can-oracle-survive-its-massive-ai-bet-184309596.html",
+        "language": null,
+        "source": "VIDEO",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Wall Street Sees 74% Upside for Oracle Despite OpenAI Concerns",
+        "summary": "The software giant's ability to turn its massive AI backlog into profits remains a key concern for investors.",
+        "published_at": "2026-12-29T18:26:10+00:00",
+        "publisher": "GuruFocus.com",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-182610274.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Oracle Will Be Hit By Tax Loss Selling",
+        "summary": "Oracle's slide looks like a perfect tax-loss candidate, and Wall Street sees a January rebound. But a massive spending plan, costly debt, and shaky AI demand could turn the usual December playbook upside down.",
+        "published_at": "2026-12-29T18:12:08+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/29/oracle-will-be-hit-by-tax-loss-selling/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
+        "summary": "Two of the market's best-known stock pickers just made quiet moves into the freshly public AI lab, yet both kept their bets small. What do they see, and what risks lurk in the lockup calendar and the first earnings report?",
+        "published_at": "2026-12-29T17:52:53+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+        "summary": "Salesforce's dividend is safe, growing, and covered many times over by cash flow. So why might retirees hunting for income still walk away disappointed, and where is all that spare cash really going?",
+        "published_at": "2026-12-29T17:17:15+00:00",
+        "publisher": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/29/salesforce-is-down-roughly-40-this-year-but-has-raised-its-dividend-twice-since-2024/",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
+      {
+        "ticker": "ORCL",
+        "title": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
+        "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb.",
+        "published_at": "2026-12-29T16:50:10+00:00",
+        "publisher": "Fortune",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-larry-ellison-lvmh-tycoon-165010345.html",
+        "language": null,
+        "source": "STORY",
+        "related_tickers": null
+      },
       {
         "ticker": "ORCL",
         "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
@@ -23151,12 +23410,12 @@
     ]
   },
   "Confidence": {
-    "scoring": "High",
-    "discovery": "High"
+    "scoring": "Medium",
+    "discovery": "Medium"
   },
   "SignalStrength": {
     "scoring": "Moderate",
     "discovery": "Moderate"
   },
-  "Timestamp": "2026-12-28T23:06:35.553248-05:00"
+  "Timestamp": "2026-12-29T21:22:08.158188-05:00"
 }
