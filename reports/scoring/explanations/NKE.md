@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: NIKE, Inc.
-- Total Score: 52 / 100
+- Total Score: 50 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -17,9 +17,8 @@ Medium
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 2 件です。
+- 欠損または計算不可の項目数は 1 件です。
 - 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
@@ -28,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
+- データが確認できた 100 点満点のうち 50 点を獲得し、シグナル充足率は 50.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -37,9 +36,10 @@ Moderate
 
 理由
 
-- revenue_growth(直近4四半期平均) は -0.63% で、前年同期比ではマイナスです。
-- eps_growth(直近4四半期平均) は -24.82% で、前年同期比ではマイナスです。
-- eps_growth は直近四半期が前四半期より +33.15pt 高く、成長の加速がみられます。
+- revenue_growth(直近4四半期平均) は -3.74% で、前年同期比ではマイナスです。
+- eps_growth(直近4四半期平均) は -24.87% で、前年同期比ではマイナスです。
+- revenue_growth は直近四半期が前四半期より -6.97pt 低く、成長の減速に注意が必要です。
+- eps_growth は直近四半期が前四半期より -28.15pt 低く、成長の減速に注意が必要です。
 - 純利益 がプラスで確認できるため加点しています。
 - 営業利益 がプラスで確認できるため加点しています。
 - 研究開発費が取得できないため、R&D項目は加点していません。
@@ -57,12 +57,12 @@ Evidence
 - net_income: 3,108,000,000.0000
 - operating_income: 3,797,000,000.0000
 - research_and_development: N/A
-- revenue_yoy_growth: -4.3300
-- eps_yoy_growth: -2.0400
-- revenue_yoy_growth_avg: -0.6300
-- eps_yoy_growth_avg: -24.8200
-- revenue_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
-- eps_growth_quarters: ['2026-Q3', '2026-Q1', '2025-Q4', '2025-Q3']
+- revenue_yoy_growth: -11.3000
+- eps_yoy_growth: -30.1900
+- revenue_yoy_growth_avg: -3.7400
+- eps_yoy_growth_avg: -24.8700
+- revenue_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q1', '2025-Q4']
+- eps_growth_quarters: ['2026-Q4', '2026-Q3', '2026-Q1', '2025-Q4']
 
 欠損・計算不可
 
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 18.7753
-- forward_pe: 26.0713
-- peg_ratio: 6.0800
-- price_to_book: 3.1941
+- trailing_pe: 18.2416
+- forward_pe: 25.3302
+- peg_ratio: 6.0300
+- price_to_book: 3.1033
 - sector_peer_count: 10
 - trailing_pe_percentile: 22.2200
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -10.44pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -3.15pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -17.23pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -49.88pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.72 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -10.85pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -2.35pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -15.94pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -50.90pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.63 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,25 +145,25 @@ Evidence
 
 使用データ
 
-- 1M: -7.0508
-- 3M: -6.3611
-- 6M: -16.9801
-- 1Y: -41.7076
+- 1M: -9.4263
+- 3M: -5.6861
+- 6M: -16.7828
+- 1Y: -43.0574
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
-- excess_returns: {'1M': -10.44, '3M': -3.15, '6M': -17.23, '1Y': -49.88}
-- latest_volume: 19,167,400.0000
-- average_volume_30d: 26,573,096.6667
+- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
+- excess_returns: {'1M': -10.85, '3M': -2.35, '6M': -15.94, '1Y': -50.9}
+- latest_volume: 16,932,600.0000
+- average_volume_30d: 26,730,786.6667
 
 ## News
 
-13点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 2 件(純比率 +0.00)で、センチメントは 4.0 点です。
+- イベント後の平均株価反応が -0.80% と中立圏です。
 
 Evidence
 
@@ -174,15 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 2
+- negative_count: 2
+- sentiment_net_ratio: 0.0000
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 3
 
 ## Note
 

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Broadcom Inc.
-- Total Score: 63 / 100
+- Total Score: 60 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -115,10 +115,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 42.7476
-- forward_pe: 12.9178
-- peg_ratio: 0.9800
-- price_to_book: 16.9260
+- trailing_pe: 42.2868
+- forward_pe: 12.7786
+- peg_ratio: 0.9700
+- price_to_book: 16.7435
 - sector_peer_count: 16
 - trailing_pe_percentile: 85.7100
 - trailing_pe_peer_count: 15
@@ -135,11 +135,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +31.18pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンが +19.03pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは +8.65pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは +8.07pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.48 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +26.23pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンが +15.62pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +6.58pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは +6.01pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.41 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -148,24 +148,24 @@ Evidence
 
 使用データ
 
-- 1M: 34.5694
-- 3M: 15.8181
-- 6M: 8.9012
-- 1Y: 16.2403
+- 1M: 27.6539
+- 3M: 12.2822
+- 6M: 5.7419
+- 1Y: 13.8533
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
-- excess_returns: {'1M': 31.18, '3M': 19.03, '6M': 8.65, '1Y': 8.07}
-- latest_volume: 15,926,100.0000
-- average_volume_30d: 33,182,496.6667
+- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
+- excess_returns: {'1M': 26.23, '3M': 15.62, '6M': 6.58, '1Y': 6.01}
+- latest_volume: 13,278,200.0000
+- average_volume_30d: 32,569,963.3333
 
 ## News
 
-13点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 1 件(純比率 +0.33)で、センチメントは 5.3 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -177,9 +177,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- positive_count: 2
+- negative_count: 1
+- sentiment_net_ratio: 0.3300
 - event_count: 10
 - events_with_price_reaction: 0
 

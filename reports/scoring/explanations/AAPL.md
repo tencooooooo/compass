@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Apple Inc.
-- Total Score: 57 / 100
+- Total Score: 51 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 51 点を獲得し、シグナル充足率は 51.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -108,10 +108,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 38.2405
-- forward_pe: 32.4791
+- trailing_pe: 37.8597
+- forward_pe: 32.1557
 - peg_ratio: 3.8800
-- price_to_book: 44.5222
+- price_to_book: 44.0788
 - sector_peer_count: 16
 - trailing_pe_percentile: 78.5700
 - trailing_pe_peer_count: 15
@@ -128,11 +128,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -6.71pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは +4.88pt で、市場並み以上です。
-- 6M の対SPY超過リターンが +21.96pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +17.82pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.52 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -5.64pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +7.67pt で、市場並み以上です。
+- 6M の対SPY超過リターンが +19.71pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +18.20pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.48 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,24 +141,24 @@ Evidence
 
 使用データ
 
-- 1M: -3.3241
-- 3M: 1.6611
-- 6M: 22.2112
-- 1Y: 25.9843
+- 1M: -4.2227
+- 3M: 4.3294
+- 6M: 18.8683
+- 1Y: 26.0411
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
-- excess_returns: {'1M': -6.71, '3M': 4.88, '6M': 21.96, '1Y': 17.82}
-- latest_volume: 22,996,200.0000
-- average_volume_30d: 44,134,733.3333
+- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
+- excess_returns: {'1M': -5.64, '3M': 7.67, '6M': 19.71, '1Y': 18.2}
+- latest_volume: 20,693,500.0000
+- average_volume_30d: 43,490,266.6667
 
 ## News
 
-13点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 5 件(純比率 -0.43)で、センチメントは 2.3 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,8 +171,8 @@ Evidence
 
 - news_count: 10
 - positive_count: 2
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- negative_count: 5
+- sentiment_net_ratio: -0.4300
 - event_count: 10
 - events_with_price_reaction: 0
 

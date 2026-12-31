@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 58.333333333333336
-- 1M市場モメンタム平均: 2.541651102751625
+- 市場平均スコア: 58.083333333333336
+- 1M市場モメンタム平均: -0.4413331556079229
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,17 +15,17 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| TXN | Texas Instruments Incorporated | Technology | 80 | Primary Candidate | High | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 73 | Watch Candidate | Medium | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 76 | Primary Candidate | High | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 76 | Primary Candidate | Medium | Strong |
 | META | Meta Platforms, Inc. | Communication Services | 71 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 69 | Watch Candidate | Medium | Strong |
-| DIS | The Walt Disney Company | Communication Services | 67 | Watch Candidate | Medium | Strong |
-| AVGO | Broadcom Inc. | Technology | 66 | Watch Candidate | Medium | Strong |
-| AAPL | Apple Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| CMCSA | Comcast Corporation | Communication Services | 64 | Watch Candidate | Medium | Strong |
-| QCOM | QUALCOMM Incorporated | Technology | 63 | Watch Candidate | High | Moderate |
-| AMD | Advanced Micro Devices, Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
-| ADBE | Adobe Inc. | Technology | 62 | Watch Candidate | High | Moderate |
+| AMD | Advanced Micro Devices, Inc. | Technology | 70 | Watch Candidate | Medium | Strong |
+| DIS | The Walt Disney Company | Communication Services | 69 | Watch Candidate | Medium | Strong |
+| QCOM | QUALCOMM Incorporated | Technology | 68 | Watch Candidate | High | Strong |
+| CMCSA | Comcast Corporation | Communication Services | 65 | Watch Candidate | Medium | Strong |
+| AVGO | Broadcom Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
+| MSFT | Microsoft Corporation | Technology | 63 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 62 | Watch Candidate | Medium | Moderate |
+| CRM | Salesforce, Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
 
 ## Top Candidate
 

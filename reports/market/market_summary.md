@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: 2.54%
+- 市場全体の1Mモメンタム平均: -0.44%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-30T02:05:34+00:00 / NVDA / Stocktwits: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes
-- 2026-12-30T02:05:34+00:00 / AMZN / Stocktwits: AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes
-- 2026-12-30T01:33:11+00:00 / GOOGL / Reuters: Asia shares stumble, dollar steady ahead of Fed minutes
-- 2026-12-30T01:32:01+00:00 / NVDA / Motley Fool: Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario
-- 2026-12-30T00:35:00+00:00 / AVGO / Investing.com: U.S. stock futures muted after Wall St ends lower; Fed mins awaited
+- 2026-12-31T01:46:28+00:00 / NVDA / Motley Fool: Why Akamai Technologies Stock Was a Winner on Wednesday
+- 2026-12-31T01:46:28+00:00 / GOOGL / Motley Fool: Why Akamai Technologies Stock Was a Winner on Wednesday
+- 2026-12-31T01:37:00+00:00 / NVDA / TheStreet: Nvidia-linked stock hits 52-week high despite declining revenue
+- 2026-12-31T01:37:00+00:00 / GOOGL / TheStreet: Nvidia-linked stock hits 52-week high despite declining revenue
+- 2026-12-31T01:21:03+00:00 / TMUS / Motley Fool: Is SpaceX the Best Space Stock for 2027? Not So Fast.
 
 ### 注目イベント
 
-- 2026-12-28T14:05:05+00:00 / ADBE: Figma Stock Got Much Cheaper As Its Sales Grew (株価反応: -0.98%, 出来高: 2.83M)
-- 2026-12-24T20:05:05+00:00 / CMCSA: Is It Too Late To 投資判断表現 Verizon Stock? (株価反応: 0.96%, 出来高: 9.87M)
-- 2026-12-24T16:55:24+00:00 / CMCSA: Does Invesco's SPHD ETF Really Protect A Stock Portfolio? (株価反応: 0.96%, 出来高: 9.87M)
-- 2026-12-28T20:14:47+00:00 / TMUS: Hennessy Sees AST SpaceMobile’s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Time to 投資判断表現? (株価反応: -0.95%, 出来高: 2.25M)
-- 2026-12-28T18:05:07+00:00 / TMUS: Is T-Mobile Stock Ready For Spectrum Eating Its Buybacks? (株価反応: -0.95%, 出来高: 2.25M)
+- 2026-12-29T16:07:10+00:00 / ADBE: Does Adobe (ADBE) Trade At A Discount After Its AI Push? (株価反応: -1.08%, 出来高: 3.10M)
+- 2026-12-29T14:54:53+00:00 / ADBE: Adobe Stock Is Headed for $220. Here’s How ADBE Could Hit That Level by January 15. (株価反応: -1.08%, 出来高: 3.10M)
+- 2026-12-29T14:36:45+00:00 / ADBE: Opinion: “All Human-First Software Is Dying,” per Jason Lemkin. Salesforce and ServiceNow Have to Prove They’re Agent-First (株価反応: -1.08%, 出来高: 3.10M)
+- 2026-12-29T14:34:02+00:00 / ADBE: Is Adobe Stock a Value Trap After Losing About 40% in 2026? (株価反応: -1.08%, 出来高: 3.10M)
+- 2026-12-29T13:00:06+00:00 / ADBE: Adobe Inc. (ADBE) Is a Trending Stock: Facts to Know Before Betting on It (株価反応: -1.08%, 出来高: 3.10M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 58.67 | 17.82 | 11.85 | 8.88% | 60 |
-| Consumer Cyclical | 6 | 54.83 | 87.96 | 8.98 | -0.93% | 60 |
-| Technology | 12 | 59.92 | 33.29 | 10.08 | 1.11% | 120 |
+| Communication Services | 6 | 60.00 | 17.60 | 11.85 | 5.98% | 60 |
+| Consumer Cyclical | 6 | 55.00 | 88.30 | 8.98 | -2.88% | 60 |
+| Technology | 12 | 58.67 | 32.98 | 10.08 | -2.43% | 120 |
 
 ## 市場トレンド
 
@@ -49,11 +49,11 @@
 | --- | --- | --- | --- |
 | Communication Services | Positive | High | Good |
 | Consumer Cyclical | Weak | High | Neutral |
-| Technology | Positive | High | Good |
+| Technology | Weak | High | Good |
 
 ## 市場心理
 
-市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 2/3 です。
+市場は中立から方向感を探る局面と考えられます。 ただし、これは対象銘柄群の価格・ニュース・イベントから見たルールベースの整理であり、市場全体を断定するものではありません。ニュース件数は 240 件で、ポジティブなモメンタムのセクターは 1/3 です。
 
 参照Knowledge: market_psychology.md
 

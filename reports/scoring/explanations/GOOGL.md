@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 54 / 100
+- Total Score: 59 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 54 点を獲得し、シグナル充足率は 54.0% です。
+- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.9112
-- forward_pe: 18.4626
-- peg_ratio: 0.5100
-- price_to_book: 5.3229
+- trailing_pe: 14.7285
+- forward_pe: 18.2363
+- peg_ratio: 0.5000
+- price_to_book: 5.2576
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +2.94pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -12.06pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -18.08pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -15.54pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.49 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +2.51pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -12.84pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -19.14pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -16.51pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.66 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,24 +145,24 @@ Evidence
 
 使用データ
 
-- 1M: 6.3288
-- 3M: -15.2782
-- 6M: -17.8367
-- 1Y: -7.3677
+- 1M: 3.9316
+- 3M: -16.1767
+- 6M: -19.9838
+- 1Y: -8.6708
 - benchmark: SPY
-- benchmark_returns: {'1M': 3.39, '3M': -3.22, '6M': 0.25, '1Y': 8.17}
-- excess_returns: {'1M': 2.94, '3M': -12.06, '6M': -18.08, '1Y': -15.54}
-- latest_volume: 17,073,300.0000
-- average_volume_30d: 35,133,920.0000
+- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
+- excess_returns: {'1M': 2.51, '3M': -12.84, '6M': -19.14, '1Y': -16.51}
+- latest_volume: 23,010,800.0000
+- average_volume_30d: 34,874,326.6667
 
 ## News
 
-5点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 3 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -174,9 +174,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
-- negative_count: 3
-- sentiment_net_ratio: -1.0000
+- positive_count: 4
+- negative_count: 2
+- sentiment_net_ratio: 0.3300
 - event_count: 10
 - events_with_price_reaction: 0
 
