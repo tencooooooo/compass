@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -0.44%
+- 市場全体の1Mモメンタム平均: -1.95%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2026-12-31T01:46:28+00:00 / NVDA / Motley Fool: Why Akamai Technologies Stock Was a Winner on Wednesday
-- 2026-12-31T01:46:28+00:00 / GOOGL / Motley Fool: Why Akamai Technologies Stock Was a Winner on Wednesday
-- 2026-12-31T01:37:00+00:00 / NVDA / TheStreet: Nvidia-linked stock hits 52-week high despite declining revenue
-- 2026-12-31T01:37:00+00:00 / GOOGL / TheStreet: Nvidia-linked stock hits 52-week high despite declining revenue
-- 2026-12-31T01:21:03+00:00 / TMUS / Motley Fool: Is SpaceX the Best Space Stock for 2027? Not So Fast.
+- 2027-01-01T01:57:01+00:00 / NVDA / Motley Fool: Quanta Services' $63.7 Billion Backlog, Explained
+- 2027-01-01T01:57:01+00:00 / NVDA / Motley Fool: Should You 投資判断表現 the Semiconductor ETF After One of Its Worst Quarters Ever?
+- 2027-01-01T01:30:35+00:00 / NVDA / Motley Fool: Why JetBlue Stock Dived by Almost 14% Today
+- 2027-01-01T00:56:02+00:00 / AMD / Motley Fool: Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.
+- 2027-01-01T00:50:02+00:00 / NVDA / Motley Fool: This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility
 
 ### 注目イベント
 
-- 2026-12-29T16:07:10+00:00 / ADBE: Does Adobe (ADBE) Trade At A Discount After Its AI Push? (株価反応: -1.08%, 出来高: 3.10M)
-- 2026-12-29T14:54:53+00:00 / ADBE: Adobe Stock Is Headed for $220. Here’s How ADBE Could Hit That Level by January 15. (株価反応: -1.08%, 出来高: 3.10M)
-- 2026-12-29T14:36:45+00:00 / ADBE: Opinion: “All Human-First Software Is Dying,” per Jason Lemkin. Salesforce and ServiceNow Have to Prove They’re Agent-First (株価反応: -1.08%, 出来高: 3.10M)
-- 2026-12-29T14:34:02+00:00 / ADBE: Is Adobe Stock a Value Trap After Losing About 40% in 2026? (株価反応: -1.08%, 出来高: 3.10M)
-- 2026-12-29T13:00:06+00:00 / ADBE: Adobe Inc. (ADBE) Is a Trending Stock: Facts to Know Before Betting on It (株価反応: -1.08%, 出来高: 3.10M)
+- 2026-12-30T19:00:33+00:00 / NKE: A 65-Year-Old With $500,000 in Portland General Electric, Regions Financial and Nike Collects $2,090 a Month in Dividends. How Safe Is Each Check? (株価反応: -2.84%, 出来高: 17.79M)
+- 2026-12-30T19:47:38+00:00 / AMAT: Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027 (株価反応: -2.32%, 出来高: 5.02M)
+- 2026-12-30T20:28:28+00:00 / CRM: Bill Ackman Says Stocks Are “Stupid Cheap.” 5 Undervalued Stocks With Massive Upside According to Wall Street (株価反応: -2.14%, 出来高: 6.98M)
+- 2026-12-30T20:20:40+00:00 / CRM: Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better 投資判断表現? (株価反応: -2.14%, 出来高: 6.98M)
+- 2026-12-29T21:05:47+00:00 / TMUS: Why Every T-Mobile Investor Is Looking At This One Number (株価反応: -2.05%, 出来高: 2.50M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 60.00 | 17.60 | 11.85 | 5.98% | 60 |
-| Consumer Cyclical | 6 | 55.00 | 88.30 | 8.98 | -2.88% | 60 |
-| Technology | 12 | 58.67 | 32.98 | 10.08 | -2.43% | 120 |
+| Communication Services | 6 | 61.00 | 17.54 | 11.85 | 3.36% | 60 |
+| Consumer Cyclical | 6 | 52.67 | 88.62 | 8.98 | -3.88% | 60 |
+| Technology | 12 | 58.33 | 32.66 | 10.08 | -3.63% | 120 |
 
 ## 市場トレンド
 

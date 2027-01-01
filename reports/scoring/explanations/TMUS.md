@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: T-Mobile US, Inc.
-- Total Score: 57 / 100
+- Total Score: 56 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 57 点を獲得し、シグナル充足率は 57.0% です。
+- データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,10 +111,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 16.2083
-- forward_pe: 11.8064
-- peg_ratio: 0.5300
-- price_to_book: 3.1726
+- trailing_pe: 16.2792
+- forward_pe: 11.8581
+- peg_ratio: 0.5200
+- price_to_book: 3.1865
 - sector_peer_count: 10
 - trailing_pe_percentile: 44.4400
 - trailing_pe_peer_count: 10
@@ -127,15 +127,15 @@ Evidence
 
 ## Momentum
 
-7点
+6点
 
 理由
 
-- 1M の対SPY超過リターンは -0.59pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは +9.37pt で、市場並み以上です。
-- 6M の対SPY超過リターンは +4.46pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -20.48pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.45 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -0.48pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは +7.81pt で、市場並み以上です。
+- 6M の対SPY超過リターンは -0.03pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -22.59pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.52 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -144,15 +144,15 @@ Evidence
 
 使用データ
 
-- 1M: 0.8285
-- 3M: 6.0305
-- 6M: 3.6224
-- 1Y: -12.6422
+- 1M: -0.6032
+- 3M: 3.7918
+- 6M: -1.6291
+- 1Y: -15.3397
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': -0.59, '3M': 9.37, '6M': 4.46, '1Y': -20.48}
-- latest_volume: 2,187,600.0000
-- average_volume_30d: 4,905,823.3333
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': -0.48, '3M': 7.81, '6M': -0.03, '1Y': -22.59}
+- latest_volume: 2,500,100.0000
+- average_volume_30d: 4,849,780.0000
 
 ## News
 
@@ -162,7 +162,7 @@ Evidence
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
 - ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -0.08% と中立圏です。
+- イベント後の平均株価反応が -0.12% と中立圏です。
 
 Evidence
 
@@ -177,7 +177,7 @@ Evidence
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 8
+- events_with_price_reaction: 7
 
 ## Note
 

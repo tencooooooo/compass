@@ -16,14 +16,14 @@
 
 - Scoring EngineのGrowthが 17/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 16/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 9/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - 研究開発費が確認でき、将来成長への投資シグナルがあります。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで -22.35pt と弱く、候補評価では注意点です。
-- 3Mモメンタムは対SPYで -27.10pt と弱く、候補評価では注意点です。
-- 6Mモメンタムは対SPYで +1.06pt と、市場並み以上です。
+- 1Mモメンタムは対SPYで -20.63pt と弱く、候補評価では注意点です。
+- 3Mモメンタムは対SPYで -29.17pt と弱く、候補評価では注意点です。
+- 6Mモメンタムは対SPYで -4.27pt と、市場を小幅に下回っています。
 
 ## Strengths
 
@@ -33,8 +33,8 @@
 
 ## Watch Points
 
-- 注意材料になり得るニュース表現が 4 件あります。
-- Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
+- 注意材料になり得るニュース表現が 2 件あります。
+- イベント後の平均株価反応は強くなく、材料への市場反応は確認が必要です。
 - TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
 - 直近ニュース後の出来高と株価反応が継続的か、一時的かを確認する価値があります。
@@ -44,11 +44,11 @@
 
 ## Confidence
 
-Medium
+High
 
 ## Signal Strength
 
-Strong(シグナル充足率: 65.21%)
+Moderate(シグナル充足率: 62.35%)
 
 ## Evidence
 
@@ -63,24 +63,24 @@ Strong(シグナル充足率: 65.21%)
 
 ## Missing Data
 
-- event_price_reaction
+- N/A
 
 ## Metrics
 
-- scoring_total: 65.0
-- signal_earned_points: 61.95
-- signal_max_points: 95.0
+- scoring_total: 64.0
+- signal_earned_points: 62.35
+- signal_max_points: 100.0
 - weak_signals: []
-- scoring_signal_strength: Strong
+- scoring_signal_strength: Moderate
 - growth_score: 17.0
 - financial_health_score: 16.0
 - valuation_score: 20.0
-- news_score: 8.0
-- momentum: {'1m': -20.927363425587643, '3m': -30.438114831002782, '6m': 0.22061484094929254, '1y': -40.692823548744336}
+- news_score: 9.0
+- momentum: {'1m': -20.758169562620644, '3m': -33.187923406403556, '6m': -5.868819646523424, '1y': -41.99295540397806}
 - benchmark: SPY
-- excess_momentum: {'1m': -22.35, '3m': -27.1, '6m': 1.06, '1y': -48.53}
-- positive_news: 2
-- watch_news: 4
+- excess_momentum: {'1m': -20.63, '3m': -29.17, '6m': -4.27, '1y': -49.24}
+- positive_news: 4
+- watch_news: 2
 - event_count: 10
-- events_with_reaction: 0
-- sector_average_score: 58.666666666666664
+- events_with_reaction: 2
+- sector_average_score: 58.333333333333336

@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 59 / 100
+- Total Score: 60 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
+- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,10 +112,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.7285
-- forward_pe: 18.2363
-- peg_ratio: 0.5000
-- price_to_book: 5.2576
+- trailing_pe: 14.6867
+- forward_pe: 18.1846
+- peg_ratio: 0.4900
+- price_to_book: 5.2427
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
@@ -128,15 +128,15 @@ Evidence
 
 ## Momentum
 
-4点
+2点
 
 理由
 
-- 1M の対SPY超過リターンは +2.51pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -12.84pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -19.14pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -16.51pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.66 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -4.24pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -13.95pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -20.20pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -17.05pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.62 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,24 +145,24 @@ Evidence
 
 使用データ
 
-- 1M: 3.9316
-- 3M: -16.1767
-- 6M: -19.9838
-- 1Y: -8.6708
+- 1M: -4.3679
+- 3M: -17.9645
+- 6M: -21.8048
+- 1Y: -9.8046
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': 2.51, '3M': -12.84, '6M': -19.14, '1Y': -16.51}
-- latest_volume: 23,010,800.0000
-- average_volume_30d: 34,874,326.6667
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': -4.24, '3M': -13.95, '6M': -20.2, '1Y': -17.05}
+- latest_volume: 21,209,600.0000
+- average_volume_30d: 34,423,073.3333
 
 ## News
 
-10点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -174,9 +174,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 2
-- sentiment_net_ratio: 0.3300
+- positive_count: 3
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

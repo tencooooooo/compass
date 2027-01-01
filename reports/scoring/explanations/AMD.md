@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Advanced Micro Devices, Inc.
-- Total Score: 63 / 100
+- Total Score: 62 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 63 点を獲得し、シグナル充足率は 63.0% です。
+- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -109,10 +109,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 101.0791
-- forward_pe: 26.7973
-- peg_ratio: 13.4700
-- price_to_book: 11.3439
+- trailing_pe: 99.6517
+- forward_pe: 26.4189
+- peg_ratio: 13.3600
+- price_to_book: 11.1837
 - sector_peer_count: 16
 - trailing_pe_percentile: 100
 - trailing_pe_peer_count: 15
@@ -129,11 +129,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンが +10.92pt と、市場を大きく上回っています。
-- 3M の対SPY超過リターンは -18.16pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -17.06pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンが +114.01pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.35 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンが +10.71pt と、市場を大きく上回っています。
+- 3M の対SPY超過リターンは -18.66pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -10.94pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンが +112.15pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.43 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -142,24 +142,24 @@ Evidence
 
 使用データ
 
-- 1M: 12.3451
-- 3M: -21.4988
-- 6M: -17.8961
-- 1Y: 121.8475
+- 1M: 10.5825
+- 3M: -22.6739
+- 6M: -12.5407
+- 1Y: 119.4008
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': 10.92, '3M': -18.16, '6M': -17.06, '1Y': 114.01}
-- latest_volume: 10,910,400.0000
-- average_volume_30d: 30,797,450.0000
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': 10.71, '3M': -18.66, '6M': -10.94, '1Y': 112.15}
+- latest_volume: 13,033,900.0000
+- average_volume_30d: 29,994,726.6667
 
 ## News
 
-11点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -172,8 +172,8 @@ Evidence
 
 - news_count: 10
 - positive_count: 3
-- negative_count: 1
-- sentiment_net_ratio: 0.5000
+- negative_count: 2
+- sentiment_net_ratio: 0.2000
 - event_count: 10
 - events_with_price_reaction: 0
 

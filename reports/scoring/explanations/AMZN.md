@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Amazon.com, Inc.
-- Total Score: 76 / 100
+- Total Score: 77 / 100
 - Confidence: Medium
 - Signal Strength: Strong
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Strong
 
 理由
 
-- データが確認できた 100 点満点のうち 76 点を獲得し、シグナル充足率は 76.0% です。
+- データが確認できた 100 点満点のうち 77 点を獲得し、シグナル充足率は 77.0% です。
 - シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -113,10 +113,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 21.9757
-- forward_pe: 24.8679
-- peg_ratio: 0.6000
-- price_to_book: 4.7895
+- trailing_pe: 21.8286
+- forward_pe: 24.7014
+- peg_ratio: 0.5900
+- price_to_book: 4.7575
 - sector_peer_count: 10
 - trailing_pe_percentile: 33.3300
 - trailing_pe_peer_count: 10
@@ -133,11 +133,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +6.40pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +14.42pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +15.80pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは +9.99pt で、市場並み以上です。
-- 直近出来高が30日平均の 0.45 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.19pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +13.12pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +14.07pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンは +9.89pt で、市場並み以上です。
+- 直近出来高が30日平均の 0.62 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -146,24 +146,24 @@ Evidence
 
 使用データ
 
-- 1M: 7.8191
-- 3M: 11.0755
-- 6M: 14.9576
-- 1Y: 17.8350
+- 1M: 5.0630
+- 3M: 9.1070
+- 6M: 12.4700
+- 1Y: 17.1371
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': 6.4, '3M': 14.42, '6M': 15.8, '1Y': 9.99}
-- latest_volume: 18,779,100.0000
-- average_volume_30d: 41,591,946.6667
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': 5.19, '3M': 13.12, '6M': 14.07, '1Y': 9.89}
+- latest_volume: 25,279,100.0000
+- average_volume_30d: 40,832,776.6667
 
 ## News
 
-12点
+13点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 1 件(純比率 +0.67)で、センチメントは 6.7 点です。
+- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -175,9 +175,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 5
-- negative_count: 1
-- sentiment_net_ratio: 0.6700
+- positive_count: 2
+- negative_count: 0
+- sentiment_net_ratio: 1.0000
 - event_count: 10
 - events_with_price_reaction: 0
 

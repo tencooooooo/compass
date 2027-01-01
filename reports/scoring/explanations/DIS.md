@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Walt Disney Company
-- Total Score: 62 / 100
+- Total Score: 64 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 62 点を獲得し、シグナル充足率は 62.0% です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -95,13 +95,13 @@ Evidence
 
 ## Valuation
 
-9点
+11点
 
 理由
 
 - PER はセクター内 77.78 パーセンタイル / 母数 10 で、相対的な加点は抑えています。
 - Forward PER はセクター内 55.56 パーセンタイル / 母数 10 で、中位レンジです。
-- PEG はセクター内 27.78 パーセンタイル / 母数 10 で、中位レンジです。
+- PEG はセクター内 22.22 パーセンタイル / 母数 10 で、相対的に割安寄りです。
 - PBR はセクター内 44.44 パーセンタイル / 母数 10 で、中位レンジです。
 - バリュエーションは割安判断ではなく、追加調査のための相対評価です。
 
@@ -112,16 +112,16 @@ Evidence
 
 使用データ
 
-- trailing_pe: 23.9538
-- forward_pe: 15.6846
-- peg_ratio: 0.6300
-- price_to_book: 2.0966
+- trailing_pe: 23.6448
+- forward_pe: 15.4822
+- peg_ratio: 0.6200
+- price_to_book: 2.0696
 - sector_peer_count: 10
 - trailing_pe_percentile: 77.7800
 - trailing_pe_peer_count: 10
 - forward_pe_percentile: 55.5600
 - forward_pe_peer_count: 10
-- peg_ratio_percentile: 27.7800
+- peg_ratio_percentile: 22.2200
 - peg_ratio_peer_count: 10
 - price_to_book_percentile: 44.4400
 - price_to_book_peer_count: 10
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +5.90pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +32.89pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +42.71pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンが +13.33pt と、市場を大きく上回っています。
-- 直近出来高が30日平均の 0.40 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +5.82pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +33.58pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンが +43.60pt と、市場を大きく上回っています。
+- 1Y の対SPY超過リターンが +12.68pt と、市場を大きく上回っています。
+- 直近出来高が30日平均の 0.49 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,15 +145,15 @@ Evidence
 
 使用データ
 
-- 1M: 7.3190
-- 3M: 29.5443
-- 6M: 41.8729
-- 1Y: 21.1686
+- 1M: 5.6907
+- 3M: 29.5593
+- 6M: 41.9995
+- 1Y: 19.9309
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': 5.9, '3M': 32.89, '6M': 42.71, '1Y': 13.33}
-- latest_volume: 5,096,700.0000
-- average_volume_30d: 12,777,103.3333
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': 5.82, '3M': 33.58, '6M': 43.6, '1Y': 12.68}
+- latest_volume: 6,095,600.0000
+- average_volume_30d: 12,556,443.3333
 
 ## News
 
@@ -162,8 +162,8 @@ Evidence
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
-- イベント後の平均株価反応が 0.15% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 5 件、悪材料 2 件(純比率 +0.43)で、センチメントは 5.7 点です。
+- イベント後の平均株価反応が -0.47% と中立圏です。
 
 Evidence
 
@@ -174,11 +174,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 4
-- negative_count: 1
-- sentiment_net_ratio: 0.6000
+- positive_count: 5
+- negative_count: 2
+- sentiment_net_ratio: 0.4300
 - event_count: 10
-- events_with_price_reaction: 1
+- events_with_price_reaction: 5
 
 ## Note
 

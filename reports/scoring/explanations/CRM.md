@@ -5,31 +5,30 @@
 ## Summary
 
 - Company: Salesforce, Inc.
-- Total Score: 65 / 100
-- Confidence: Medium
-- Signal Strength: Strong
+- Total Score: 64 / 100
+- Confidence: High
+- Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
 
 ## Confidence
 
-Medium
+High
 
 理由
 
 - 利用可能な主要データ領域は5領域中 5 領域です。
-- 欠損または計算不可の項目数は 1 件です。
-- 主要データは一定程度ありますが、欠損や未取得項目が残っています。
-- イベントDBの株価反応が不足しているため、ConfidenceをHighにはしていません。
+- 欠損または計算不可の項目数は 0 件です。
+- 主要データが比較的そろっており、説明可能性は高めです。
 - Confidenceはデータ充足度のみの評価で、シグナルの強弱はSignal Strengthに分離しています。
 
 ## Signal Strength
 
-Strong
+Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 65 点を獲得し、シグナル充足率は 65.0% です。
-- シグナル強度は Strong(Strong: 65%以上 / Moderate: 40%以上)です。
+- データが確認できた 100 点満点のうち 64 点を獲得し、シグナル充足率は 64.0% です。
+- シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
 
@@ -108,10 +107,10 @@ Evidence
 
 使用データ
 
-- trailing_pe: 13.6319
-- forward_pe: 9.4981
-- peg_ratio: 0.3200
-- price_to_book: 2.9722
+- trailing_pe: 13.5945
+- forward_pe: 9.4720
+- peg_ratio: 0.3100
+- price_to_book: 2.9640
 - sector_peer_count: 16
 - trailing_pe_percentile: 21.4300
 - trailing_pe_peer_count: 15
@@ -124,15 +123,15 @@ Evidence
 
 ## Momentum
 
-4点
+2点
 
 理由
 
-- 1M の対SPY超過リターンは -22.35pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -27.10pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは +1.06pt で、市場並み以上です。
-- 1Y の対SPY超過リターンは -48.53pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.63 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -20.63pt と、市場を大きく下回っています。
+- 3M の対SPY超過リターンは -29.17pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -4.27pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -49.24pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.73 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -141,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: -20.9274
-- 3M: -30.4381
-- 6M: 0.2206
-- 1Y: -40.6928
+- 1M: -20.7582
+- 3M: -33.1879
+- 6M: -5.8688
+- 1Y: -41.9930
 - benchmark: SPY
-- benchmark_returns: {'1M': 1.42, '3M': -3.34, '6M': -0.84, '1Y': 7.84}
-- excess_returns: {'1M': -22.35, '3M': -27.1, '6M': 1.06, '1Y': -48.53}
-- latest_volume: 5,974,400.0000
-- average_volume_30d: 9,485,006.6667
+- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
+- excess_returns: {'1M': -20.63, '3M': -29.17, '6M': -4.27, '1Y': -49.24}
+- latest_volume: 6,980,400.0000
+- average_volume_30d: 9,521,426.6667
 
 ## News
 
-8点
+9点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 2 件、悪材料 4 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 2 件(純比率 +0.33)で、センチメントは 5.3 点です。
+- イベント後の平均株価反応が -2.14% と弱く、注意が必要です。
 
 Evidence
 
@@ -170,15 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 2
-- negative_count: 4
-- sentiment_net_ratio: -0.3300
+- positive_count: 4
+- negative_count: 2
+- sentiment_net_ratio: 0.3300
 - event_count: 10
-- events_with_price_reaction: 0
-
-欠損・計算不可
-
-- event_price_reaction
+- events_with_price_reaction: 2
 
 ## Note
 
