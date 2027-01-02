@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Netflix, Inc.
-- Total Score: 56 / 100
+- Total Score: 59 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 56 点を獲得し、シグナル充足率は 56.0% です。
+- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -127,10 +127,10 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +1.26pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -6.47pt と、市場を小幅に下回っています。
-- 6M の対SPY超過リターンは -14.45pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -41.10pt と、市場を大きく下回っています。
+- 1M の対SPY超過リターンは +3.96pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -3.12pt と、市場を小幅に下回っています。
+- 6M の対SPY超過リターンは -17.41pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -39.99pt と、市場を大きく下回っています。
 - 直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。
 
 Evidence
@@ -140,25 +140,25 @@ Evidence
 
 使用データ
 
-- 1M: 1.1367
-- 3M: -10.4915
-- 6M: -16.0534
-- 1Y: -33.8502
+- 1M: 2.1632
+- 3M: -8.1209
+- 6M: -19.7167
+- 1Y: -33.5253
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': 1.26, '3M': -6.47, '6M': -14.45, '1Y': -41.1}
-- latest_volume: 27,428,100.0000
-- average_volume_30d: 39,834,293.3333
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': 3.96, '3M': -3.12, '6M': -17.41, '1Y': -39.99}
+- latest_volume: 27,181,900.0000
+- average_volume_30d: 39,570,600.0000
 
 ## News
 
-12点
+15点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 7 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
-- イベント後の平均株価反応が -1.19% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 8 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- イベント後の平均株価反応が -0.06% と中立圏です。
 
 Evidence
 
@@ -169,11 +169,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 7
+- positive_count: 8
 - negative_count: 0
 - sentiment_net_ratio: 1.0000
 - event_count: 10
-- events_with_price_reaction: 3
+- events_with_price_reaction: 8
 
 ## Note
 

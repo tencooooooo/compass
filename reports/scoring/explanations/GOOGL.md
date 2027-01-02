@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Alphabet Inc.
-- Total Score: 60 / 100
+- Total Score: 58 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 60 点を獲得し、シグナル充足率は 60.0% です。
+- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -112,7 +112,7 @@ Evidence
 
 使用データ
 
-- trailing_pe: 14.6867
+- trailing_pe: 14.7020
 - forward_pe: 18.1846
 - peg_ratio: 0.4900
 - price_to_book: 5.2427
@@ -132,11 +132,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -4.24pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンは -13.95pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -20.20pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -17.05pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.62 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -4.37pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -11.78pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -19.43pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -16.61pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.61 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -145,24 +145,24 @@ Evidence
 
 使用データ
 
-- 1M: -4.3679
-- 3M: -17.9645
-- 6M: -21.8048
-- 1Y: -9.8046
+- 1M: -6.1714
+- 3M: -16.7848
+- 6M: -21.7449
+- 1Y: -10.1435
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': -4.24, '3M': -13.95, '6M': -20.2, '1Y': -17.05}
-- latest_volume: 21,209,600.0000
-- average_volume_30d: 34,423,073.3333
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': -4.37, '3M': -11.78, '6M': -19.43, '1Y': -16.61}
+- latest_volume: 20,826,300.0000
+- average_volume_30d: 34,044,753.3333
 
 ## News
 
-13点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 0 件(純比率 +1.00)で、センチメントは 8.0 点です。
+- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 1 件(純比率 +0.50)で、センチメントは 6.0 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -175,8 +175,8 @@ Evidence
 
 - news_count: 10
 - positive_count: 3
-- negative_count: 0
-- sentiment_net_ratio: 1.0000
+- negative_count: 1
+- sentiment_net_ratio: 0.5000
 - event_count: 10
 - events_with_price_reaction: 0
 

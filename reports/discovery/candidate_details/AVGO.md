@@ -10,20 +10,20 @@
 
 ## Discovery Score
 
-64 / 100
+65 / 100
 
 ## Discovery Reasons
 
 - Scoring EngineのGrowthが 13/20 で、成長性の基礎条件が確認できます。
 - Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
+- Newsスコアが 8/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 - FCFがプラスで、成長投資を支える現金創出力があります。
-- 1Mモメンタムは対SPYで +21.75pt と、市場を大きく上回っています。
-- 3Mモメンタムは対SPYで +16.33pt と、市場を大きく上回っています。
-- 6Mモメンタムは対SPYで +8.59pt と、市場並み以上です。
-- 1Yモメンタムは対SPYで +6.26pt と、市場並み以上です。
+- 1Mモメンタムは対SPYで +15.17pt と、市場を大きく上回っています。
+- 3Mモメンタムは対SPYで +17.78pt と、市場を大きく上回っています。
+- 6Mモメンタムは対SPYで +10.03pt と、市場を大きく上回っています。
+- 1Yモメンタムは対SPYで +4.92pt と、市場並み以上です。
 
 ## Strengths
 
@@ -34,7 +34,7 @@
 ## Watch Points
 
 - バリュエーション面のスコアが低く、期待先行や割高さの確認が必要です。
-- 注意材料になり得るニュース表現が 1 件あります。
+- 注意材料になり得るニュース表現が 3 件あります。
 - Event Databaseはありますが、株価反応が未取得のイベントが多い状態です。
 - TechnologyのセクターモメンタムはWeakで、短期環境は慎重に見る必要があります。
 - 売上成長、営業利益率、FCFが同時に改善しているかを継続確認する必要があります。
@@ -48,7 +48,7 @@ Medium
 
 ## Signal Strength
 
-Strong(シグナル充足率: 69.51%)
+Strong(シグナル充足率: 70.54%)
 
 ## Evidence
 
@@ -69,19 +69,19 @@ Strong(シグナル充足率: 69.51%)
 ## Metrics
 
 - scoring_total: 60.0
-- signal_earned_points: 63.95
+- signal_earned_points: 64.9
 - signal_max_points: 92.0
 - weak_signals: []
 - scoring_signal_strength: Moderate
 - growth_score: 13.0
 - financial_health_score: 17.0
 - valuation_score: 6.0
-- news_score: 10.0
-- momentum: {'1m': 21.620790459518815, '3m': 12.30849216905328, '6m': 6.98392442312727, '1y': 13.509239165247719}
+- news_score: 8.0
+- momentum: {'1m': 13.369097351746104, '3m': 12.78186009669507, '6m': 7.717939675647198, '1y': 11.390477974716823}
 - benchmark: SPY
-- excess_momentum: {'1m': 21.75, '3m': 16.33, '6m': 8.59, '1y': 6.26}
+- excess_momentum: {'1m': 15.17, '3m': 17.78, '6m': 10.03, '1y': 4.92}
 - positive_news: 2
-- watch_news: 1
+- watch_news: 3
 - event_count: 10
 - events_with_reaction: 0
-- sector_average_score: 58.333333333333336
+- sector_average_score: 59.5

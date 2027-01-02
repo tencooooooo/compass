@@ -7,17 +7,17 @@
 ### Sector Accuracy / Medium
 
 - 候補: Communication Services セクターのMomentum補正または評価条件を見直す。
-- 理由: 完了済みValidationの失敗率が 44.53% です。
+- 理由: 完了済みValidationの失敗率が 44.72% です。
 
 ### Sector Accuracy / Medium
 
 - 候補: Consumer Cyclical セクターのMomentum補正または評価条件を見直す。
-- 理由: 完了済みValidationの失敗率が 44.91% です。
+- 理由: 完了済みValidationの失敗率が 45.45% です。
 
 ### Sector Accuracy / Medium
 
 - 候補: Technology セクターのMomentum補正または評価条件を見直す。
-- 理由: 完了済みValidationの失敗率が 47.64% です。
+- 理由: 完了済みValidationの失敗率が 48.35% です。
 
 ### Momentum / Low
 

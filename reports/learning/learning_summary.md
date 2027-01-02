@@ -1,4 +1,4 @@
-# Learning Summary - 2026-12-31
+# Learning Summary - 2027-01-01
 
 > Learning SummaryはApproved Proposalの取り込み状況を示します。Knowledge本体は自動更新していません。
 

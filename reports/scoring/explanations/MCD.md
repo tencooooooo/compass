@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: McDonald's Corporation
-- Total Score: 49 / 100
+- Total Score: 43 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 49 点を獲得し、シグナル充足率は 49.0% です。
+- データが確認できた 100 点満点のうち 43 点を獲得し、シグナル充足率は 43.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -126,15 +126,15 @@ Evidence
 
 ## Momentum
 
-12点
+10点
 
 理由
 
-- 1M の対SPY超過リターンは +4.55pt で、市場並み以上です。
-- 3M の対SPY超過リターンが +29.91pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンが +10.28pt と、市場を大きく上回っています。
-- 1Y の対SPY超過リターンは -11.17pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.41 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +7.95pt で、市場並み以上です。
+- 3M の対SPY超過リターンが +30.34pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは +6.59pt で、市場並み以上です。
+- 1Y の対SPY超過リターンは -10.29pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.47 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -143,25 +143,25 @@ Evidence
 
 使用データ
 
-- 1M: 4.4233
-- 3M: 25.8922
-- 6M: 8.6746
-- 1Y: -3.9204
+- 1M: 6.1548
+- 3M: 25.3350
+- 6M: 4.2759
+- 1Y: -3.8211
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': 4.55, '3M': 29.91, '6M': 10.28, '1Y': -11.17}
-- latest_volume: 1,688,900.0000
-- average_volume_30d: 4,098,886.6667
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': 7.95, '3M': 30.34, '6M': 6.59, '1Y': -10.29}
+- latest_volume: 1,892,800.0000
+- average_volume_30d: 4,014,126.6667
 
 ## News
 
-11点
+7点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 1 件(純比率 +0.00)で、センチメントは 4.0 点です。
-- イベント後の平均株価反応が -0.49% と中立圏です。
+- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 1 件(純比率 -1.00)で、センチメントは 0.0 点です。
+- イベント後の平均株価反応が -0.20% と中立圏です。
 
 Evidence
 
@@ -172,11 +172,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 1
+- positive_count: 0
 - negative_count: 1
-- sentiment_net_ratio: 0.0000
+- sentiment_net_ratio: -1.0000
 - event_count: 10
-- events_with_price_reaction: 4
+- events_with_price_reaction: 6
 
 ## Note
 

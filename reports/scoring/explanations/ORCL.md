@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Oracle Corporation
-- Total Score: 58 / 100
+- Total Score: 59 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -28,7 +28,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 58 点を獲得し、シグナル充足率は 58.0% です。
+- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -111,7 +111,7 @@ Evidence
 
 - trailing_pe: 18.9488
 - forward_pe: 10.2168
-- peg_ratio: 1.7500
+- peg_ratio: 1.7200
 - price_to_book: 4.5694
 - sector_peer_count: 16
 - trailing_pe_percentile: 42.8600
@@ -129,11 +129,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは +2.83pt で、市場並み以上です。
-- 3M の対SPY超過リターンは -13.07pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -18.23pt と、市場を大きく下回っています。
-- 1Y の対SPY超過リターンは -48.42pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.70 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは +3.45pt で、市場並み以上です。
+- 3M の対SPY超過リターンは -14.28pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -17.96pt と、市場を大きく下回っています。
+- 1Y の対SPY超過リターンは -49.41pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.58 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -142,24 +142,24 @@ Evidence
 
 使用データ
 
-- 1M: 2.6983
-- 3M: -17.0870
-- 6M: -19.8347
-- 1Y: -41.1723
+- 1M: 1.6571
+- 3M: -19.2796
+- 6M: -20.2692
+- 1Y: -42.9412
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': 2.83, '3M': -13.07, '6M': -18.23, '1Y': -48.42}
-- latest_volume: 23,685,700.0000
-- average_volume_30d: 34,036,836.6667
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': 3.45, '3M': -14.28, '6M': -17.96, '1Y': -49.41}
+- latest_volume: 19,478,300.0000
+- average_volume_30d: 33,822,333.3333
 
 ## News
 
-10点
+11点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 3 件、悪材料 2 件(純比率 +0.20)で、センチメントは 4.8 点です。
+- ニュース見出し・要約の簡易分類では、好材料 4 件、悪材料 1 件(純比率 +0.60)で、センチメントは 6.4 点です。
 - イベントDBはありますが、株価反応が未取得のため、イベント評価は限定的です。
 
 Evidence
@@ -171,9 +171,9 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 3
-- negative_count: 2
-- sentiment_net_ratio: 0.2000
+- positive_count: 4
+- negative_count: 1
+- sentiment_net_ratio: 0.6000
 - event_count: 10
 - events_with_price_reaction: 0
 

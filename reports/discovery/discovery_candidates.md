@@ -6,8 +6,8 @@
 
 - 対象企業数: 24
 - セクター数: 3
-- 市場平均スコア: 57.583333333333336
-- 1M市場モメンタム平均: -1.9455180523626492
+- 市場平均スコア: 57.916666666666664
+- 1M市場モメンタム平均: -3.6438865187857137
 - ニュース件数: 240
 - Event数: 240
 
@@ -15,33 +15,32 @@
 
 | Ticker | Company | Sector | Discovery Score | Status | Confidence | Signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| META | Meta Platforms, Inc. | Communication Services | 77 | Primary Candidate | Medium | Strong |
-| AMZN | Amazon.com, Inc. | Consumer Cyclical | 74 | Watch Candidate | Medium | Strong |
-| MSFT | Microsoft Corporation | Technology | 71 | Watch Candidate | Medium | Strong |
-| TXN | Texas Instruments Incorporated | Technology | 70 | Watch Candidate | High | Strong |
+| TXN | Texas Instruments Incorporated | Technology | 73 | Watch Candidate | High | Strong |
+| META | Meta Platforms, Inc. | Communication Services | 72 | Watch Candidate | Medium | Strong |
+| AMZN | Amazon.com, Inc. | Consumer Cyclical | 71 | Watch Candidate | Medium | Strong |
 | AMD | Advanced Micro Devices, Inc. | Technology | 69 | Watch Candidate | Medium | Strong |
+| CRM | Salesforce, Inc. | Technology | 67 | Watch Candidate | High | Strong |
 | DIS | The Walt Disney Company | Communication Services | 67 | Watch Candidate | Medium | Strong |
-| AAPL | Apple Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| AVGO | Broadcom Inc. | Technology | 64 | Watch Candidate | Medium | Strong |
-| CRM | Salesforce, Inc. | Technology | 62 | Watch Candidate | High | Moderate |
+| MSFT | Microsoft Corporation | Technology | 66 | Watch Candidate | Medium | Strong |
+| AVGO | Broadcom Inc. | Technology | 65 | Watch Candidate | Medium | Strong |
+| AAPL | Apple Inc. | Technology | 62 | Watch Candidate | Medium | Strong |
 | CMCSA | Comcast Corporation | Communication Services | 62 | Watch Candidate | Medium | Moderate |
-| TSLA | Tesla, Inc. | Consumer Cyclical | 60 | Watch Candidate | High | Moderate |
 
 ## Top Candidate
 
-META
+TXN
 
 理由
 
-- Scoring EngineのGrowthが 20/20 で、成長性の基礎条件が確認できます。
-- Financial Healthが 20/20 で、継続調査に必要な財務基盤を評価しています。
-- Newsスコアが 13/20 で、材料の量と市場関心を候補評価に反映しています。
+- Scoring EngineのGrowthが 19/20 で、成長性の基礎条件が確認できます。
+- Financial Healthが 17/20 で、継続調査に必要な財務基盤を評価しています。
+- Newsスコアが 10/20 で、材料の量と市場関心を候補評価に反映しています。
 - 売上が取得でき、事業規模の確認ができます。
 - EPSがプラスで、利益を伴う成長候補として確認できます。
 
 Confidence
 
-Medium
+High
 
 Signal Strength
 

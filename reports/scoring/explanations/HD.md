@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: The Home Depot, Inc.
-- Total Score: 47 / 100
+- Total Score: 46 / 100
 - Confidence: Medium
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 47 点を獲得し、シグナル充足率は 47.0% です。
+- データが確認できた 100 点満点のうち 46 点を獲得し、シグナル充足率は 46.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -110,9 +110,9 @@ Evidence
 
 使用データ
 
-- trailing_pe: 22.4463
-- forward_pe: 20.3935
-- peg_ratio: 229.2400
+- trailing_pe: 22.2125
+- forward_pe: 20.4188
+- peg_ratio: 225.9700
 - price_to_book: 17.6037
 - sector_peer_count: 10
 - trailing_pe_percentile: 44.4400
@@ -130,11 +130,11 @@ Evidence
 
 理由
 
-- 1M の対SPY超過リターンは -7.94pt と、市場を小幅に下回っています。
-- 3M の対SPY超過リターンが +18.83pt と、市場を大きく上回っています。
-- 6M の対SPY超過リターンは -4.61pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -11.20pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.55 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -7.58pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンが +18.99pt と、市場を大きく上回っています。
+- 6M の対SPY超過リターンは -7.07pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -11.49pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.75 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -143,25 +143,25 @@ Evidence
 
 使用データ
 
-- 1M: -8.0679
-- 3M: 14.8110
-- 6M: -6.2157
-- 1Y: -3.9525
+- 1M: -9.3770
+- 3M: 13.9861
+- 6M: -9.3775
+- 1Y: -5.0223
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': -7.94, '3M': 18.83, '6M': -4.61, '1Y': -11.2}
-- latest_volume: 2,459,800.0000
-- average_volume_30d: 4,470,330.0000
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': -7.58, '3M': 18.99, '6M': -7.07, '1Y': -11.49}
+- latest_volume: 3,247,700.0000
+- average_volume_30d: 4,335,643.3333
 
 ## News
 
-7点
+6点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
-- イベント後の平均株価反応が -1.78% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 3 件(純比率 -0.50)で、センチメントは 2.0 点です。
+- イベント後の平均株価反応が -1.43% と弱く、注意が必要です。
 
 Evidence
 
@@ -173,10 +173,10 @@ Evidence
 
 - news_count: 10
 - positive_count: 1
-- negative_count: 2
-- sentiment_net_ratio: -0.3300
+- negative_count: 3
+- sentiment_net_ratio: -0.5000
 - event_count: 10
-- events_with_price_reaction: 4
+- events_with_price_reaction: 5
 
 ## Note
 

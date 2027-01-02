@@ -5,7 +5,7 @@
 ## Summary
 
 - Company: Adobe Inc.
-- Total Score: 52 / 100
+- Total Score: 59 / 100
 - Confidence: High
 - Signal Strength: Moderate
 - Evidence: Company, Events, Financials, Knowledge, News, Prices
@@ -27,7 +27,7 @@ Moderate
 
 理由
 
-- データが確認できた 100 点満点のうち 52 点を獲得し、シグナル充足率は 52.0% です。
+- データが確認できた 100 点満点のうち 59 点を獲得し、シグナル充足率は 59.0% です。
 - シグナル強度は Moderate(Strong: 65%以上 / Moderate: 40%以上)です。
 
 ## Growth
@@ -122,15 +122,15 @@ Evidence
 
 ## Momentum
 
-2点
+3点
 
 理由
 
-- 1M の対SPY超過リターンは -10.75pt と、市場を大きく下回っています。
-- 3M の対SPY超過リターンは -11.88pt と、市場を大きく下回っています。
-- 6M の対SPY超過リターンは -2.75pt と、市場を小幅に下回っています。
-- 1Y の対SPY超過リターンは -50.11pt と、市場を大きく下回っています。
-- 直近出来高が30日平均の 0.68 倍で、市場関心はやや弱めです。
+- 1M の対SPY超過リターンは -7.59pt と、市場を小幅に下回っています。
+- 3M の対SPY超過リターンは -11.19pt と、市場を大きく下回っています。
+- 6M の対SPY超過リターンは -5.66pt と、市場を小幅に下回っています。
+- 1Y の対SPY超過リターンは -49.11pt と、市場を大きく下回っています。
+- 直近出来高が30日平均の 0.69 倍で、市場関心はやや弱めです。
 
 Evidence
 
@@ -139,25 +139,25 @@ Evidence
 
 使用データ
 
-- 1M: -10.8820
-- 3M: -15.8998
-- 6M: -4.3559
-- 1Y: -42.8616
+- 1M: -9.3842
+- 3M: -16.1970
+- 6M: -7.9738
+- 1Y: -42.6399
 - benchmark: SPY
-- benchmark_returns: {'1M': -0.13, '3M': -4.02, '6M': -1.6, '1Y': 7.25}
-- excess_returns: {'1M': -10.75, '3M': -11.88, '6M': -2.75, '1Y': -50.11}
-- latest_volume: 3,479,000.0000
-- average_volume_30d: 5,127,900.0000
+- benchmark_returns: {'1M': -1.8, '3M': -5.0, '6M': -2.31, '1Y': 6.47}
+- excess_returns: {'1M': -7.59, '3M': -11.19, '6M': -5.66, '1Y': -49.11}
+- latest_volume: 3,514,500.0000
+- average_volume_30d: 5,087,480.0000
 
 ## News
 
-4点
+10点
 
 理由
 
 - ニュース件数は 10 件で、情報量に応じて 3.0 点を加点しています。
-- ニュース見出し・要約の簡易分類では、好材料 0 件、悪材料 2 件(純比率 -1.00)で、センチメントは 0.0 点です。
-- イベント後の平均株価反応が -1.49% と弱く、注意が必要です。
+- ニュース見出し・要約の簡易分類では、好材料 1 件、悪材料 2 件(純比率 -0.33)で、センチメントは 2.7 点です。
+- イベント後の平均株価反応が -0.81% と中立圏です。
 
 Evidence
 
@@ -168,11 +168,11 @@ Evidence
 使用データ
 
 - news_count: 10
-- positive_count: 0
+- positive_count: 1
 - negative_count: 2
-- sentiment_net_ratio: -1.0000
+- sentiment_net_ratio: -0.3300
 - event_count: 10
-- events_with_price_reaction: 6
+- events_with_price_reaction: 7
 
 ## Note
 

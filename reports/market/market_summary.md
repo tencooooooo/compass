@@ -6,7 +6,7 @@
 
 - 取得対象企業数: 24
 - セクター数: 3
-- 市場全体の1Mモメンタム平均: -1.95%
+- 市場全体の1Mモメンタム平均: -3.64%
 - ニュース件数: 240
 - Event数: 240
 - 比較分析レポート: market_overview.md, mega_tech_comparison.md, sector_technology.md, semiconductor_comparison.md
@@ -21,27 +21,27 @@
 
 ### 注目ニュース
 
-- 2027-01-01T01:57:01+00:00 / NVDA / Motley Fool: Quanta Services' $63.7 Billion Backlog, Explained
-- 2027-01-01T01:57:01+00:00 / NVDA / Motley Fool: Should You 投資判断表現 the Semiconductor ETF After One of Its Worst Quarters Ever?
-- 2027-01-01T01:30:35+00:00 / NVDA / Motley Fool: Why JetBlue Stock Dived by Almost 14% Today
-- 2027-01-01T00:56:02+00:00 / AMD / Motley Fool: Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.
-- 2027-01-01T00:50:02+00:00 / NVDA / Motley Fool: This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility
+- 2027-01-02T01:41:01+00:00 / MSFT / Motley Fool: Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.
+- 2027-01-02T01:41:01+00:00 / NVDA / Motley Fool: Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.
+- 2027-01-02T00:28:02+00:00 / NVDA / Motley Fool: Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.
+- 2027-01-02T00:19:24+00:00 / AAPL / TIKR: Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO
+- 2027-01-02T00:12:31+00:00 / NVDA / Simply Wall St.: NVIDIA Stock And California Tech Shares After The Tax Fight ముగ
 
 ### 注目イベント
 
-- 2026-12-30T19:00:33+00:00 / NKE: A 65-Year-Old With $500,000 in Portland General Electric, Regions Financial and Nike Collects $2,090 a Month in Dividends. How Safe Is Each Check? (株価反応: -2.84%, 出来高: 17.79M)
-- 2026-12-30T19:47:38+00:00 / AMAT: Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027 (株価反応: -2.32%, 出来高: 5.02M)
-- 2026-12-30T20:28:28+00:00 / CRM: Bill Ackman Says Stocks Are “Stupid Cheap.” 5 Undervalued Stocks With Massive Upside According to Wall Street (株価反応: -2.14%, 出来高: 6.98M)
-- 2026-12-30T20:20:40+00:00 / CRM: Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better 投資判断表現? (株価反応: -2.14%, 出来高: 6.98M)
-- 2026-12-29T21:05:47+00:00 / TMUS: Why Every T-Mobile Investor Is Looking At This One Number (株価反応: -2.05%, 出来高: 2.50M)
+- 2026-12-30T13:35:35+00:00 / LOW: 投資判断表現, 投資判断表現 Or 投資判断表現 Lowe's Stock At $220? (株価反応: -2.02%, 出来高: 2.19M)
+- 2026-12-30T12:31:23+00:00 / LOW: The Home Depot Has Fallen 4% This Year: TD Cowen Says 27% Gains to Come in 2027 (株価反応: -2.02%, 出来高: 2.19M)
+- 2026-12-30T04:20:34+00:00 / LOW: Lowe's (LOW) Stock Could Be Cheap Based On Future Cash Flow (株価反応: -2.02%, 出来高: 2.19M)
+- 2026-12-30T16:05:31+00:00 / TXN: Texas Instruments (TXN) Stock Looks Overvalued On Future Cash Flow (株価反応: -1.69%, 出来高: 4.03M)
+- 2026-12-30T13:50:54+00:00 / TXN: Opinion: Chips Grow “6 to 10 Percent Above Nominal GDP With Higher Margins,” per Adam Parker. Time to 投資判断表現 Nvidia? (株価反応: -1.69%, 出来高: 4.03M)
 
 ## セクター分析
 
 | セクター | 銘柄数 | 平均スコア | 平均PER | 平均EPS | 平均1Mモメンタム | ニュース件数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Communication Services | 6 | 61.00 | 17.54 | 11.85 | 3.36% | 60 |
-| Consumer Cyclical | 6 | 52.67 | 88.62 | 8.98 | -3.88% | 60 |
-| Technology | 12 | 58.33 | 32.66 | 10.08 | -3.63% | 120 |
+| Communication Services | 6 | 60.33 | 17.54 | 11.84 | 2.29% | 60 |
+| Consumer Cyclical | 6 | 52.33 | 89.21 | 9.00 | -4.48% | 60 |
+| Technology | 12 | 59.50 | 32.62 | 10.10 | -6.19% | 120 |
 
 ## 市場トレンド
 
